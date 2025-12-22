@@ -1,5 +1,5 @@
 {
-  "count": 48,
+  "count": 108,
   "list": [
     {
       "url": "http://113.195.172.192:808/hls/114/index.m3u8",
@@ -23,17 +23,17 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://iot-mqqt.111yao.cn:8080/live/diyp_fhdy.m3u8",
-      "tvg_name": "凤凰电影",
-      "tvg_id": "凤凰电影",
-      "tvg_logo": "https://tb.zbds.top/logo/凤凰电影.png",
+      "url": "https://yylunbo.ottiptv.cc/yy/1354930209",
+      "tvg_name": "科幻电影",
+      "tvg_id": "科幻电影",
+      "tvg_logo": "https://tb.zbds.top/logo/科幻电影.png",
       "group_title": "电影频道,"
     },
     {
-      "url": "http://122.53.222.9:9981/stream/channelid/2084767267?profile=pass",
-      "tvg_name": "星空卫视",
-      "tvg_id": "星空卫视",
-      "tvg_logo": "https://tb.zbds.top/logo/星空卫视.png",
+      "url": "https://cdn6.101.qzz.io/163189/tvbxh",
+      "tvg_name": "无线星河",
+      "tvg_id": "无线星河",
+      "tvg_logo": "https://tb.zbds.top/logo/无线星河.png",
       "group_title": "电影频道,"
     },
     {
@@ -65,10 +65,17 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://113.88.211.3:9898/hls/71/index.m3u8",
+      "url": "http://43.138.0.72:35455/yy/1382754187",
       "tvg_name": "IPTV经典电影",
       "tvg_id": "IPTV经典电影",
       "tvg_logo": "https://tb.zbds.top/logo/IPTV经典电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382627144",
+      "tvg_name": "YY果国际电影频道",
+      "tvg_id": "YY果国际电影频道",
+      "tvg_logo": "https://tb.zbds.top/logo/YY果国际电影频道.png",
       "group_title": "电影频道,"
     },
     {
@@ -121,31 +128,157 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://cfss.cc/cdn/hy/11342412.m3u8",
+      "url": "http://www.douzhicloud.site:35455/douyu/74374",
+      "tvg_name": "冰冰影剧",
+      "tvg_id": "冰冰影剧",
+      "tvg_logo": "https://tb.zbds.top/logo/冰冰影剧.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/747764",
+      "tvg_name": "刀刀影院",
+      "tvg_id": "刀刀影院",
+      "tvg_logo": "https://tb.zbds.top/logo/刀刀影院.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/29465852",
+      "tvg_name": "创世纪",
+      "tvg_id": "创世纪",
+      "tvg_logo": "https://tb.zbds.top/logo/创世纪.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/3928",
+      "tvg_name": "华语影视",
+      "tvg_id": "华语影视",
+      "tvg_logo": "https://tb.zbds.top/logo/华语影视.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/29982675",
+      "tvg_name": "古天乐电影",
+      "tvg_id": "古天乐电影",
+      "tvg_logo": "https://tb.zbds.top/logo/古天乐电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/2793084",
+      "tvg_name": "古装武侠",
+      "tvg_id": "古装武侠",
+      "tvg_logo": "https://tb.zbds.top/logo/古装武侠.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382735577",
+      "tvg_name": "史诗级科幻电影阿凡达",
+      "tvg_id": "史诗级科幻电影阿凡达",
+      "tvg_logo": "https://tb.zbds.top/logo/史诗级科幻电影阿凡达.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/38670875",
+      "tvg_name": "周星驰搞笑电影",
+      "tvg_id": "周星驰搞笑电影",
+      "tvg_logo": "https://tb.zbds.top/logo/周星驰搞笑电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11342412",
       "tvg_name": "周星驰电影",
       "tvg_id": "周星驰电影",
       "tvg_logo": "https://tb.zbds.top/logo/周星驰电影.png",
       "group_title": "电影频道,"
     },
     {
-      "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+      "url": "https://stream.hrbtv.net/yspd/sd/live.m3u8",
       "tvg_name": "哈尔滨影视",
       "tvg_id": "哈尔滨影视",
       "tvg_logo": "https://tb.zbds.top/logo/哈尔滨影视.png",
       "group_title": "电影频道,"
     },
     {
-      "url": "http://play-sh13.quklive.com/live/1675149625220101.m3u8?auth_key=2028730374-3a60eb8e324f416aa3b26dda7679d920-0-22dc7efa8452d0b0665c15eeed83609d",
-      "tvg_name": "嘉兴文化影视",
-      "tvg_id": "嘉兴文化影视",
-      "tvg_logo": "https://tb.zbds.top/logo/嘉兴文化影视.png",
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736858",
+      "tvg_name": "国产动作电影",
+      "tvg_id": "国产动作电影",
+      "tvg_logo": "https://tb.zbds.top/logo/国产动作电影.png",
       "group_title": "电影频道,"
     },
     {
-      "url": "https://epg.pw/stream/cb817875cf26eb683af274dd8cdf7f559a71353d9565c32447c8d98894bc8095.ctv",
-      "tvg_name": "天映经典",
-      "tvg_id": "天映经典",
-      "tvg_logo": "https://tb.zbds.top/logo/天映经典.png",
+      "url": "https://yylunbo.ottiptv.cc/yy/1354926655",
+      "tvg_name": "国产大片电影",
+      "tvg_id": "国产大片电影",
+      "tvg_logo": "https://tb.zbds.top/logo/国产大片电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354931503",
+      "tvg_name": "国产电影就是闹着玩的",
+      "tvg_id": "国产电影就是闹着玩的",
+      "tvg_logo": "https://tb.zbds.top/logo/国产电影就是闹着玩的.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354932444",
+      "tvg_name": "国内玄幻电影林正英",
+      "tvg_id": "国内玄幻电影林正英",
+      "tvg_logo": "https://tb.zbds.top/logo/国内玄幻电影林正英.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382851522",
+      "tvg_name": "国内经典动作电影",
+      "tvg_id": "国内经典动作电影",
+      "tvg_logo": "https://tb.zbds.top/logo/国内经典动作电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354936201",
+      "tvg_name": "夏洛特烦恼国内电影喜剧",
+      "tvg_id": "夏洛特烦恼国内电影喜剧",
+      "tvg_logo": "https://tb.zbds.top/logo/夏洛特烦恼国内电影喜剧.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/23865161",
+      "tvg_name": "大时代",
+      "tvg_id": "大时代",
+      "tvg_logo": "https://tb.zbds.top/logo/大时代.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736797",
+      "tvg_name": "大江大河2高分影视推荐",
+      "tvg_id": "大江大河2高分影视推荐",
+      "tvg_logo": "https://tb.zbds.top/logo/大江大河2高分影视推荐.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736806",
+      "tvg_name": "大江大河高分影视推荐",
+      "tvg_id": "大江大河高分影视推荐",
+      "tvg_logo": "https://tb.zbds.top/logo/大江大河高分影视推荐.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382745083",
+      "tvg_name": "大进军全集红色系列电影",
+      "tvg_id": "大进军全集红色系列电影",
+      "tvg_logo": "https://tb.zbds.top/logo/大进军全集红色系列电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/yy/1351814644",
+      "tvg_name": "天龙八部",
+      "tvg_id": "天龙八部",
+      "tvg_logo": "https://tb.zbds.top/logo/天龙八部.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354926671",
+      "tvg_name": "奇幻冒险电影凯斯宾王子的魔法征途",
+      "tvg_id": "奇幻冒险电影凯斯宾王子的魔法征途",
+      "tvg_logo": "https://tb.zbds.top/logo/奇幻冒险电影凯斯宾王子的魔法征途.png",
       "group_title": "电影频道,"
     },
     {
@@ -156,10 +289,59 @@
       "group_title": "电影频道,"
     },
     {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354926612",
+      "tvg_name": "岳云鹏宋小宝也来演电影了",
+      "tvg_id": "岳云鹏宋小宝也来演电影了",
+      "tvg_logo": "https://tb.zbds.top/logo/岳云鹏宋小宝也来演电影了.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382737886",
+      "tvg_name": "影视小艺",
+      "tvg_id": "影视小艺",
+      "tvg_logo": "https://tb.zbds.top/logo/影视小艺.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/21059577",
+      "tvg_name": "怪兽电影",
+      "tvg_id": "怪兽电影",
+      "tvg_logo": "https://tb.zbds.top/logo/怪兽电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354936154",
+      "tvg_name": "怪医文三块影视剧",
+      "tvg_id": "怪医文三块影视剧",
+      "tvg_logo": "https://tb.zbds.top/logo/怪医文三块影视剧.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382828768",
+      "tvg_name": "悬疑武侠电影九门",
+      "tvg_id": "悬疑武侠电影九门",
+      "tvg_logo": "https://tb.zbds.top/logo/悬疑武侠电影九门.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11342386",
+      "tvg_name": "成龙电影",
+      "tvg_id": "成龙电影",
+      "tvg_logo": "https://tb.zbds.top/logo/成龙电影.png",
+      "group_title": "电影频道,"
+    },
+    {
       "url": "https://vip.ffzy-play1.com/20221018/478_c3afed66/index.m3u8",
       "tvg_name": "我不是药神",
       "tvg_id": "我不是药神",
       "tvg_logo": "https://tb.zbds.top/logo/我不是药神.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/21059574",
+      "tvg_name": "战争电影",
+      "tvg_id": "战争电影",
+      "tvg_logo": "https://tb.zbds.top/logo/战争电影.png",
       "group_title": "电影频道,"
     },
     {
@@ -177,10 +359,94 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://cfss.cc/cdn/hy/11342421.m3u8",
+      "url": "https://yylunbo.ottiptv.cc/yy/1353454489",
+      "tvg_name": "播放影视为主",
+      "tvg_id": "播放影视为主",
+      "tvg_logo": "https://tb.zbds.top/logo/播放影视为主.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/5061550",
+      "tvg_name": "斗鱼港剧",
+      "tvg_id": "斗鱼港剧",
+      "tvg_logo": "https://tb.zbds.top/logo/斗鱼港剧.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/30080233",
+      "tvg_name": "无心法师",
+      "tvg_id": "无心法师",
+      "tvg_logo": "https://tb.zbds.top/logo/无心法师.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/yy/1354889019",
+      "tvg_name": "末日电影合集",
+      "tvg_id": "末日电影合集",
+      "tvg_logo": "https://tb.zbds.top/logo/末日电影合集.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354889019",
+      "tvg_name": "末日系列外国电影合集",
+      "tvg_id": "末日系列外国电影合集",
+      "tvg_logo": "https://tb.zbds.top/logo/末日系列外国电影合集.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11342390",
+      "tvg_name": "李连杰电影",
+      "tvg_id": "李连杰电影",
+      "tvg_logo": "https://tb.zbds.top/logo/李连杰电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11342421",
       "tvg_name": "林正英电影",
       "tvg_id": "林正英电影",
       "tvg_logo": "https://tb.zbds.top/logo/林正英电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1462895099",
+      "tvg_name": "林正英经典玄幻电影",
+      "tvg_id": "林正英经典玄幻电影",
+      "tvg_logo": "https://tb.zbds.top/logo/林正英经典玄幻电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/34229877",
+      "tvg_name": "林正英经典电影",
+      "tvg_id": "林正英经典电影",
+      "tvg_logo": "https://tb.zbds.top/logo/林正英经典电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382735627",
+      "tvg_name": "梅艳芳主演喜剧电影",
+      "tvg_id": "梅艳芳主演喜剧电影",
+      "tvg_logo": "https://tb.zbds.top/logo/梅艳芳主演喜剧电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/4549169",
+      "tvg_name": "橙记港剧",
+      "tvg_id": "橙记港剧",
+      "tvg_logo": "https://tb.zbds.top/logo/橙记港剧.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354693629",
+      "tvg_name": "欧美配音电影",
+      "tvg_id": "欧美配音电影",
+      "tvg_logo": "https://tb.zbds.top/logo/欧美配音电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11342427",
+      "tvg_name": "武侠电影",
+      "tvg_id": "武侠电影",
+      "tvg_logo": "https://tb.zbds.top/logo/武侠电影.png",
       "group_title": "电影频道,"
     },
     {
@@ -188,6 +454,13 @@
       "tvg_name": "江苏影视",
       "tvg_id": "江苏影视",
       "tvg_logo": "https://tb.zbds.top/logo/江苏影视.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/23903123",
+      "tvg_name": "活佛济公3",
+      "tvg_id": "活佛济公3",
+      "tvg_logo": "https://tb.zbds.top/logo/活佛济公3.png",
       "group_title": "电影频道,"
     },
     {
@@ -212,31 +485,66 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://live.metshop.top/huya/21059578?cdn=alicdn",
-      "tvg_name": "电影丧尸片",
-      "tvg_id": "1",
-      "tvg_logo": "https://tb.zbds.top/logo/电影丧尸片.png",
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736804",
+      "tvg_name": "热血动作电影",
+      "tvg_id": "热血动作电影",
+      "tvg_logo": "https://tb.zbds.top/logo/热血动作电影.png",
       "group_title": "电影频道,"
     },
     {
-      "url": "http://live.metshop.top/huya/880261?cdn=alicdn",
-      "tvg_name": "电影八点档",
-      "tvg_id": "1",
-      "tvg_logo": "https://tb.zbds.top/logo/电影八点档.png",
+      "url": "https://yylunbo.ottiptv.cc/yy/1382749907",
+      "tvg_name": "热血抗日电影",
+      "tvg_id": "热血抗日电影",
+      "tvg_logo": "https://tb.zbds.top/logo/热血抗日电影.png",
       "group_title": "电影频道,"
     },
     {
-      "url": "http://live.metshop.top/huya/11342424?cdn=alicdn",
-      "tvg_name": "电影刘德华",
-      "tvg_id": "1",
-      "tvg_logo": "https://tb.zbds.top/logo/电影刘德华.png",
+      "url": "http://www.douzhicloud.site:35455/douyu/5522351",
+      "tvg_name": "热门港剧",
+      "tvg_id": "热门港剧",
+      "tvg_logo": "https://tb.zbds.top/logo/热门港剧.png",
       "group_title": "电影频道,"
     },
     {
-      "url": "http://live.metshop.top/huya/11352941?cdn=alicdn",
-      "tvg_name": "电影功夫片",
+      "url": "https://yylunbo.ottiptv.cc/yy/1382735556",
+      "tvg_name": "爆笑电影王牌大贱谍23",
+      "tvg_id": "爆笑电影王牌大贱谍23",
+      "tvg_logo": "https://tb.zbds.top/logo/爆笑电影王牌大贱谍23.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/30080229",
+      "tvg_name": "狄仁杰电影",
+      "tvg_id": "狄仁杰电影",
+      "tvg_logo": "https://tb.zbds.top/logo/狄仁杰电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11342414",
+      "tvg_name": "玄幻电影",
+      "tvg_id": "玄幻电影",
+      "tvg_logo": "https://tb.zbds.top/logo/玄幻电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354936234",
+      "tvg_name": "珍珠港电影",
+      "tvg_id": "珍珠港电影",
+      "tvg_logo": "https://tb.zbds.top/logo/珍珠港电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/37454459",
+      "tvg_name": "电影",
+      "tvg_id": "电影",
+      "tvg_logo": "https://tb.zbds.top/logo/电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://live.metshop.top/huya/11602077?cdn=alicdn",
+      "tvg_name": "电影动作电影",
       "tvg_id": "1",
-      "tvg_logo": "https://tb.zbds.top/logo/电影功夫片.png",
+      "tvg_logo": "https://tb.zbds.top/logo/电影动作电影.png",
       "group_title": "电影频道,"
     },
     {
@@ -247,17 +555,10 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://live.metshop.top/huya/11342423?cdn=alicdn",
-      "tvg_name": "电影搞笑喜剧",
+      "url": "http://live.metshop.top/huya/21059574?cdn=alicdn",
+      "tvg_name": "电影战争片",
       "tvg_id": "1",
-      "tvg_logo": "https://tb.zbds.top/logo/电影搞笑喜剧.png",
-      "group_title": "电影频道,"
-    },
-    {
-      "url": "http://live.metshop.top/huya/11342429?cdn=alicdn",
-      "tvg_name": "电影梁家辉",
-      "tvg_id": "1",
-      "tvg_logo": "https://tb.zbds.top/logo/电影梁家辉.png",
+      "tvg_logo": "https://tb.zbds.top/logo/电影战争片.png",
       "group_title": "电影频道,"
     },
     {
@@ -265,6 +566,13 @@
       "tvg_name": "电影犯罪片",
       "tvg_id": "1",
       "tvg_logo": "https://tb.zbds.top/logo/电影犯罪片.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736871",
+      "tvg_name": "电影百团大战",
+      "tvg_id": "电影百团大战",
+      "tvg_logo": "https://tb.zbds.top/logo/电影百团大战.png",
       "group_title": "电影频道,"
     },
     {
@@ -289,10 +597,66 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://live.metshop.top/huya/11352884?cdn=alicdn",
-      "tvg_name": "电影高分动作",
-      "tvg_id": "1",
-      "tvg_logo": "https://tb.zbds.top/logo/电影高分动作.png",
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736816",
+      "tvg_name": "电影黑豹",
+      "tvg_id": "电影黑豹",
+      "tvg_logo": "https://tb.zbds.top/logo/电影黑豹.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354926542",
+      "tvg_name": "粟裕大将影视",
+      "tvg_id": "粟裕大将影视",
+      "tvg_logo": "https://tb.zbds.top/logo/粟裕大将影视.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736823",
+      "tvg_name": "精彩动作电影",
+      "tvg_id": "精彩动作电影",
+      "tvg_logo": "https://tb.zbds.top/logo/精彩动作电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382736809",
+      "tvg_name": "精彩动作电影享不停",
+      "tvg_id": "精彩动作电影享不停",
+      "tvg_logo": "https://tb.zbds.top/logo/精彩动作电影享不停.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/6863367",
+      "tvg_name": "经典剧集",
+      "tvg_id": "经典剧集",
+      "tvg_logo": "https://tb.zbds.top/logo/经典剧集.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1414812324",
+      "tvg_name": "经典电影",
+      "tvg_id": "经典电影",
+      "tvg_logo": "https://tb.zbds.top/logo/经典电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1355076627",
+      "tvg_name": "经典电影港片枪战",
+      "tvg_id": "经典电影港片枪战",
+      "tvg_logo": "https://tb.zbds.top/logo/经典电影港片枪战.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382793140",
+      "tvg_name": "经典电影重温",
+      "tvg_id": "经典电影重温",
+      "tvg_logo": "https://tb.zbds.top/logo/经典电影重温.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354770516",
+      "tvg_name": "老卓电影",
+      "tvg_id": "老卓电影",
+      "tvg_logo": "https://tb.zbds.top/logo/老卓电影.png",
       "group_title": "电影频道,"
     },
     {
@@ -303,10 +667,59 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8",
-      "tvg_name": "辽宁影视剧",
-      "tvg_id": "辽宁影视剧",
-      "tvg_logo": "https://tb.zbds.top/logo/辽宁影视剧.png",
+      "url": "http://www.douzhicloud.site:35455/huya/21059585",
+      "tvg_name": "谍战电影",
+      "tvg_id": "谍战电影",
+      "tvg_logo": "https://tb.zbds.top/logo/谍战电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/4332",
+      "tvg_name": "贝爷求生",
+      "tvg_id": "贝爷求生",
+      "tvg_logo": "https://tb.zbds.top/logo/贝爷求生.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1382745096",
+      "tvg_name": "超精彩系列动作电影",
+      "tvg_id": "超精彩系列动作电影",
+      "tvg_logo": "https://tb.zbds.top/logo/超精彩系列动作电影.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354930912",
+      "tvg_name": "远去的飞鹰影视剧",
+      "tvg_id": "远去的飞鹰影视剧",
+      "tvg_logo": "https://tb.zbds.top/logo/远去的飞鹰影视剧.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/douyu/4246519",
+      "tvg_name": "邵氏影院",
+      "tvg_id": "邵氏影院",
+      "tvg_logo": "https://tb.zbds.top/logo/邵氏影院.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "https://yylunbo.ottiptv.cc/yy/1354932395",
+      "tvg_name": "野山鹰影视剧",
+      "tvg_id": "野山鹰影视剧",
+      "tvg_logo": "https://tb.zbds.top/logo/野山鹰影视剧.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/23863796",
+      "tvg_name": "野蛮亲家",
+      "tvg_id": "野蛮亲家",
+      "tvg_logo": "https://tb.zbds.top/logo/野蛮亲家.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/29465857",
+      "tvg_name": "陀枪师姐",
+      "tvg_id": "陀枪师姐",
+      "tvg_logo": "https://tb.zbds.top/logo/陀枪师姐.png",
       "group_title": "电影频道,"
     },
     {
@@ -317,17 +730,24 @@
       "group_title": "电影频道,"
     },
     {
-      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=595",
-      "tvg_name": "韩国电影1",
-      "tvg_id": "韩国电影1",
-      "tvg_logo": "https://tb.zbds.top/logo/韩国电影1.png",
-      "group_title": "电影频道,"
-    },
-    {
       "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=743",
       "tvg_name": "韩国电影2",
       "tvg_id": "韩国电影2",
       "tvg_logo": "https://tb.zbds.top/logo/韩国电影2.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/yy/28265277",
+      "tvg_name": "鹿鼎记",
+      "tvg_id": "鹿鼎记",
+      "tvg_logo": "https://tb.zbds.top/logo/鹿鼎记.png",
+      "group_title": "电影频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11352876",
+      "tvg_name": "黄渤电影",
+      "tvg_id": "黄渤电影",
+      "tvg_logo": "https://tb.zbds.top/logo/黄渤电影.png",
       "group_title": "电影频道,"
     },
     {

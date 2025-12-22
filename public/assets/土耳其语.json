@@ -1,13 +1,12 @@
 {
-  "count": 234,
+  "count": 235,
   "list": [
     {
       "url": "https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8",
       "tvg_id": "24TV.tr@SD",
       "tvg_logo": "https://i.imgur.com/8FO41es.png",
-      "group_title": "News",
-      "http_user-agent": "Mozilla/5.0",
-      "(1080p)\\r\\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
+      "group_title": "News,24",
+      "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
     {
       "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
@@ -127,7 +126,7 @@
       "url": "http://185.234.111.229:8000/play/a05u",
       "tvg_id": "BenguturkTV.tr@SD",
       "tvg_logo": "https://i.imgur.com/p3ON1oX.png",
-      "group_title": "Undefined,Benguturk"
+      "group_title": "General,Benguturk"
     },
     {
       "url": "https://cdn-berattv.yayin.com.tr/berattv/berattv/playlist.m3u8",
@@ -242,6 +241,12 @@
       "tvg_id": "Cine5.tr@SD",
       "tvg_logo": "https://i.imgur.com/AmcOAIY.png",
       "group_title": "Movies,Cine5"
+    },
+    {
+      "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+      "tvg_id": "CNBCe.tr@SD",
+      "tvg_logo": "https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/cnbc-e-buyuk.png?rkt",
+      "group_title": "Business;Series,CNBC-e"
     },
     {
       "url": "https://live.artidijitalmedya.com/artidijital_dehatv/dehatv/playlist.m3u8",
@@ -1369,9 +1374,8 @@
       "url": "https://serdar.tiviplayer.com/player/m3u8/65aae71c9b93f0965aaed3a92660d98b/65aae71c9b93f0965aaed3a92660d98b.m3u8",
       "tvg_id": "VTV.tr@SD",
       "tvg_logo": "https://www.vtv.net.tr/uploads/logo/sitelogo_4.jpg",
-      "group_title": "Undefined",
-      "http_referrer": "https://www.vtv.net.tr/,V",
-      "(720p)\\r\\n#EXTVLCOPT:http_referrer": "https://www.vtv.net.tr/"
+      "group_title": "Undefined,V",
+      "(720p)\r\n#EXTVLCOPT:http_referrer": "https://www.vtv.net.tr/"
     },
     {
       "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8",

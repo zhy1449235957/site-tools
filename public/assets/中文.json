@@ -1,5 +1,5 @@
 {
-  "count": 223,
+  "count": 225,
   "list": [
     {
       "url": "http://cdn6.163189.xyz/163189/8tv",
@@ -24,6 +24,12 @@
       "tvg_id": "AnimationShowChannel.cn@SD",
       "tvg_logo": "https://i.imgur.com/Ul1pjUN.png",
       "group_title": "Animation;Kids,Animation"
+    },
+    {
+      "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+      "tvg_id": "AnshunComprehensiveNewsChannel.cn@SD",
+      "tvg_logo": "https://www.tvchinese.net/uploads/tv/anshun.jpg",
+      "group_title": "News,Anshun"
     },
     {
       "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c8d16110-566c-4e95-a1df-55d175e9e201/manifest.m3u8",
@@ -98,7 +104,7 @@
       "group_title": "General,CCTV-4"
     },
     {
-      "url": "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119696/cctv4/playlist.m3u8",
+      "url": "https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8",
       "tvg_id": "CCTV4Europe.cn@SD",
       "tvg_logo": "https://i.imgur.com/HGLFdfk.png",
       "group_title": "General,CCTV-4"
@@ -248,12 +254,6 @@
       "group_title": "Undefined,CHC"
     },
     {
-      "url": "http://213.57.91.138:8000/play/a061",
-      "tvg_id": "ChinaArabTV.ae@SD",
-      "tvg_logo": "https://i.postimg.cc/DfxSq4qn/chinaarabtv.png",
-      "group_title": "Culture;Documentary,China"
-    },
-    {
       "url": "http://49.113.179.174:4022/udp/238.125.1.60:5140",
       "tvg_id": "CityTheaterChannel.cn@SD",
       "tvg_logo": "https://i.imgur.com/QgOIsjO.png",
@@ -384,6 +384,12 @@
       "tvg_id": "GlobalNews.tw@SD",
       "tvg_logo": "https://yt3.googleusercontent.com/N017-8I-vc4i_gbztqHFzM9Bap8EWKmsfPBu0HBWM6O4zGX1HBFn5DdLuWcwQLlPQ7F4ej8Mlw",
       "group_title": "News,Global"
+    },
+    {
+      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8",
+      "tvg_id": "GodStandsTV.pk@Chinese",
+      "tvg_logo": "https://i.imgur.com/EO6cYUI.png",
+      "group_title": "Religious,God"
     },
     {
       "url": "http://1.24.190.98:10080/hls/51/index.m3u8",
@@ -653,9 +659,8 @@
       "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
       "tvg_id": "Okey.my@SD",
       "tvg_logo": "https://i.imgur.com/V2jREQ5.png",
-      "group_title": "General",
-      "http_referrer": "https://rtm-player.glueapi.io/,Okey",
-      "[Geo_blocked]\\r\\n#EXTVLCOPT:http-referrer": "https://rtm-player.glueapi.io/"
+      "group_title": "General,Okey",
+      "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rtm-player.glueapi.io/"
     },
     {
       "url": "https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8",
@@ -902,6 +907,12 @@
       "tvg_id": "WorldEconomyChannel.cn@SD",
       "tvg_logo": "https://i.imgur.com/3lSAWHg.png",
       "group_title": "Business,World"
+    },
+    {
+      "url": "https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8",
+      "tvg_id": "XinjiangTV1.cn@SD",
+      "tvg_logo": "https://i.imgur.com/VLaQYn4.png",
+      "group_title": "Undefined,Xinjiang"
     },
     {
       "url": "http://49.113.179.174:4022/udp/238.125.3.185:5140",

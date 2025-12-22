@@ -1,5 +1,5 @@
 {
-  "count": 32,
+  "count": 30,
   "list": [
     {
       "url": "http://58.57.40.22:9901/tsfile/live/0001_1.m3u8",
@@ -72,9 +72,9 @@
       "group_title": "央视频道,"
     },
     {
-      "url": "http://183.11.239.36:808/hls/28/index.m3u8",
+      "url": "http://58.57.40.22:9901/tsfile/live/1010_1.m3u8",
       "tvg_name": "CCTV10",
-      "tvg_id": "153",
+      "tvg_id": "221",
       "tvg_logo": "https://tb.zbds.top/logo/CCTV10.png",
       "group_title": "央视频道,"
     },
@@ -114,9 +114,9 @@
       "group_title": "央视频道,"
     },
     {
-      "url": "http://gmxw.7766.org:808/hls/169/index.m3u8",
+      "url": "http://livetv.wqwqwq.sbs/gaoma/cctv4k16.m3u8",
       "tvg_name": "CCTV16",
-      "tvg_id": "51",
+      "tvg_id": "CCTV16",
       "tvg_logo": "https://tb.zbds.top/logo/CCTV16.png",
       "group_title": "央视频道,"
     },
@@ -198,20 +198,6 @@
       "group_title": "央视频道,"
     },
     {
-      "url": "http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/50/20240709/index.m3u8?msisdn=2025090309003329cd481a5313461999ea66e0b5c14a1b&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20250903090033&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=106.13.250.83&SecurityKey=20250903090033&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-8.8.1-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=a0dd23e241f091b5c99903fbe22f27e3&ddCalcu=3ae0v7da2dbf2a232ee2b4f13f0099919bc5&sv=10004&ct=android",
-      "tvg_name": "CETV4",
-      "tvg_id": "CETV4",
-      "tvg_logo": "https://tb.zbds.top/logo/CETV4.png",
-      "group_title": "央视频道,"
-    },
-    {
-      "url": "https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2/index.m3u8",
-      "tvg_name": "熊猫直播",
-      "tvg_id": "熊猫直播",
-      "tvg_logo": "https://tb.zbds.top/logo/熊猫直播.png",
-      "group_title": "央视频道,"
-    },
-    {
       "url": "https://gcalic.v.myalicdn.com/gc/wgw05_1/index.m3u8?contentid=2820180516001",
       "tvg_name": "直播中国",
       "tvg_id": "直播中国",
@@ -219,7 +205,7 @@
       "group_title": "央视频道,"
     },
     {
-      "url": "https://vd3.bdstatic.com/mda-rja3mfxaxgr3uugw/1080p/cae_h264/1760187146239916730/mda-rja3mfxaxgr3uugw.mp4",
+      "url": "https://vd3.bdstatic.com/mda-rkaittm5s06vzzyq/sc/cae_h264/1762869883709304452/mda-rkaittm5s06vzzyq.mp4",
       "tvg_name": "支持作者",
       "tvg_id": "izbds",
       "tvg_logo": "",

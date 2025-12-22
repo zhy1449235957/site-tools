@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 19,
   "list": [
     {
       "url": "https://stream1.freetv.fun/14ab57c2f60a541dd8f75219ee88553faf0194f96019a9dd38b46f41e3ada1fc.m3u8",
@@ -9,15 +9,6 @@
       "tvg_language": "粵語",
       "tvg_logo": "https://epg.pw/media/images/channel/2016/07/19/large/20160719142956282911_66.png",
       "group_title": "綜合,[BD]ช่อง"
-    },
-    {
-      "url": "https://stream1.freetv.fun/cab1c25d8ce58c2b298aa1fefd97db26c2f1fa4638c6e2474b69bc5c11949ad3.m3u8",
-      "tvg_name": "澳視澳門",
-      "tvg_id": "",
-      "tvg_country": "澳門",
-      "tvg_language": "粵語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2016/07/19/large/20160719142956282911_66.png",
-      "group_title": "綜合,[BD]澳视澳门[geo-blocked]"
     },
     {
       "url": "https://stream1.freetv.fun/763163422eb12cc3476ec51f71afced753e0d2956126f1961dd7f77d1f08558e.m3u8",
@@ -171,15 +162,6 @@
       "tvg_language": "英文",
       "tvg_logo": "https://epg.pw/media/img/logo/2013/10/30/2608cd4edd95a446eb0477f7ee3a95aa.jpg",
       "group_title": "綜合,[BD]澳门莲花"
-    },
-    {
-      "url": "https://stream1.freetv.fun/86d5fbc137de996ef87f330ef4e7fab1e7bd7701f52c0297beabe58fac86df0b.m3u8",
-      "tvg_name": "澳門蓮花",
-      "tvg_id": "",
-      "tvg_country": "澳門",
-      "tvg_language": "英文",
-      "tvg_logo": "https://epg.pw/media/img/logo/2013/10/30/2608cd4edd95a446eb0477f7ee3a95aa.jpg",
-      "group_title": "綜合,[SD]澳门莲花"
     },
     {
       "url": "https://stream1.freetv.fun/de4df17b6bdb5a7ef154d3ebc63b99ed5bb674f249bcf64c88cedc91aa53f0c1.m3u8",

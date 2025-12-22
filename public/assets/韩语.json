@@ -1,5 +1,5 @@
 {
-  "count": 88,
+  "count": 89,
   "list": [
     {
       "url": "https://vod2.abn.co.kr/IPHONE/abn.m3u8",
@@ -176,16 +176,17 @@
       "group_title": "Legislative;News,Korea"
     },
     {
-      "url": "https://tv.intchoson.com/kctv/main_stream.m3u8",
+      "url": "https://tv.intchoson.com/kctv/index.m3u8",
       "tvg_id": "KoreanCentralTelevision.kp@HD",
       "tvg_logo": "https://i.imgur.com/p02AEOF.png",
       "group_title": "General,Korean"
     },
     {
-      "url": "https://tv.nknews.org/tvhls/stream.m3u8",
+      "url": "https://streamer.nknews.org/tvdash/stream.mpd",
       "tvg_id": "KoreanCentralTelevision.kp@SD",
       "tvg_logo": "https://i.imgur.com/p02AEOF.png",
-      "group_title": "General,Korean"
+      "group_title": "General,Korean",
+      "(576p)\r\n#EXTVLCOPT:http_referrer": "https://kcnawatch.org/#EXTVLCOPT:http-user-agent"
     },
     {
       "url": "https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8",
@@ -216,6 +217,12 @@
       "tvg_id": "LotteOneTV.kr@SD",
       "tvg_logo": "https://i.imgur.com/bXe7tYE.png",
       "group_title": "Shop,Lotte"
+    },
+    {
+      "url": "https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8",
+      "tvg_id": "MBCAmerica.us@SD",
+      "tvg_logo": "https://i.imgur.com/RRc23ra.png",
+      "group_title": "Culture;Entertainment;Music,MBC"
     },
     {
       "url": "http://andong.webcasting.co.kr/live/mbc/playlist.m3u8",
@@ -485,17 +492,15 @@
       "url": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8",
       "tvg_id": "TVChosun.kr@SD",
       "tvg_logo": "https://i.imgur.com/62EwaCG.png",
-      "group_title": "General",
-      "http_referrer": "http://broadcast.tvchosun.com/onair/on.cstv,TV",
-      "(720p)\\r\\n#EXTVLCOPT:http_referrer": "http://broadcast.tvchosun.com/onair/on.cstv"
+      "group_title": "General,TV",
+      "(720p)\r\n#EXTVLCOPT:http_referrer": "http://broadcast.tvchosun.com/onair/on.cstv"
     },
     {
       "url": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8",
       "tvg_id": "TVChosun2.kr@SD",
       "tvg_logo": "https://i.imgur.com/Ev5JoBJ.png",
-      "group_title": "Undefined",
-      "http_referrer": "http://broadcast.tvchosun.com/onair/on2.cstv,TV",
-      "(720p)\\r\\n#EXTVLCOPT:http_referrer": "http://broadcast.tvchosun.com/onair/on2.cstv"
+      "group_title": "Undefined,TV",
+      "(720p)\r\n#EXTVLCOPT:http_referrer": "http://broadcast.tvchosun.com/onair/on2.cstv"
     },
     {
       "url": "http://210.210.155.37/dr9445/h/h20/index.m3u8",

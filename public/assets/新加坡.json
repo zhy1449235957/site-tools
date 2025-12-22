@@ -1,32 +1,77 @@
 {
-  "count": 23,
+  "count": 51,
   "list": [
     {
-      "url": "https://stream1.freetv.fun/91bfae1f7f592c54f6fc40273e9b149f7a5371a8377317be37ee63ab2d11355e.ctv",
+      "url": "https://stream1.freetv.fun/5389be6d21f4ca64224fc6048a848d68351f3a8f3bb3d2fea28903661ee881f2.ctv",
+      "tvg_name": "8",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2019/01/05/large/20190105211400818946_67.png",
+      "group_title": "Movies,[BD]mediacorp"
+    },
+    {
+      "url": "https://stream1.freetv.fun/0f72aad4b4b4bacb2eee46df0446f02f56b5c83c2bfea0b77bc72ce79b7ffdd3.ctv",
+      "tvg_name": "8",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2019/01/05/large/20190105211400818946_67.png",
+      "group_title": "Movies,[BD]mediacorp"
+    },
+    {
+      "url": "https://stream1.freetv.fun/acb259fd69dd68f255b95edda0289ee31de698342ba23e1ba85edce67b1a3671.ctv",
       "tvg_name": "AXN",
       "tvg_id": "",
       "tvg_country": "Singapore",
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/img/logo/AXN_HD.jpg",
-      "group_title": "Movies,[HD]axn"
+      "group_title": "Movies,[BD]axn"
     },
     {
-      "url": "https://stream1.freetv.fun/3c306e6807250081fd3dbda90f59feec7d08d208c3f1ee78634a36aaa7fd4800.m3u8",
-      "tvg_name": "CM",
-      "tvg_id": "369748",
+      "url": "https://stream1.freetv.fun/79009bc3818b36345a36b320c25c424974b1bebb7aaa750a353e7cdc5c4fbf0a.ctv",
+      "tvg_name": "Afn",
+      "tvg_id": "",
       "tvg_country": "Singapore",
-      "tvg_language": "Chinese",
-      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/17/large/20240617162058102105_17.jpeg",
-      "group_title": "Movies,[BD]m"
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2019/12/19/large/20191219194135009035_40.png",
+      "group_title": "Other,[BD]afn"
     },
     {
-      "url": "https://stream1.freetv.fun/ba1fd61dc67333b7beee062d134c3c40cb84d083faf36b92de3037aece608dc7.ctv",
+      "url": "https://stream1.freetv.fun/6bdc83bf6f28db6f9edde9e7be7d0ba34949cc8e0d6697bf29995b5712273c5f.m3u8",
+      "tvg_name": "CNA",
+      "tvg_id": "2852",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/01/14/large/20230114191550513154_10.png",
+      "group_title": "News,[BD]cna[geo-blocked]"
+    },
+    {
+      "url": "https://stream1.freetv.fun/3fc15d914d1c91c2f0c668fb5ea1ceaed5ab8159dae2bd3c045b36dfe5082ed1.m3u8",
       "tvg_name": "CNA",
       "tvg_id": "2852",
       "tvg_country": "Singapore",
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/01/14/large/20230114191550513154_10.png",
       "group_title": "News,[BD]cna"
+    },
+    {
+      "url": "https://stream1.freetv.fun/4bc3902cdd51635e1d8511d0ede58f08d46aa0a88a2e9fd4d05b5053b14def7e.ctv",
+      "tvg_name": "CNA",
+      "tvg_id": "2852",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/01/14/large/20230114191550513154_10.png",
+      "group_title": "News,[BD]cna"
+    },
+    {
+      "url": "https://stream1.freetv.fun/3b6d3420249c1c4b65a3b2c9b80cfa0fa7c7d1cc6cae2a1c6ec81cf4ab9eee1e.ctv",
+      "tvg_name": "CNA",
+      "tvg_id": "2852",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/01/14/large/20230114191550513154_10.png",
+      "group_title": "News,[BD]channel"
     },
     {
       "url": "https://stream1.freetv.fun/d8b66990da8f29a9eae8fef9add9cb28392dc19ba4c56ed61149c88dda834bc9.m3u8",
@@ -47,13 +92,31 @@
       "group_title": "News,[BD]cna"
     },
     {
-      "url": "https://stream1.freetv.fun/28b449d5dea5ed77fd26c1305a87979442a27b746e6ddcd7b646150d8c66642b.m3u8",
+      "url": "https://stream1.freetv.fun/d71c6f6e3de262071c2172abdb8482762bdf28867426b988f6546708a36ebfa0.m3u8",
+      "tvg_name": "CNA",
+      "tvg_id": "2852",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/01/14/large/20230114191550513154_10.png",
+      "group_title": "News,[BD]cna"
+    },
+    {
+      "url": "https://stream1.freetv.fun/de561477a428dd9adfe2ab1536f46121f21b80af7ec7efa22f794abf40b541a9.m3u8",
       "tvg_name": "Channel",
       "tvg_id": "369761",
       "tvg_country": "Singapore",
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/11/05/large/20231105214953871334_68.png",
       "group_title": "Generic,[BD]channel"
+    },
+    {
+      "url": "https://stream1.freetv.fun/810d506d45bac86c654d113bc57e3047f4dfb304db2376c67a47180507bdc7b6.m3u8",
+      "tvg_name": "Channel",
+      "tvg_id": "369820",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/09/22/large/20230922164216308037_71.png",
+      "group_title": "Movies,[BD]channel"
     },
     {
       "url": "https://stream1.freetv.fun/82b3b5d8a546ef5883bd4b19e425b0b5b8a5133c36aba32abe0230a36d448b50.m3u8",
@@ -65,22 +128,94 @@
       "group_title": "Movies,[BD]channel"
     },
     {
-      "url": "https://stream1.freetv.fun/dcbb9c700102a0d316077395a90c43b878e9759b1d1870ff8ee999526cc8471a.m3u8",
-      "tvg_name": "Channel",
-      "tvg_id": "369820",
-      "tvg_country": "Singapore",
-      "tvg_language": "Chinese",
-      "tvg_logo": "https://epg.pw/media/images/channel/2023/09/22/large/20230922164216308037_71.png",
-      "group_title": "Movies,[SD]kqsl"
-    },
-    {
-      "url": "https://stream1.freetv.fun/4f8f70e25b8b6fa96b5edb15f3b56b895f977016ba5dad2d77c2c8e20a840fd4.m3u8",
-      "tvg_name": "FOX",
+      "url": "https://stream1.freetv.fun/e3acb79712a8a1dea0c71ffa82a0cd10f60a5ab590a45d8e5784bbb5b4c415fc.m3u8",
+      "tvg_name": "Cinema",
       "tvg_id": "",
       "tvg_country": "Singapore",
       "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2017/02/22/large/20170222150415820401_51.png",
-      "group_title": "Movies,[SD]movies"
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603000625090581_44.png",
+      "group_title": "Movies,[BD]cinema"
+    },
+    {
+      "url": "https://stream1.freetv.fun/7a068dbf6789f52e1606915c964cef3772768fc8b8474634ad54cb8e370833cd.m3u8",
+      "tvg_name": "Cinema",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603000625090581_44.png",
+      "group_title": "Movies,[BD]cinema"
+    },
+    {
+      "url": "https://stream1.freetv.fun/c1c2fcd10876a1f457e9dc96e560f44572f4dca63a39d97faa1aae2ab13a3119.m3u8",
+      "tvg_name": "Cinema",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603000625090581_44.png",
+      "group_title": "Movies,[BD]cinema"
+    },
+    {
+      "url": "https://stream1.freetv.fun/0780091d9416ef2d24261c2be7bda1b8abe2c3f74428eac766c36da3294dc3d3.m3u8",
+      "tvg_name": "Cinema",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603000625090581_44.png",
+      "group_title": "Movies,[BD]cinema"
+    },
+    {
+      "url": "https://stream1.freetv.fun/0215016009a177d2aef986e5b74f3fb57529f1ec8392ec8df3c11bbb261e3324.m3u8",
+      "tvg_name": "Cinema",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603000625090581_44.png",
+      "group_title": "Movies,[BD]cinema"
+    },
+    {
+      "url": "https://stream1.freetv.fun/3afc6f3c3099a41efbce5d4f1acef2ce2b3bd312364632501da97b706fad7979.m3u8",
+      "tvg_name": "Cinema",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603000625090581_44.png",
+      "group_title": "Movies,[BD]cinema"
+    },
+    {
+      "url": "https://stream1.freetv.fun/bc046da1d5de5b54be76591bad5b8491471de4beb03943e4e8a95d8aeba4d52b.m3u8",
+      "tvg_name": "Cinema",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603000625090581_44.png",
+      "group_title": "Movies,[BD]cinema"
+    },
+    {
+      "url": "https://stream1.freetv.fun/2e2733a7dbfd07deee7d4ca499fe4417dac3161a84829f1eb1c91cdbd5e78219.ctv",
+      "tvg_name": "Comedy",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2020/06/25/large/20200625231317409396_23.jpg",
+      "group_title": "Entertainment,[BD]comedy"
+    },
+    {
+      "url": "https://stream1.freetv.fun/a845e189eebd1dfdeec8cdf5ef6fee9c1dac2e90e3a65d84e3b7aa924b6b685a.ctv",
+      "tvg_name": "HBO",
+      "tvg_id": "412093",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/08/16/large/20240816042053151651_41.png",
+      "group_title": "Movies,[BD]hbo"
+    },
+    {
+      "url": "https://stream1.freetv.fun/3b14993bf137c3f762d9957cead949bc7afe7dc91736827d97dd39172fb0a126.ctv",
+      "tvg_name": "HITS",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010900183106_94.jpg",
+      "group_title": "Movies,[BD]hits"
     },
     {
       "url": "https://stream1.freetv.fun/350a54a564633d554db45e511483c39c085a55ddf1336bfc308ee1c6a1f75c66.m3u8",
@@ -101,6 +236,96 @@
       "group_title": "Movies,[SD]mooz"
     },
     {
+      "url": "https://stream1.freetv.fun/8ee36d351cb7683087d7891fa6b1b446e6b289578c144867d4c212ddaf600bbb.ctv",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits(tw)"
+    },
+    {
+      "url": "https://stream1.freetv.fun/cc82ba9b2c392c4fa367586d4eb90e9ba898adc26891f84d8406a6f2944e621f.m3u8",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits"
+    },
+    {
+      "url": "https://stream1.freetv.fun/ca90b71a3fcab1a95c0ce0a7ed03579f66a0dccf97d39b2895f10804dd553174.m3u8",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits"
+    },
+    {
+      "url": "https://stream1.freetv.fun/9c4163bb6e7a75099113000886c2fd760a02284947af25cac5c2a8f21d710153.m3u8",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits"
+    },
+    {
+      "url": "https://stream1.freetv.fun/bb1501153f2ac580557a9ece75fe3ca62deea74145afe80fa1906c3de67235fd.m3u8",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits"
+    },
+    {
+      "url": "https://stream1.freetv.fun/b55070bca707cfc317e89dee7cbec16405ae370e4947f7b734711f7fa1723528.m3u8",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits"
+    },
+    {
+      "url": "https://stream1.freetv.fun/168abcb19c2fe25bc314b46a58fa1e9a2d4cd3cc99b883a2732536a30a4e82a7.m3u8",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits"
+    },
+    {
+      "url": "https://stream1.freetv.fun/d9da0305aa74b903e1bd5b8785f0937812415bb7bcda37f3b891488e6a41fdf9.m3u8",
+      "tvg_name": "Hits(TW)",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Chinese",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/11/large/20240611010918611570_10.jpg",
+      "group_title": "Movies,[BD]hits"
+    },
+    {
+      "url": "https://stream1.freetv.fun/0c9687876bbce570176a70919b4ad5b0e2bddc7890d07bae30e4755c6e54f5cd.ctv",
+      "tvg_name": "KIX",
+      "tvg_id": "171877",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/img/logo/kix_1.jpg",
+      "group_title": "Movies,[SD]kix"
+    },
+    {
+      "url": "https://stream1.freetv.fun/c33679321f9aa1cf59216d0a70da616489bdb8bc7eebf2c9593bd629720f96ec.m3u8",
+      "tvg_name": "Lifetime",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/03/large/20230603001622847044_84.png",
+      "group_title": "Entertainment,[VGA]Lifetime"
+    },
+    {
       "url": "https://stream1.freetv.fun/acb4a9f7dccb170ae8868bf8f16a069221e8e4be05de0f48afcdfeb97a38793a.m3u8",
       "tvg_name": "MOB",
       "tvg_id": "",
@@ -110,85 +335,103 @@
       "group_title": "Other,[VGA]job"
     },
     {
-      "url": "https://stream1.freetv.fun/f174862695560d795d76182a2c6f26b966217884922398390ddd3e5ca1f72a37.m3u8",
-      "tvg_name": "Mediacorp",
-      "tvg_id": "",
-      "tvg_country": "Singapore",
-      "tvg_language": "Chinese",
-      "tvg_logo": "https://epg.pw/media/uploads/tmp_logo/2016/05/19/20160519140203515097_77.jpg",
-      "group_title": "Entertainment,[HD]u"
-    },
-    {
-      "url": "https://stream1.freetv.fun/5b2e3eeefc6f1ee4b57033565efd684c848ff4a39dbf913ca5db008636056a6c.m3u8",
-      "tvg_name": "Okto",
-      "tvg_id": "",
-      "tvg_country": "Singapore",
-      "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2016/12/28/large/20161228004148018515_47.png",
-      "group_title": "Movies,[BD]okto"
-    },
-    {
-      "url": "https://stream1.freetv.fun/6f1037e2237d24ee9a97c3e3a4ffcfba6574244dae8bb34339bc57d899bf5add.m3u8",
+      "url": "https://stream1.freetv.fun/398a8ddbfd293a39cbfa135a617411d1632351527ae0e1c8e2c2919f8b2bffca.m3u8",
       "tvg_name": "Rock",
       "tvg_id": "",
       "tvg_country": "Singapore",
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/images/channel/2024/01/01/large/20240101221854465363_64.jpg",
-      "group_title": "Movies,[HD]roya"
+      "group_title": "Movies,[BD]rock"
     },
     {
-      "url": "https://stream1.freetv.fun/6f98b6e2b65231d515f70538da796694a3529676b0004cf558fc15907556eaad.ctv",
+      "url": "https://stream1.freetv.fun/2c85bf4819be6f79eb41cf876ef60f7b3fc0543c86d9ea4103b67f46c74dc16e.m3u8",
       "tvg_name": "Rock",
       "tvg_id": "",
       "tvg_country": "Singapore",
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/images/channel/2024/01/01/large/20240101221854465363_64.jpg",
-      "group_title": "Movies,[BD]rockaction[geo-blocked]"
+      "group_title": "Movies,[BD]rock"
     },
     {
-      "url": "https://stream1.freetv.fun/9d399fdd8147febfcba85474a39f7f07bcba023b864154a5f396acdcb82d1b36.m3u8",
-      "tvg_name": "Sony",
+      "url": "https://stream1.freetv.fun/f137697644299d22249aa24f7a3942f442a434832db0ea25830486aff7a2e5ca.m3u8",
+      "tvg_name": "Rock",
       "tvg_id": "",
       "tvg_country": "Singapore",
-      "tvg_language": "Tamil",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/10/large/20220210222356211623_41.png",
-      "group_title": "Movies,[BD]sony"
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/01/01/large/20240101221854465363_64.jpg",
+      "group_title": "Movies,[BD]rock"
     },
     {
-      "url": "https://stream1.freetv.fun/46d6c9fd037dc4c44148ad4c38d6973429fef9531df30d1008a38ae6c717d312.ctv",
-      "tvg_name": "Sony",
+      "url": "https://stream1.freetv.fun/6a860699d994f55518644b14d6d0adfdec2e7cde6568322701aa35d04023d1a6.m3u8",
+      "tvg_name": "Rock",
       "tvg_id": "",
       "tvg_country": "Singapore",
-      "tvg_language": "Tamil",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/10/large/20220210222356211623_41.png",
-      "group_title": "Movies,[BD]sony"
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/01/01/large/20240101221854465363_64.jpg",
+      "group_title": "Movies,[BD]rock"
     },
     {
-      "url": "https://stream1.freetv.fun/f7f86c5b0ef44f3681ab448d49c6ef76f29a7d1237cbd0b4ddd61124c2f411b8.m3u8",
-      "tvg_name": "Sony",
+      "url": "https://stream1.freetv.fun/3f733c5a022e9eba731975a9d453b2ba5743492cc82bdb44b629fb737071abcd.m3u8",
+      "tvg_name": "Rock",
       "tvg_id": "",
       "tvg_country": "Singapore",
-      "tvg_language": "Tamil",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/10/large/20220210222356211623_41.png",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/01/01/large/20240101221854465363_64.jpg",
+      "group_title": "Movies,[BD]rock"
+    },
+    {
+      "url": "https://stream1.freetv.fun/d5458a3be8662e2d419ae59e757cafdd8f84f8922c99f7fba81dac30be188e6e.m3u8",
+      "tvg_name": "Rock",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/01/01/large/20240101221854465363_64.jpg",
+      "group_title": "Movies,[BD]rock"
+    },
+    {
+      "url": "https://stream1.freetv.fun/1060c60d9bbb1d33de512d316d681a11a1dd5b6364a1e83e1afb18ac9219fa1d.m3u8",
+      "tvg_name": "Rock",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/01/01/large/20240101221854465363_64.jpg",
+      "group_title": "Movies,[BD]rock"
+    },
+    {
+      "url": "https://stream1.freetv.fun/50f6ba1a623acb61aa7de43b331e0c9cd263807f6be64137b4ba8e1d21488214.m3u8",
+      "tvg_name": "SPOTV",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/14/large/20240614195004287052_86.png",
+      "group_title": "Sports,[VGA]SPOTV"
+    },
+    {
+      "url": "https://stream1.freetv.fun/a2a1e38da443817c1cf8c53db740dde7a021542d0acd298f30e1d0ec1684e960.ctv",
+      "tvg_name": "SPOTV",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/14/large/20240614195004287052_86.png",
+      "group_title": "Sports,[SD]spotv1"
+    },
+    {
+      "url": "https://stream1.freetv.fun/411357e38920a7fab07b9ec10d3fbd7a69e2989028917716121c1d2190ced595.m3u8",
+      "tvg_name": "SPOTV2",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "English",
+      "tvg_logo": "https://epg.pw/media/images/channel/2024/06/14/large/20240614200339945979_93.png",
+      "group_title": "Sports,[VGA]SPOTV"
+    },
+    {
+      "url": "https://stream1.freetv.fun/312ce6b40bc9b94ebdb861ddebe038db49b108221be5c6e841dac39c1223c262.m3u8",
+      "tvg_name": "Sony",
+      "tvg_id": "369728",
+      "tvg_country": "Singapore",
+      "tvg_language": "Korean",
+      "tvg_logo": "https://epg.pw/media/img/logo/sony_one.jpg",
       "group_title": "Movies,[HD]sony"
-    },
-    {
-      "url": "https://stream1.freetv.fun/ec5abcee4ac751e184362443f03e3cb33b96233b0377350fb5c3e35d1340225e.m3u8",
-      "tvg_name": "Sony",
-      "tvg_id": "",
-      "tvg_country": "Singapore",
-      "tvg_language": "Tamil",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/10/large/20220210222356211623_41.png",
-      "group_title": "Movies,[HD]sony"
-    },
-    {
-      "url": "https://stream1.freetv.fun/3ccccd1d1b321b87cc11e57bfd03f41efb7bac96144c16c1acca554c0193c335.m3u8",
-      "tvg_name": "Sony",
-      "tvg_id": "",
-      "tvg_country": "Singapore",
-      "tvg_language": "Tamil",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/10/large/20220210222356211623_41.png",
-      "group_title": "Movies,[VGA]sony"
     },
     {
       "url": "https://stream1.freetv.fun/dfa3705149cc6c002982753e919486a8fd1275abdf9a62800f9903ab076e9b44.m3u8",
@@ -200,13 +443,22 @@
       "group_title": "Movies,[BD]sony"
     },
     {
-      "url": "https://stream1.freetv.fun/312ce6b40bc9b94ebdb861ddebe038db49b108221be5c6e841dac39c1223c262.m3u8",
-      "tvg_name": "Sony",
-      "tvg_id": "369728",
+      "url": "https://stream1.freetv.fun/271366ed6e0585783612db95b44427f16a08b02859e633bd1366b0d07a8a82b6.m3u8",
+      "tvg_name": "THRILL",
+      "tvg_id": "368339",
       "tvg_country": "Singapore",
-      "tvg_language": "Korean",
-      "tvg_logo": "https://epg.pw/media/img/logo/sony_one.jpg",
-      "group_title": "Movies,[HD]sony"
+      "tvg_language": "Melayu",
+      "tvg_logo": "https://epg.pw/media/images/channel/2022/08/06/large/20220806135831171520_57.jpg",
+      "group_title": "Movies,[VGA]Thrill"
+    },
+    {
+      "url": "https://stream1.freetv.fun/b886b744eb5a95f57b6ff9eca95f3da28ccaf551fdbaad0002c2b76a25f4a321.ctv",
+      "tvg_name": "Vasantham",
+      "tvg_id": "",
+      "tvg_country": "Singapore",
+      "tvg_language": "Tamil",
+      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/26/large/20220226173533305083_61.jpg",
+      "group_title": "Generic,[BD]vasantham"
     }
   ]
 }
