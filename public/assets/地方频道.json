@@ -1,5 +1,5 @@
 {
-  "count": 357,
+  "count": 372,
   "list": [
     {
       "url": "http://120.238.94.10:9901/tsfile/live/1009_1.m3u8",
@@ -48,6 +48,13 @@
       "tvg_name": "全纪实",
       "tvg_id": "全纪实",
       "tvg_logo": "https://tb.zbds.top/logo/全纪实.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "http://drive.mxmy.net:8888/udp/239.3.1.164:8001",
+      "tvg_name": "快乐垂钓",
+      "tvg_id": "快乐垂钓",
+      "tvg_logo": "https://tb.zbds.top/logo/快乐垂钓.png",
       "group_title": "地方频道,"
     },
     {
@@ -146,6 +153,13 @@
       "tvg_name": "中国蓝新闻",
       "tvg_id": "中国蓝新闻",
       "tvg_logo": "https://tb.zbds.top/logo/中国蓝新闻.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "http://play.kankanlive.com/live/1714096320293954.m3u8",
+      "tvg_name": "临夏州综合",
+      "tvg_id": "临夏州综合",
+      "tvg_logo": "https://tb.zbds.top/logo/临夏州综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -401,6 +415,13 @@
       "group_title": "地方频道,"
     },
     {
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8",
+      "tvg_name": "剑阁综合",
+      "tvg_id": "剑阁综合",
+      "tvg_logo": "https://tb.zbds.top/logo/剑阁综合.png",
+      "group_title": "地方频道,"
+    },
+    {
       "url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
       "tvg_name": "北京新闻",
       "tvg_id": "北京新闻",
@@ -625,7 +646,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://stream.hrbtv.net/shpd/sd/live.m3u8",
+      "url": "https://stream.hrbtv.net/shpd/playlist.m3u8",
       "tvg_name": "哈尔滨生活",
       "tvg_id": "哈尔滨生活",
       "tvg_logo": "https://tb.zbds.top/logo/哈尔滨生活.png",
@@ -660,6 +681,13 @@
       "group_title": "地方频道,"
     },
     {
+      "url": "http://play.kankanlive.com/live/1720583434627241.m3u8",
+      "tvg_name": "嘉峪关综合",
+      "tvg_id": "嘉峪关综合",
+      "tvg_logo": "https://tb.zbds.top/logo/嘉峪关综合.png",
+      "group_title": "地方频道,"
+    },
+    {
       "url": "http://tvpull.dxhmt.cn:9081/tv/11525-1.m3u8",
       "tvg_name": "固始综合",
       "tvg_id": "固始综合",
@@ -685,6 +713,13 @@
       "tvg_name": "大宁综合",
       "tvg_id": "大宁综合",
       "tvg_logo": "https://tb.zbds.top/logo/大宁综合.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
+      "tvg_name": "天祝综合",
+      "tvg_id": "天祝综合",
+      "tvg_logo": "https://tb.zbds.top/logo/天祝综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -814,7 +849,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10034-ESTV/index.m3u8?zyund",
+      "url": "http://live.ynurl.com/video/s10034-ESTV/index.m3u8",
       "tvg_name": "峨山电视",
       "tvg_id": "峨山电视",
       "tvg_logo": "https://tb.zbds.top/logo/峨山电视.png",
@@ -877,17 +912,24 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
-      "tvg_name": "平遥新闻综合",
-      "tvg_id": "平遥新闻综合",
-      "tvg_logo": "https://tb.zbds.top/logo/平遥新闻综合.png",
-      "group_title": "地方频道,"
-    },
-    {
       "url": "http://183.11.239.36:808/hls/18/index.m3u8",
       "tvg_name": "广东民生",
       "tvg_id": "78",
       "tvg_logo": "https://tb.zbds.top/logo/广东民生.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8",
+      "tvg_name": "广元公共",
+      "tvg_id": "广元公共",
+      "tvg_logo": "https://tb.zbds.top/logo/广元公共.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8",
+      "tvg_name": "广元综合",
+      "tvg_id": "广元综合",
+      "tvg_logo": "https://tb.zbds.top/logo/广元综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -993,6 +1035,13 @@
       "tvg_name": "德惠综合",
       "tvg_id": "德惠综合",
       "tvg_logo": "https://tb.zbds.top/logo/德惠综合.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://play.kankanlive.com/live/1702454377323961.m3u8",
+      "tvg_name": "成县综合",
+      "tvg_id": "成县综合",
+      "tvg_logo": "https://tb.zbds.top/logo/成县综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -1122,7 +1171,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10048TV/index.m3u8?zyund",
+      "url": "http://live.ynurl.com/video/s10048-SDTV/index.m3u8",
       "tvg_name": "施甸综合",
       "tvg_id": "施甸综合",
       "tvg_logo": "https://tb.zbds.top/logo/施甸综合.png",
@@ -1206,6 +1255,20 @@
       "group_title": "地方频道,"
     },
     {
+      "url": "https://play.kankanlive.com/live/1624439143745981.m3u8?zgand",
+      "tvg_name": "景泰综合",
+      "tvg_id": "景泰综合",
+      "tvg_logo": "https://tb.zbds.top/logo/景泰综合.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8",
+      "tvg_name": "朝天综合",
+      "tvg_id": "朝天综合",
+      "tvg_logo": "https://tb.zbds.top/logo/朝天综合.png",
+      "group_title": "地方频道,"
+    },
+    {
       "url": "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8",
       "tvg_name": "来宾综合",
       "tvg_id": "来宾综合",
@@ -1255,7 +1318,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "https://shyd.695847.xyz/cms001/ch00000090990000001193/index.m3u8?IASHttpSessionId=RR4967720251014100028031761&ispcode=12",
+      "url": "https://shyd.695847.xyz/cms001/ch00000090990000001490/index.m3u8?IASHttpSessionId=RR4967720251014100028031761&ispcode=12",
       "tvg_name": "欢笑剧场",
       "tvg_id": "欢笑剧场",
       "tvg_logo": "https://tb.zbds.top/logo/欢笑剧场.png",
@@ -1273,6 +1336,13 @@
       "tvg_name": "武乡新闻综合",
       "tvg_id": "武乡新闻综合",
       "tvg_logo": "https://tb.zbds.top/logo/武乡新闻综合.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://play.kankanlive.com/live/1693539781636986.m3u8",
+      "tvg_name": "武威新闻",
+      "tvg_id": "武威新闻",
+      "tvg_logo": "https://tb.zbds.top/logo/武威新闻.png",
       "group_title": "地方频道,"
     },
     {
@@ -1297,7 +1367,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+      "url": "https://live.wjyanghu.com/live/CH2.m3u8",
       "tvg_name": "武进生活",
       "tvg_id": "武进生活",
       "tvg_logo": "https://tb.zbds.top/logo/武进生活.png",
@@ -1315,6 +1385,13 @@
       "tvg_name": "永城综合",
       "tvg_id": "永城综合",
       "tvg_logo": "https://tb.zbds.top/logo/永城综合.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "http://play.kankanlive.com/live/1720408280309109.m3u8",
+      "tvg_name": "永昌综合",
+      "tvg_id": "永昌综合",
+      "tvg_logo": "https://tb.zbds.top/logo/永昌综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -1385,20 +1462,6 @@
       "tvg_name": "河北都市",
       "tvg_id": "河北都市",
       "tvg_logo": "https://tb.zbds.top/logo/河北都市.png",
-      "group_title": "地方频道,"
-    },
-    {
-      "url": "http://tmpstream.hyrtv.cn/hygg/sd/live.m3u8",
-      "tvg_name": "河源公共",
-      "tvg_id": "河源公共",
-      "tvg_logo": "https://tb.zbds.top/logo/河源公共.png",
-      "group_title": "地方频道,"
-    },
-    {
-      "url": "http://tmpstream.hyrtv.cn/xwzh/sd/live.m3u8",
-      "tvg_name": "河源综合",
-      "tvg_id": "河源综合",
-      "tvg_logo": "https://tb.zbds.top/logo/河源综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -1654,14 +1717,14 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&fbl=",
+      "url": "https://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
       "tvg_name": "湖州文化娱乐",
       "tvg_id": "湖州文化娱乐",
       "tvg_logo": "https://tb.zbds.top/logo/湖州文化娱乐.png",
       "group_title": "地方频道,"
     },
     {
-      "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=",
+      "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
       "tvg_name": "湖州新闻综合",
       "tvg_id": "湖州新闻综合",
       "tvg_logo": "https://tb.zbds.top/logo/湖州新闻综合.png",
@@ -1808,6 +1871,13 @@
       "group_title": "地方频道,"
     },
     {
+      "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
+      "tvg_name": "白银综合",
+      "tvg_id": "白银综合",
+      "tvg_logo": "https://tb.zbds.top/logo/白银综合.png",
+      "group_title": "地方频道,"
+    },
+    {
       "url": "http://live.ynurl.com/video/s10016-YJTV-2/index.m3u8?zyund",
       "tvg_name": "盈江综合",
       "tvg_id": "盈江综合",
@@ -1871,6 +1941,13 @@
       "group_title": "地方频道,"
     },
     {
+      "url": "https://play.kankanlive.com/live/1659926941626981.m3u8",
+      "tvg_name": "秦安综合",
+      "tvg_id": "秦安综合",
+      "tvg_logo": "https://tb.zbds.top/logo/秦安综合.png",
+      "group_title": "地方频道,"
+    },
+    {
       "url": "http://ls.qingting.fm/live/276.m3u8",
       "tvg_name": "第一财经",
       "tvg_id": "第一财经",
@@ -1920,7 +1997,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10001-mstv1/index.m3u8?zyund",
+      "url": "http://live.ynurl.com/video/s10001-mstv1/index.m3u8",
       "tvg_name": "芒市综合",
       "tvg_id": "芒市综合",
       "tvg_logo": "https://tb.zbds.top/logo/芒市综合.png",
@@ -1959,6 +2036,13 @@
       "tvg_name": "苏州社会经济",
       "tvg_id": "苏州社会经济",
       "tvg_logo": "https://tb.zbds.top/logo/苏州社会经济.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "http://drive.mxmy.net:8888/udp/239.3.1.165:8001",
+      "tvg_name": "茶频道",
+      "tvg_id": "茶频道",
+      "tvg_logo": "https://tb.zbds.top/logo/茶频道.png",
       "group_title": "地方频道,"
     },
     {
@@ -2067,6 +2151,13 @@
       "group_title": "地方频道,"
     },
     {
+      "url": "https://play.kankanlive.com/live/1683944827526991.m3u8",
+      "tvg_name": "西峰综合",
+      "tvg_id": "西峰综合",
+      "tvg_logo": "https://tb.zbds.top/logo/西峰综合.png",
+      "group_title": "地方频道,"
+    },
+    {
       "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
       "tvg_name": "诸暨新闻综合",
       "tvg_id": "诸暨新闻综合",
@@ -2141,6 +2232,13 @@
       "tvg_name": "通海电视台",
       "tvg_id": "通海电视台",
       "tvg_logo": "https://tb.zbds.top/logo/通海电视台.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://play.kankanlive.com/live/1725005047185027.m3u8",
+      "tvg_name": "通渭综合",
+      "tvg_id": "通渭综合",
+      "tvg_logo": "https://tb.zbds.top/logo/通渭综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -2221,7 +2319,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://123.146.162.24:8013/tslslive/PU2vzMI/hls/live_sd.m3u8",
+      "url": "http://183.230.184.51:65500/tntv1.m3u8",
       "tvg_name": "重庆汽摩",
       "tvg_id": "重庆汽摩",
       "tvg_logo": "https://tb.zbds.top/logo/重庆汽摩.png",
@@ -2400,6 +2498,13 @@
       "tvg_name": "靖江新闻综合",
       "tvg_id": "靖江新闻综合",
       "tvg_logo": "https://tb.zbds.top/logo/靖江新闻综合.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "http://play.kankanlive.com/live/1692005762394912.m3u8",
+      "tvg_name": "靖远综合",
+      "tvg_id": "靖远综合",
+      "tvg_logo": "https://tb.zbds.top/logo/靖远综合.png",
       "group_title": "地方频道,"
     },
     {
