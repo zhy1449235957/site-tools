@@ -1,5 +1,5 @@
 {
-  "count": 1700,
+  "count": 1699,
   "list": [
     {
       "url": "https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8",
@@ -1714,7 +1714,7 @@
     {
       "url": "https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8",
       "tvg_id": "Canal25TV.es@SD",
-      "tvg_logo": "",
+      "tvg_logo": "https://i.imgur.com/p6YA5k0.png",
       "group_title": "Undefined,Canal"
     },
     {
@@ -2100,7 +2100,7 @@
     {
       "url": "https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8",
       "tvg_id": "CanalSanRoque.es@SD",
-      "tvg_logo": "",
+      "tvg_logo": "https://i.imgur.com/SN9kFKh.png",
       "group_title": "General,Canal"
     },
     {
@@ -3234,12 +3234,6 @@
       "tvg_id": "EcuaMundoRadioTV.ec@SD",
       "tvg_logo": "https://i.imgur.com/EMe5oWn.jpg",
       "group_title": "Music,EcuaMundo"
-    },
-    {
-      "url": "https://jireh-4-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8",
-      "tvg_id": "Ecuavisa.ec@SD",
-      "tvg_logo": "https://i.imgur.com/Hl5wowk.png",
-      "group_title": "General,Ecuavisa"
     },
     {
       "url": "https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8",

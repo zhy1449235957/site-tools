@@ -1,5 +1,5 @@
 {
-  "count": 372,
+  "count": 374,
   "list": [
     {
       "url": "http://120.238.94.10:9901/tsfile/live/1009_1.m3u8",
@@ -338,7 +338,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd",
+      "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
       "tvg_name": "兵团五师双河新闻综合",
       "tvg_id": "兵团五师双河新闻综合",
       "tvg_logo": "https://tb.zbds.top/logo/兵团五师双河新闻综合.png",
@@ -646,7 +646,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "https://stream.hrbtv.net/shpd/playlist.m3u8",
+      "url": "https://stream.hrbtv.net/shpd/sd/live.m3u8",
       "tvg_name": "哈尔滨生活",
       "tvg_id": "哈尔滨生活",
       "tvg_logo": "https://tb.zbds.top/logo/哈尔滨生活.png",
@@ -695,7 +695,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
+      "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
       "tvg_name": "固镇新闻",
       "tvg_id": "固镇新闻",
       "tvg_logo": "https://tb.zbds.top/logo/固镇新闻.png",
@@ -814,13 +814,6 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ahsz.tv/video/s10001-ggpd/index.m3u8",
-      "tvg_name": "宿州公共",
-      "tvg_id": "宿州公共",
-      "tvg_logo": "https://tb.zbds.top/logo/宿州公共.png",
-      "group_title": "地方频道,"
-    },
-    {
       "url": "http://live.ynurl.com/video/s10040-pbzh/index.m3u8?zyund",
       "tvg_name": "屏边综合",
       "tvg_id": "屏边综合",
@@ -849,7 +842,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10034-ESTV/index.m3u8",
+      "url": "http://live.ynurl.com/video/s10034-ESTV/index.m3u8?zyund",
       "tvg_name": "峨山电视",
       "tvg_id": "峨山电视",
       "tvg_logo": "https://tb.zbds.top/logo/峨山电视.png",
@@ -909,6 +902,13 @@
       "tvg_name": "平湖民生休闲",
       "tvg_id": "平湖民生休闲",
       "tvg_logo": "https://tb.zbds.top/logo/平湖民生休闲.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
+      "tvg_name": "平遥新闻综合",
+      "tvg_id": "平遥新闻综合",
+      "tvg_logo": "https://tb.zbds.top/logo/平遥新闻综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -1318,7 +1318,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "https://shyd.695847.xyz/cms001/ch00000090990000001490/index.m3u8?IASHttpSessionId=RR4967720251014100028031761&ispcode=12",
+      "url": "https://shyd.695847.xyz/cms001/ch00000090990000001193/index.m3u8?IASHttpSessionId=RR4967720251014100028031761&ispcode=12",
       "tvg_name": "欢笑剧场",
       "tvg_id": "欢笑剧场",
       "tvg_logo": "https://tb.zbds.top/logo/欢笑剧场.png",
@@ -1395,21 +1395,21 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10037-JCTV/index.m3u8?zyund",
+      "url": "http://live.ynurl.com/video/s10037-JCTV/index.m3u8",
       "tvg_name": "江川综合",
       "tvg_id": "江川综合",
       "tvg_logo": "https://tb.zbds.top/logo/江川综合.png",
       "group_title": "地方频道,"
     },
     {
-      "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=202509030900312c5ad926e30449e5b9405f27a3fde9a6&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20250903090031&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=106.13.250.83&SecurityKey=20250903090031&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=WX-A1-8.8.1-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=3712225a575d903704881b6443f50a06&ddCalcu=6307va1a02x52af2354a4567b51d89804307&sv=10004&ct=android",
+      "url": "https://mgtv.ottiptv.cc/migu/626064714.m3u8?migutoken=02cafbc9d94c9e5e26c383c50287313c55f7e68abea08e811428e9b13cd8e46f93919d1a0859b1c76d8e4e78e1f7b8a6f89d71daf38a8275ac7633b59bcdb7cbf189e3152afb4fa80fadf4b134",
       "tvg_name": "江苏城市",
       "tvg_id": "江苏城市",
       "tvg_logo": "https://tb.zbds.top/logo/江苏城市.png",
       "group_title": "地方频道,"
     },
     {
-      "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=20250903090031d7e536b9e78c4a42b0841922e44a4a36&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20250903090031&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=106.13.250.83&SecurityKey=20250903090031&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=WX-A1-8.8.1-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=d3e3bd992ebf554d360ba9b83b9b179d&ddCalcu=dd93v7ea13bbba9db93982be9bafb505643d&sv=10004&ct=android",
+      "url": "https://mgtv.ottiptv.cc/migu/628008321.m3u8?migutoken=2a14b3aabc488208548ee93104e880b74d4a395bfa44d7066aecd401da116ee25176f823087e3b4982d4720bd660d81bfff58ed9193c1df26c94a3e4f7a6c10952e5d975a5e4f6244fd9dcc62d",
       "tvg_name": "江苏教育",
       "tvg_id": "江苏教育",
       "tvg_logo": "https://tb.zbds.top/logo/江苏教育.png",
@@ -1462,6 +1462,20 @@
       "tvg_name": "河北都市",
       "tvg_id": "河北都市",
       "tvg_logo": "https://tb.zbds.top/logo/河北都市.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "http://tmpstream.hyrtv.cn/hygg/sd/live.m3u8",
+      "tvg_name": "河源公共",
+      "tvg_id": "河源公共",
+      "tvg_logo": "https://tb.zbds.top/logo/河源公共.png",
+      "group_title": "地方频道,"
+    },
+    {
+      "url": "http://tmpstream.hyrtv.cn/xwzh/sd/live.m3u8",
+      "tvg_name": "河源综合",
+      "tvg_id": "河源综合",
+      "tvg_logo": "https://tb.zbds.top/logo/河源综合.png",
       "group_title": "地方频道,"
     },
     {
@@ -1549,7 +1563,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8rn",
       "tvg_name": "浙江数码时代",
       "tvg_id": "浙江数码时代",
       "tvg_logo": "https://tb.zbds.top/logo/浙江数码时代.png",
@@ -1724,7 +1738,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
+      "url": "https://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
       "tvg_name": "湖州新闻综合",
       "tvg_id": "湖州新闻综合",
       "tvg_logo": "https://tb.zbds.top/logo/湖州新闻综合.png",
@@ -1941,7 +1955,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "https://play.kankanlive.com/live/1659926941626981.m3u8",
+      "url": "http://play.kankanlive.com/live/1683944827526991.m3u8",
       "tvg_name": "秦安综合",
       "tvg_id": "秦安综合",
       "tvg_logo": "https://tb.zbds.top/logo/秦安综合.png",
@@ -1997,7 +2011,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10001-mstv1/index.m3u8",
+      "url": "http://live.ynurl.com/video/s10001-mstv1/index.m3u8?zyund",
       "tvg_name": "芒市综合",
       "tvg_id": "芒市综合",
       "tvg_logo": "https://tb.zbds.top/logo/芒市综合.png",
@@ -2095,7 +2109,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10019-mzdst/index.m3u8?zyund",
+      "url": "http://live.ynurl.com/video/s10019-mzdst/index.m3u8",
       "tvg_name": "蒙自综合",
       "tvg_id": "蒙自综合",
       "tvg_logo": "https://tb.zbds.top/logo/蒙自综合.png",
@@ -2214,7 +2228,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://gslbmgsplive.miguvideo.com/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=20250903090032646047095bc64a1c968e703401c7fec1&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20250903090032&Channel_ID=0116_2600037000-99000-200300220100002&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=106.13.250.83&SecurityKey=20250903090032&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=WX-A1-8.8.1-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=c19beb3ac61dd99e40036c371af55211&ddCalcu=1c11v29a5bx5eafba31a7c36c16d3d09094e&sv=10004&ct=android",
+      "url": "https://mgtv.ottiptv.cc/migu/639731715.m3u8?migutoken=70f90182e47785fca234628a083c2a775b48319c0603f2641b5a891ba90b43816e51fb1b07cad8793011132425ebbc0f1568b3bc433d2f04e40344c5fe163be8bf6490e14ab6b96b4419f3f134",
       "tvg_name": "连云港新闻综合",
       "tvg_id": "连云港新闻综合",
       "tvg_logo": "https://tb.zbds.top/logo/连云港新闻综合.png",
@@ -2319,7 +2333,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://183.230.184.51:65500/tntv1.m3u8",
+      "url": "http://123.146.162.24:8013/tslslive/PU2vzMI/hls/live_sd.m3u8",
       "tvg_name": "重庆汽摩",
       "tvg_id": "重庆汽摩",
       "tvg_logo": "https://tb.zbds.top/logo/重庆汽摩.png",
@@ -2340,7 +2354,7 @@
       "group_title": "地方频道,"
     },
     {
-      "url": "http://live.ynurl.com/video/s10041-JPTV/index.m3u8?zyund",
+      "url": "http://live.ynurl.com/video/s10041-JPTV/index.m3u8",
       "tvg_name": "金平综合",
       "tvg_id": "金平综合",
       "tvg_logo": "https://tb.zbds.top/logo/金平综合.png",

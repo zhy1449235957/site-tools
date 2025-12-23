@@ -1,5 +1,5 @@
 {
-  "count": 2347,
+  "count": 2346,
   "list": [
     {
       "url": "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8",
@@ -11048,12 +11048,6 @@
       "url": "http://87.255.35.150:18891",
       "tvg_id": "StarSports1.in@HD",
       "tvg_logo": "https://i.imgur.com/E5jjKHI.png",
-      "group_title": "Sports,Star"
-    },
-    {
-      "url": "http://87.255.35.150:18828",
-      "tvg_id": "StarSports2.in@HD",
-      "tvg_logo": "https://i.imgur.com/5En7pOI.png",
       "group_title": "Sports,Star"
     },
     {

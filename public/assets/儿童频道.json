@@ -1,5 +1,5 @@
 {
-  "count": 11,
+  "count": 16,
   "list": [
     {
       "url": "http://58.57.40.22:9901/tsfile/live/1060_1.m3u8",
@@ -37,10 +37,31 @@
       "group_title": "儿童频道,"
     },
     {
-      "url": "https://live.metshop.top/huya/11342413",
+      "url": "http://www.douzhicloud.site:35455/huya/11601966",
+      "tvg_name": "七龙珠",
+      "tvg_id": "七龙珠",
+      "tvg_logo": "https://tb.zbds.top/logo/七龙珠.png",
+      "group_title": "儿童频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11342413",
       "tvg_name": "中华小当家",
       "tvg_id": "中华小当家",
       "tvg_logo": "https://tb.zbds.top/logo/中华小当家.png",
+      "group_title": "儿童频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/11601963",
+      "tvg_name": "哆啦A梦",
+      "tvg_id": "哆啦A梦",
+      "tvg_logo": "https://tb.zbds.top/logo/哆啦A梦.png",
+      "group_title": "儿童频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/23865080",
+      "tvg_name": "喜羊羊与灰太狼",
+      "tvg_id": "喜羊羊与灰太狼",
+      "tvg_logo": "https://tb.zbds.top/logo/喜羊羊与灰太狼.png",
       "group_title": "儿童频道,"
     },
     {
@@ -51,10 +72,10 @@
       "group_title": "儿童频道,"
     },
     {
-      "url": "https://live.iill.top/huya/11352879",
-      "tvg_name": "猫和老鼠",
-      "tvg_id": "猫和老鼠",
-      "tvg_logo": "https://tb.zbds.top/logo/猫和老鼠.png",
+      "url": "http://www.douzhicloud.site:35455/yy/1382735626",
+      "tvg_name": "灌篮高手",
+      "tvg_id": "灌篮高手",
+      "tvg_logo": "https://tb.zbds.top/logo/灌篮高手.png",
       "group_title": "儿童频道,"
     },
     {
@@ -62,6 +83,20 @@
       "tvg_name": "福州少儿",
       "tvg_id": "福州少儿",
       "tvg_logo": "https://tb.zbds.top/logo/福州少儿.png",
+      "group_title": "儿童频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/huya/23749096",
+      "tvg_name": "精灵宝可梦",
+      "tvg_id": "精灵宝可梦",
+      "tvg_logo": "https://tb.zbds.top/logo/精灵宝可梦.png",
+      "group_title": "儿童频道,"
+    },
+    {
+      "url": "http://www.douzhicloud.site:35455/bilibili/30837590",
+      "tvg_name": "蜡笔小新",
+      "tvg_id": "蜡笔小新",
+      "tvg_logo": "https://tb.zbds.top/logo/蜡笔小新.png",
       "group_title": "儿童频道,"
     },
     {
