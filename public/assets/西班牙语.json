@@ -53,6 +53,7 @@
       "url": "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8",
       "tvg_id": "12tv.es@SD",
       "tvg_logo": "https://i.imgur.com/VSTgXsh.png",
+      "http_referrer": "https://www.12tv.es/",
       "group_title": "General,12tv#EXTVLCOPT:http-referrer"
     },
     {
@@ -149,6 +150,7 @@
       "url": "https://www.streaming101tv.es:19360/antequera/antequera.m3u8",
       "tvg_id": "101tvAntequera.es@SD",
       "tvg_logo": "https://i.imgur.com/GzI3RC4.png",
+      "http_referrer": "https://www.101tv.es/antequera/",
       "group_title": "General,101tv",
       "Antequera\r\n#EXTVLCOPT:http_referrer": "https://www.101tv.es/antequera/"
     },
@@ -168,6 +170,7 @@
       "url": "https://liveingesta318.cdnmedia.tv/101weblive/smil:malaga.smil/playlist.m3u8",
       "tvg_id": "101tvMalaga.es@SD",
       "tvg_logo": "https://i.imgur.com/GzI3RC4.png",
+      "http_referrer": "https://player.instantvideocloud.net/",
       "group_title": "News,101tv",
       "Malaga\r\n#EXTVLCOPT:http_referrer": "https://player.instantvideocloud.net/"
     },
@@ -181,6 +184,7 @@
       "url": "https://liveingesta318.cdnmedia.tv/101weblive/smil:sevilla.smil/playlist.m3u8",
       "tvg_id": "101tvSevilla.es@SD",
       "tvg_logo": "https://i.imgur.com/GzI3RC4.png",
+      "http_referrer": "https://player.instantvideocloud.net/",
       "group_title": "General,101tv",
       "Sevilla\r\n#EXTVLCOPT:http_referrer": "https://player.instantvideocloud.net/"
     },
@@ -206,6 +210,7 @@
       "url": "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true",
       "tvg_id": "A24.ar@SD",
       "tvg_logo": "https://i.imgur.com/LnXQkIU.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,A24",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -273,6 +278,7 @@
       "url": "https://acentotv01.streamprolive.com/hls/live.m3u8",
       "tvg_id": "AcentoTV.do@SD",
       "tvg_logo": "https://i.imgur.com/jhiZfHf.png",
+      "http_referrer": "https://acentotv01.streamprolive.com/i/cp/hls/player.html",
       "group_title": "News,Acento",
       "TV\r\n#EXTVLCOPT:http_referrer": "https://acentotv01.streamprolive.com/i/cp/hls/player.html"
     },
@@ -466,6 +472,7 @@
       "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
       "tvg_id": "AmericaTV.ar@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/512px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,America",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -1745,6 +1752,7 @@
       "url": "https://stream.castr.com/653d77dcde70014f52ad1e19/live_bf24d4208d8611eeb116dbe87aa63be0/rewind-3600.m3u8",
       "tvg_id": "Canal28.mx@SD",
       "tvg_logo": "https://i.imgur.com/lr4MZFg.png",
+      "http_referrer": "https://player.castr.com/live_bf24d4208d8611eeb116dbe87aa63be0",
       "group_title": "General,Canal",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/live_bf24d4208d8611eeb116dbe87aa63be0"
     },
@@ -1920,6 +1928,7 @@
       "url": "https://s5.mexside.net:1936/canal14/canal14/playlist.m3u8",
       "tvg_id": "XHSPRTDT1.mx@SD",
       "tvg_logo": "https://i.imgur.com/AWLWu91.png",
+      "http_referrer": "https://www.canalcatorce.tv/",
       "group_title": "Culture;Education,Canal",
       "Catorce\r\n#EXTVLCOPT:http_referrer": "https://www.canalcatorce.tv/"
     },
@@ -2173,6 +2182,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/canaltro2live/smil:live.smil/playlist.m3u8",
       "tvg_id": "CanalTRO.co@SD",
       "tvg_logo": "https://i.imgur.com/ZS5WTCd.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Canal",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -2180,6 +2190,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8",
       "tvg_id": "CanalTROPlus.co@SD",
       "tvg_logo": "https://i.imgur.com/Vs1H6bK.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "Entertainment,Canal",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-user-agent": "Mozilla/5.0"
     },
@@ -2913,6 +2924,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/cristovisiontvlive/smil:rtmp01.smil/playlist.m3u8",
       "tvg_id": "Cristovision.co@SD",
       "tvg_logo": "https://i.imgur.com/XIhCUY9.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "Religious,Cristovisión",
       "(480p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -3070,6 +3082,8 @@
       "url": "https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8",
       "tvg_id": "Digital15.do@SD",
       "tvg_logo": "https://i.imgur.com/v3mkmZa.png",
+      "http_referrer": "https://telemicro.com.do/players/5tv/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Digital",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://telemicro.com.do/players/5tv/#EXTVLCOPT:http-user-agent"
     },
@@ -3287,6 +3301,7 @@
       "url": "https://nuevodiario01.streamprolive.com/hls/live.m3u8",
       "tvg_id": "ElNuevoDiarioTV.do@SD",
       "tvg_logo": "https://i.imgur.com/yjuTl6N.png",
+      "http_referrer": "https://nuevodiario01.streamprolive.com/i/cp/hls/player.html",
       "group_title": "News,El",
       "(480p)\r\n#EXTVLCOPT:http_referrer": "https://nuevodiario01.streamprolive.com/i/cp/hls/player.html"
     },
@@ -3474,6 +3489,7 @@
       "url": "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8",
       "tvg_id": "EsTuTele.es@SD",
       "tvg_logo": "https://i.imgur.com/bsAbcmC.png",
+      "http_referrer": "https://player.streamingconnect.com/",
       "group_title": "General,EsTuTele",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://player.streamingconnect.com/"
     },
@@ -3829,6 +3845,7 @@
       "url": "https://pistream.ddns.net/hls/stream.m3u8",
       "tvg_id": "GikTVMX.mx@SD",
       "tvg_logo": "https://i.imgur.com/Gwz78jZ.png",
+      "http_referrer": "https://giktvmx.g3radio.mx",
       "group_title": "Animation;Culture;Entertainment,GikTVMx",
       "(480p)\r\n#EXTVLCOPT:http_referrer": "https://giktvmx.g3radio.mx"
     },
@@ -3848,6 +3865,8 @@
       "url": "https://stream.castr.com/6809124f3f3e7e594c63cf15/live_8e5d0b50206a11f08690576446b3c082/index.fmp4.m3u8",
       "tvg_id": "GlobalSocialTV.do@SD",
       "tvg_logo": "https://imgur.com/sGN1NbR.png",
+      "http_referrer": "https://player.castr.com/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Global",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/#EXTVLCOPT:http-user-agent"
     },
@@ -4887,6 +4906,7 @@
       "url": "https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8",
       "tvg_id": "MakroDigitalTelevision.ec@SD",
       "tvg_logo": "https://makrodigitaltelevision.com/logo.jpg",
+      "http_referrer": "https://makrodigitaltelevision.com",
       "group_title": "Entertainment,MakroDigital",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://makrodigitaltelevision.com"
     },
@@ -5242,6 +5262,8 @@
       "url": "https://stream.castr.com/5da89a909db964293ad13301/live_8252710021ba11f0b7e18b4de1df97ab/index.fmp4.m3u8",
       "tvg_id": "MocaVisionCanal48.do@SD",
       "tvg_logo": "https://i.imgur.com/vclDXV7.jpeg",
+      "http_referrer": "https://player.castr.com/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Moca",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/#EXTVLCOPT:http-user-agent"
     },
@@ -6407,6 +6429,7 @@
       "url": "https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8",
       "tvg_id": "PopularTVMurcia.es@SD",
       "tvg_logo": "https://i.imgur.com/jFg9dGO.png",
+      "http_referrer": "https://player.streamingconnect.com/",
       "group_title": "Undefined,Popular",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.streamingconnect.com/"
     },
@@ -6756,6 +6779,7 @@
       "url": "https://signal.suyaitv.cl/live/26/playlist.m3u8?password=9PcdCnFxUe&username=ZZDemoIPTVGH",
       "tvg_id": "RadioSuyaiTV.cl@HD",
       "tvg_logo": "",
+      "http_referrer": "https://radio.suyaitv.cl",
       "group_title": "Culture;Music,Radio",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://radio.suyaitv.cl"
     },
@@ -7075,6 +7099,7 @@
       "url": "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/rpptv/rpptv.smil/playlist.m3u8",
       "tvg_id": "RPPTV.pe@SD",
       "tvg_logo": "https://i.imgur.com/oBz3CgE.png",
+      "http_referrer": "https://rpp.pe/tv.html",
       "group_title": "News,RPP",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://rpp.pe/tv.html"
     },
@@ -7172,6 +7197,7 @@
       "url": "https://stream.castr.com/627a72d21914543be01c1720/live_e2ae1780dc2a11eca660b7b17b7952a5/index.m3u8",
       "tvg_id": "RTVManilva.es@SD",
       "tvg_logo": "https://i.imgur.com/zKgrnXx.png",
+      "http_referrer": "https://player.castr.com/live_e2ae1780dc2a11eca660b7b17b7952a5",
       "group_title": "General,RTV",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/live_e2ae1780dc2a11eca660b7b17b7952a5"
     },
@@ -7371,6 +7397,8 @@
       "url": "https://live20.bozztv.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8",
       "tvg_id": "SILTV.gt@SD",
       "tvg_logo": "https://i.imgur.com/tWZXRVu.png",
+      "http_referrer": "https://www.facebook.com/Siltv32",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,SIL",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://www.facebook.com/Siltv32#EXTVLCOPT:http-user-agent"
     },
@@ -7702,6 +7730,7 @@
       "url": "https://signal.suyaitv.cl/live/35/playlist.m3u8?password=9PcdCnFxUe&username=ZZDemoIPTVGH",
       "tvg_id": "SuyaiTV.cl@SD",
       "tvg_logo": "https://suyaitv.cl/wp-content/uploads/2024/10/ico_Suyai_TV_512.png",
+      "http_referrer": "https://suyaitv.cl",
       "group_title": "Culture,Suyai",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://suyaitv.cl"
     },
@@ -7733,6 +7762,7 @@
       "url": "https://tv.webtuya.com:3726/hybrid/play.m3u8",
       "tvg_id": "TAMTV.ve@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png",
+      "http_referrer": "https://tamtv.com.ve",
       "group_title": "General,TAM",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://tamtv.com.ve"
     },
@@ -7794,6 +7824,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8",
       "tvg_id": "TeleAmiga.co@SD",
       "tvg_logo": "https://i.imgur.com/gBZFZNv.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "Culture,Tele",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7861,6 +7892,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:dvrlive.smil/playlist.m3u8?DVR=",
       "tvg_id": "TeleVid.co@SD",
       "tvg_logo": "https://i.imgur.com/kVHJU5V.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "Religious,Tele",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7868,6 +7900,7 @@
       "url": "https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8",
       "tvg_id": "TeleYucatan.mx@SD",
       "tvg_logo": "https://i.imgur.com/XkpDSmO.png",
+      "http_referrer": "https://www.teleyucatan.gob.mx/",
       "group_title": "Undefined,Tele",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://www.teleyucatan.gob.mx/"
     },
@@ -7881,6 +7914,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8",
       "tvg_id": "Teleantioquia.co@SD",
       "tvg_logo": "https://i.imgur.com/qCVZdar.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Teleantioquia",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7888,6 +7922,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:live.smil/playlist.m3u8?DVR=",
       "tvg_id": "Teleantioquia2.co@SD",
       "tvg_logo": "https://i.imgur.com/weLuMcS.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Teleantioquia",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7901,6 +7936,7 @@
       "url": "https://backend-server-dot-telearuba-app.appspot.com/media/livestream13/playlist.m3u8",
       "tvg_id": "Telearuba.aw@SD",
       "tvg_logo": "https://i.imgur.com/PY3P0aM.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Telearuba",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7914,6 +7950,7 @@
       "url": "https://tbilbo.dyndns.org/hls/stream.m3u8",
       "tvg_id": "TeleBilbao.es@SD",
       "tvg_logo": "https://i.imgur.com/x2HmBq1.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,TeleBilbao",
       "(384p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7945,6 +7982,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/telecafelive/smil:dvrlive.smil/playlist.m3u8",
       "tvg_id": "Telecafe.co@SD",
       "tvg_logo": "https://i.imgur.com/z18LRqM.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Telecafé",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7970,6 +8008,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp01.smil/playlist.m3u8",
       "tvg_id": "Telecaribe.co@SD",
       "tvg_logo": "https://i.imgur.com/E35cXHt.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Telecaribe",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7977,6 +8016,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8",
       "tvg_id": "TelecaribePlus.co@SD",
       "tvg_logo": "https://i.imgur.com/su7Y5bC.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Telecaribe",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -7990,6 +8030,8 @@
       "url": "https://live4.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8",
       "tvg_id": "Telecentro.do@SD",
       "tvg_logo": "https://i.imgur.com/F17zNXh.png",
+      "http_referrer": "https://telemicro.com.do/players/5tv/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Telecentro",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://telemicro.com.do/players/5tv/#EXTVLCOPT:http-user-agent"
     },
@@ -8117,6 +8159,7 @@
       "url": "https://live.telelima.net/TL_GRUPO-MVCE/index.m3u8",
       "tvg_id": "Telelima.pe@SD",
       "tvg_logo": "https://i.imgur.com/HzWRvXc.png",
+      "http_referrer": "https://www.telelima.pe/",
       "group_title": "General,Telelima",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://www.telelima.pe/"
     },
@@ -8178,6 +8221,8 @@
       "url": "https://live4.telemicro.com.do/live/telemicrocast_1080p/playlist.m3u8",
       "tvg_id": "Telemicro.do@SD",
       "tvg_logo": "https://i.imgur.com/WhgySAk.png",
+      "http_referrer": "https://telemicro.com.do/players/5tv/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Telemicro",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://telemicro.com.do/players/5tv/#EXTVLCOPT:http-user-agent"
     },
@@ -8311,6 +8356,7 @@
       "url": "https://k20.usastreams.com:8081/telered/index.m3u8",
       "tvg_id": "TeleredTelevision.cr@SD",
       "tvg_logo": "https://i.imgur.com/cIvfnsa.jpg",
+      "http_referrer": "https://teleredtelevision.com/",
       "group_title": "General,Telered",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://teleredtelevision.com/"
     },
@@ -8384,6 +8430,7 @@
       "url": "https://telesurnew.b-cdn.net/hls/moquegua.m3u8",
       "tvg_id": "TelesurMoquegua.pe@SD",
       "tvg_logo": "https://i.imgur.com/bbhgIN4.png",
+      "http_referrer": "https://www.telesur.com.pe/",
       "group_title": "Undefined,Telesur",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://www.telesur.com.pe/"
     },
@@ -8391,6 +8438,7 @@
       "url": "https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8",
       "tvg_id": "Teletica7.cr@SD",
       "tvg_logo": "https://i.imgur.com/ctnvE3c.png",
+      "http_referrer": "https://bradmax.com/client/embed-player/c7c83ebb46fa89529a7383d933e2038729f8e4c9_13428?id",
       "group_title": "General,Teletica",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://bradmax.com/client/embed-player/c7c83ebb46fa89529a7383d933e2038729f8e4c9_13428?id"
     },
@@ -8410,6 +8458,7 @@
       "url": "http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8",
       "tvg_id": "Teleunion.do@SD",
       "tvg_logo": "https://i.imgur.com/vTfxkjW.png",
+      "http_referrer": "https://teleuniontvrd.com/portal/",
       "group_title": "General,Teleunion",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://teleuniontvrd.com/portal/"
     },
@@ -8429,6 +8478,8 @@
       "url": "https://stream.castr.com/5da89a909db964293ad13301/live_aec52a7076c411f0a58c4101395f61cc/index.fmp4.m3u8",
       "tvg_id": "TeleviaductoCanal3.do@SD",
       "tvg_logo": "https://i.imgur.com/M9A6hqR.png",
+      "http_referrer": "https://player.castr.com/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Televiaducto",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/#EXTVLCOPT:http-user-agent"
     },
@@ -8436,6 +8487,8 @@
       "url": "https://stream.castr.com/5ec16b5935bd933ad25fdd37/live_35cdedd0092a11f089a6e578a102a00d/index.fmp4.m3u8",
       "tvg_id": "TeleviaductoCanal14.do@SD",
       "tvg_logo": "https://i.imgur.com/M9A6hqR.png",
+      "http_referrer": "https://player.castr.com/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Televiaducto",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/#EXTVLCOPT:http-user-agent"
     },
@@ -8455,6 +8508,7 @@
       "url": "https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8",
       "tvg_id": "TeleVigo.es@SD",
       "tvg_logo": "https://i.imgur.com/4iVmlFa.png",
+      "http_referrer": "http://www.televigo.com",
       "group_title": "Undefined,TeleVigo",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "http://www.televigo.com"
     },
@@ -8612,6 +8666,8 @@
       "url": "https://stream.castr.com/5da89a909db964293ad13301/live_3d61f47076c511f089458d738ae60887/index.fmp4.m3u8",
       "tvg_id": "TNECanal58.do@SD",
       "tvg_logo": "https://i.imgur.com/rSIB579.jpeg",
+      "http_referrer": "https://player.castr.com/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,TNE",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/#EXTVLCOPT:http-user-agent"
     },
@@ -8697,6 +8753,7 @@
       "url": "https://liveingesta118.cdnmedia.tv/trivision36live/smil:dvrlive.smil/playlist.m3u8?DVR=",
       "tvg_id": "Trivision36.cr@SD",
       "tvg_logo": "https://i.imgur.com/aadWnIx.jpg",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Trivisión",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -8962,6 +9019,7 @@
       "url": "https://stream.castr.com/6540085553d46d4f7a2ec2e5/live_ab3fd7a07fff11eea3d485758bf6a333/index.fmp4.m3u8",
       "tvg_id": "TVEstrella.hn@SD",
       "tvg_logo": "https://i.imgur.com/QqSR7l7.png",
+      "http_referrer": "https://player.castr.com/live_ab3fd7a07fff11eea3d485758bf6a333",
       "group_title": "Religious,TV",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/live_ab3fd7a07fff11eea3d485758bf6a333"
     },
@@ -9131,6 +9189,7 @@
       "url": "https://cdnhd.iblups.com/hls/777b4d4cc0984575a7d14f6ee57dbcaf7.m3u8",
       "tvg_id": "TVPeru.pe@SD",
       "tvg_logo": "https://i.imgur.com/6io0IrX.png",
+      "http_referrer": "http://tvperu.gob.pe/",
       "group_title": "General,TV",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "http://tvperu.gob.pe/"
     },
@@ -9138,6 +9197,7 @@
       "url": "https://cdnhd.iblups.com/hls/ee2450c81e554f4cae0e6292106993c27.m3u8",
       "tvg_id": "TVPeruInternacional.pe@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/TV_Per%C3%BA_Internacional_2019_-_copia.png/512px-TV_Per%C3%BA_Internacional_2019_-_copia.png",
+      "http_referrer": "https://www.tvperu.gob.pe/internacional",
       "group_title": "General,TV",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://www.tvperu.gob.pe/internacional"
     },
@@ -9145,6 +9205,7 @@
       "url": "https://cdnhd.iblups.com/hls/902c1a0395264f269f1160efa00660e47.m3u8",
       "tvg_id": "TVPeruNoticias.pe@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/512px-TV_Per%C3%BA_Noticias_-_2019_logo.png",
+      "http_referrer": "http://www.tvperu.gob.pe/noticias",
       "group_title": "News,TV",
       "(360p)\r\n#EXTVLCOPT:http_referrer": "http://www.tvperu.gob.pe/noticias"
     },
@@ -9260,6 +9321,7 @@
       "url": "https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8",
       "tvg_id": "TVCNetwork.sv@SD",
       "tvg_logo": "https://i.imgur.com/S1xiWB3.png",
+      "http_referrer": "https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75",
       "group_title": "General,TVC",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75"
     },
@@ -9369,6 +9431,7 @@
       "url": "https://5ff3d9babae13.streamlock.net/8014/8014/playlist.m3u8",
       "tvg_id": "TVOSanVicente.cl@SD",
       "tvg_logo": "https://i.imgur.com/PCVWtHd.png",
+      "http_referrer": "http://www.tvosanvicente.cl/",
       "group_title": "Undefined,TVO",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "http://www.tvosanvicente.cl/"
     },
@@ -9520,6 +9583,7 @@
       "url": "https://live.enhdtv.com:8081/8026/tracks-v1a1/mono.m3u8",
       "tvg_id": "UMSATVUInternacional.bo@HD",
       "tvg_logo": "https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t",
+      "http_referrer": "https://tvu.umsa.bo/tvu-internacional",
       "group_title": "Documentary;Education;Science,UMSA",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://tvu.umsa.bo/tvu-internacional"
     },
@@ -9527,6 +9591,7 @@
       "url": "https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8",
       "tvg_id": "UMSATVULP.bo@SD",
       "tvg_logo": "https://tvu.umsa.bo/documents/780216/12171558/logo+tvu+icon.png/4367e79e-4541-d340-0e82-3943b73e7b18?t",
+      "http_referrer": "https://tvu.umsa.bo/en-vivo",
       "group_title": "Culture;Education;News,UMSA",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://tvu.umsa.bo/en-vivo"
     },
@@ -9648,6 +9713,7 @@
       "url": "https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8",
       "tvg_id": "UPEATV.bo@SD",
       "tvg_logo": "https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png",
+      "http_referrer": "https://tv.upea.bo/live",
       "group_title": "Undefined,UPEA",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://tv.upea.bo/live"
     },
@@ -9841,6 +9907,7 @@
       "url": "https://5ff3d9babae13.streamlock.net/jwagpqxehu/jwagpqxehu/playlist.m3u8",
       "tvg_id": "VisionPlusTV.cl@SD",
       "tvg_logo": "https://i.imgur.com/mpNcG5F.png",
+      "http_referrer": "https://visionplustv.cl/",
       "group_title": "Undefined,Vision",
       "(1080i)\r\n#EXTVLCOPT:http_referrer": "https://visionplustv.cl/"
     },
@@ -10100,6 +10167,7 @@
       "url": "http://190.104.15.135/0.ts",
       "tvg_id": "XTOTV.bo@SD",
       "tvg_logo": "https://i.imgur.com/MLwLlWl.png",
+      "http_referrer": "https://www.sccbolivia.com/",
       "group_title": "Undefined,XTOTV",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://www.sccbolivia.com/"
     },
@@ -10113,6 +10181,7 @@
       "url": "https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8",
       "tvg_id": "XtremaAccion.ar@SD",
       "tvg_logo": "https://i.imgur.com/z5NwizH.png",
+      "http_referrer": "https://xtrematv.com/?p",
       "group_title": "Movies,Xtrema",
       "Accion\r\n#EXTVLCOPT:http_referrer": "https://xtrematv.com/?p"
     },
@@ -10120,6 +10189,7 @@
       "url": "https://stmv6.voxtvhd.com.br/xtremaanimal/xtremaanimal/playlist.m3u8",
       "tvg_id": "XtremaAnimal.ar@SD",
       "tvg_logo": "https://i.imgur.com/HQxKLlK.png",
+      "http_referrer": "https://xtrematv.com/?p",
       "group_title": "Documentary;Science,Xtrema",
       "Animal\r\n#EXTVLCOPT:http_referrer": "https://xtrematv.com/?p"
     },
@@ -10127,6 +10197,7 @@
       "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8",
       "tvg_id": "XtremaCartoons.ar@SD",
       "tvg_logo": "https://i.imgur.com/X2d8y4e.png",
+      "http_referrer": "https://xtrematv.com/?p",
       "group_title": "Animation;Kids,Xtrema",
       "Cartoons\r\n#EXTVLCOPT:http_referrer": "https://xtrematv.com/?p"
     },
@@ -10134,6 +10205,7 @@
       "url": "https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8",
       "tvg_id": "XtremaCineClasico.ar@SD",
       "tvg_logo": "https://i.imgur.com/j91M4Yf.png",
+      "http_referrer": "https://xtrematv.com/?p",
       "group_title": "Classic;Movies,Xtrema",
       "Clasico\r\n#EXTVLCOPT:http_referrer": "https://xtrematv.com/?p"
     },
@@ -10141,6 +10213,7 @@
       "url": "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8",
       "tvg_id": "XtremaTerror.ar@SD",
       "tvg_logo": "https://i.imgur.com/FcaTUym.png",
+      "http_referrer": "https://xtrematv.com/?p",
       "group_title": "Movies,Xtrema",
       "Terror\r\n#EXTVLCOPT:http_referrer": "https://xtrematv.com/?p"
     },
@@ -10214,6 +10287,7 @@
       "url": "https://canalzoom.smoothcloud.co:3027/live/canalzoombr1live.m3u8",
       "tvg_id": "Zoom.co@SD",
       "tvg_logo": "https://i.imgur.com/euy5zp6.png",
+      "http_referrer": "https://canalzoom.org/senal-en-vivo",
       "group_title": "Education,Zoom",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://canalzoom.org/senal-en-vivo"
     },

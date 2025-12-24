@@ -5,6 +5,8 @@
       "url": "https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8",
       "tvg_id": "2MMonde.ma@SD",
       "tvg_logo": "https://i.imgur.com/MvpntzA.png",
+      "http_referrer": "http://www.radio2m.ma/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,2M",
       "Monde\r\n#EXTVLCOPT:http_referrer": "http://www.radio2m.ma/#EXTVLCOPT:http-user-agent"
     },
@@ -306,6 +308,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMAlsace.fr@SD",
       "tvg_logo": "https://i.imgur.com/iRsbEpg.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -319,6 +322,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMDICIAlpesduSud.fr@SD",
       "tvg_logo": "https://i.imgur.com/bV77l68.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -326,6 +330,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMDICIHauteProvence.fr@SD",
       "tvg_logo": "https://i.imgur.com/bV77l68.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -333,6 +338,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMGrandLille.fr@SD",
       "tvg_logo": "https://i.imgur.com/HE5xP0r.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -340,6 +346,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMGrandLittoral.fr@SD",
       "tvg_logo": "https://i.imgur.com/j7F9MwH.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -353,6 +360,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMMarseille.fr@SD",
       "tvg_logo": "https://i.imgur.com/h7t0l6q.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -360,6 +368,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMCotedAzur.fr@SD",
       "tvg_logo": "https://i.imgur.com/iiVFvIw.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -367,6 +376,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMNormandie.fr@SD",
       "tvg_logo": "https://i.imgur.com/WWWQ44G.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -374,6 +384,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMTechCo.fr@SD",
       "tvg_logo": "https://i.imgur.com/FQ0FpXV.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News;Science,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -381,6 +392,7 @@
       "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE",
       "tvg_id": "BFMVar.fr@SD",
       "tvg_logo": "https://i.imgur.com/vp1oVj3.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,BFM",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -2212,6 +2224,8 @@
       "url": "https://stream.castr.com/6358a30fa50e3ae11b6d0424/live_e05d20809c3611edadb72177341481c3/index.m3u8",
       "tvg_id": "RTG2.gn@SD",
       "tvg_logo": "https://i.imgur.com/E1sMcXz.png",
+      "http_referrer": "https://player.castr.com/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTG",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/#EXTVLCOPT:http-user-agent"
     },

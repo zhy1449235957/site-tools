@@ -1,5 +1,5 @@
 {
-  "count": 253,
+  "count": 254,
   "list": [
     {
       "url": "https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8",
@@ -300,6 +300,12 @@
       "tvg_id": "GhostTV.br@SD",
       "tvg_logo": "https://i.imgur.com/ZVO8GVI.png",
       "group_title": "Movies,Ghost"
+    },
+    {
+      "url": "http://45.235.0.78/Gloob/playlist.m3u8",
+      "tvg_id": "Gloob.br@SD",
+      "tvg_logo": "https://i.imgur.com/N1BUULh.png",
+      "group_title": "Kids,Gloob"
     },
     {
       "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
@@ -605,6 +611,7 @@
       "url": "http://168.205.87.198:8555/live/1368/123456/150.m3u8",
       "tvg_id": "RedeCNTSalvador.br@SD",
       "tvg_logo": "https://i.imgur.com/jcasAmw.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Rede",
       "(576i)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -672,6 +679,7 @@
       "url": "https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8",
       "tvg_id": "RTP1.pt@SD",
       "tvg_logo": "https://i.imgur.com/w7GV86i.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTP",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -679,6 +687,7 @@
       "url": "https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8",
       "tvg_id": "RTP2.pt@SD",
       "tvg_logo": "https://i.imgur.com/T6WUqdn.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTP",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -686,6 +695,7 @@
       "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8",
       "tvg_id": "RTPAcores.pt@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/RTP_A%C3%A7ores_%282016%29.svg/512px-RTP_A%C3%A7ores_%282016%29.svg.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTP",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -693,6 +703,7 @@
       "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8",
       "tvg_id": "RTPAfrica.pt@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/RTP_%C3%81frica_2016_%28Reduced_Version%29.svg/512px-RTP_%C3%81frica_2016_%28Reduced_Version%29.svg.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTP",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -700,6 +711,7 @@
       "url": "https://viamotionhsi.netplus.ch/live/eds/rtpi/browser-HLS8/rtpi.m3u8",
       "tvg_id": "RTPInternacional.pt@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/RTP_Internacional_2016_%28Reduced_Version%29.svg/512px-RTP_Internacional_2016_%28Reduced_Version%29.svg.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTP",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -707,6 +719,7 @@
       "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8",
       "tvg_id": "RTPMadeira.pt@SD",
       "tvg_logo": "https://i.imgur.com/nJNWTqA.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTP",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -714,6 +727,7 @@
       "url": "https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8",
       "tvg_id": "RTPMemoria.pt@SD",
       "tvg_logo": "https://i.imgur.com/jCpfdiJ.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,RTP",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -772,7 +786,7 @@
       "group_title": "Undefined,SIC"
     },
     {
-      "url": "https://cdn.jmvstream.com/w/AVJ-12952/playlist/playlist.m3u8",
+      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8",
       "tvg_id": "STZTV.br@SD",
       "tvg_logo": "https://i.imgur.com/SeF2I7q.png",
       "group_title": "Culture;News,STZ"
@@ -871,6 +885,7 @@
       "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8",
       "tvg_id": "TVBahia.br@HD",
       "tvg_logo": "https://i.imgur.com/sJOrvHg.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "Undefined,TV",
       "(1080i)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -974,6 +989,7 @@
       "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8",
       "tvg_id": "TVCidadeVerdeCuiaba.br@SD",
       "tvg_logo": "https://i.imgur.com/e67h04h.png",
+      "http_referrer": "https://www.tvcidadeverde.com.br",
       "group_title": "Undefined,TV",
       "Cuiaba\r\n#EXTVLCOPT:http_referrer": "https://www.tvcidadeverde.com.br"
     },

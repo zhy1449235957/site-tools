@@ -659,6 +659,7 @@
       "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
       "tvg_id": "Okey.my@SD",
       "tvg_logo": "https://i.imgur.com/V2jREQ5.png",
+      "http_referrer": "https://rtm-player.glueapi.io/",
       "group_title": "General,Okey",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rtm-player.glueapi.io/"
     },

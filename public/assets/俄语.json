@@ -5,6 +5,7 @@
       "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8",
       "tvg_id": "2x2.ru@SD",
       "tvg_logo": "https://i.imgur.com/fhQFLEl.png",
+      "http_user-agent": "WINK/1.40.1",
       "group_title": "Entertainment,2х2",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-user-agent": "WINK/1.40.1"
     },
@@ -120,6 +121,7 @@
       "url": "https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8",
       "tvg_id": "ATR.ua@SD",
       "tvg_logo": "https://i.imgur.com/lRJAXC7.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "Culture,ATR",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -253,6 +255,7 @@
       "url": "https://kanaldom.cdn-05.cosmonova.net.ua/hls/kanaldom_ua_hi/index.m3u8",
       "tvg_id": "TVDom.ua@SD",
       "tvg_logo": "https://i.imgur.com/HJCXEvY.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "Undefined,Kanal",
       "(720p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -344,6 +347,7 @@
       "url": "https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8",
       "tvg_id": "MovifyKino.lv@SD",
       "tvg_logo": "https://i.imgur.com/XIk5EJN.png",
+      "http_referrer": "https://void.greenhosting.ru/",
       "group_title": "Classic;Movies,Movify",
       "(576p)\r\n#EXTVLCOPT:http_referrer": "https://void.greenhosting.ru/"
     },
@@ -1065,6 +1069,7 @@
       "url": "https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8",
       "tvg_id": "Kuban24.ru@SD",
       "tvg_logo": "https://i.imgur.com/atzrXcz.png",
+      "http_user-agent": "WINK/1.40.1",
       "group_title": "General,Кубань",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-user-agent": "WINK/1.40.1"
     },
@@ -1096,6 +1101,7 @@
       "url": "https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8",
       "tvg_id": "LenTV24.ru@SD",
       "tvg_logo": "https://i.imgur.com/d02uxkB.png",
+      "http_user-agent": "WINK/1.44.1",
       "group_title": "General,Лен",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-user-agent": "WINK/1.44.1"
     },
@@ -1319,6 +1325,7 @@
       "url": "https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8",
       "tvg_id": "NovgorOblTV.ru@HD",
       "tvg_logo": "https://i.imgur.com/2JspHVY.png",
+      "http_user-agent": "WINK/1.40.1",
       "group_title": "General,Новгородское",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-user-agent": "WINK/1.40.1"
     },
@@ -1374,6 +1381,7 @@
       "url": "https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8",
       "tvg_id": "NTK21.ru@HD",
       "tvg_logo": "https://i.imgur.com/W9s1flH.png",
+      "http_user-agent": "WINK/1.40.1",
       "group_title": "General,НТК",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-user-agent": "WINK/1.40.1"
     },
@@ -1663,6 +1671,7 @@
       "url": "https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8",
       "tvg_id": "SanktPeterburg.ru@SD",
       "tvg_logo": "https://i.imgur.com/9At4oG7.png",
+      "http_user-agent": "WINK/1.40.1",
       "group_title": "Undefined,Санкт-Петербург",
       "HD\r\n#EXTVLCOPT:http_user-agent": "WINK/1.40.1"
     },
@@ -2012,6 +2021,7 @@
       "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8",
       "tvg_id": "TNT4.ru@SD",
       "tvg_logo": "https://i.imgur.com/gBokU5i.png",
+      "http_user-agent": "WINK/1.40.1",
       "group_title": "Entertainment,ТНТ4",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-user-agent": "WINK/1.40.1"
     },
@@ -2103,6 +2113,7 @@
       "url": "https://void.greenhosting.ru/HochuVjeZnat_Mpeg4/index.m3u8",
       "tvg_id": "Gribuvisuzinat.lv@SD",
       "tvg_logo": "",
+      "http_referrer": "https://void.greenhosting.ru/",
       "group_title": "General,Хочу",
       "(576p)\r\n#EXTVLCOPT:http_referrer": "https://void.greenhosting.ru/"
     },

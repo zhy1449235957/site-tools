@@ -1,5 +1,5 @@
 {
-  "count": 16,
+  "count": 14,
   "list": [
     {
       "url": "http://58.57.40.22:9901/tsfile/live/1060_1.m3u8",
@@ -37,24 +37,10 @@
       "group_title": "儿童频道,"
     },
     {
-      "url": "http://www.douzhicloud.site:35455/huya/11601966",
-      "tvg_name": "七龙珠",
-      "tvg_id": "七龙珠",
-      "tvg_logo": "https://tb.zbds.top/logo/七龙珠.png",
-      "group_title": "儿童频道,"
-    },
-    {
-      "url": "http://www.douzhicloud.site:35455/huya/11342413",
+      "url": "https://live.metshop.top/huya/11342413",
       "tvg_name": "中华小当家",
       "tvg_id": "中华小当家",
       "tvg_logo": "https://tb.zbds.top/logo/中华小当家.png",
-      "group_title": "儿童频道,"
-    },
-    {
-      "url": "http://www.douzhicloud.site:35455/huya/11601963",
-      "tvg_name": "哆啦A梦",
-      "tvg_id": "哆啦A梦",
-      "tvg_logo": "https://tb.zbds.top/logo/哆啦A梦.png",
       "group_title": "儿童频道,"
     },
     {
@@ -79,17 +65,17 @@
       "group_title": "儿童频道,"
     },
     {
+      "url": "http://www.douzhicloud.site:35455/huya/11352879",
+      "tvg_name": "猫和老鼠",
+      "tvg_id": "猫和老鼠",
+      "tvg_logo": "https://tb.zbds.top/logo/猫和老鼠.png",
+      "group_title": "儿童频道,"
+    },
+    {
       "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
       "tvg_name": "福州少儿",
       "tvg_id": "福州少儿",
       "tvg_logo": "https://tb.zbds.top/logo/福州少儿.png",
-      "group_title": "儿童频道,"
-    },
-    {
-      "url": "http://www.douzhicloud.site:35455/huya/23749096",
-      "tvg_name": "精灵宝可梦",
-      "tvg_id": "精灵宝可梦",
-      "tvg_logo": "https://tb.zbds.top/logo/精灵宝可梦.png",
       "group_title": "儿童频道,"
     },
     {

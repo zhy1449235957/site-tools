@@ -5,6 +5,8 @@
       "url": "https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8",
       "tvg_id": "2MMonde.ma@SD",
       "tvg_logo": "https://i.imgur.com/MvpntzA.png",
+      "http_referrer": "http://www.radio2m.ma/",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,2M",
       "Monde\r\n#EXTVLCOPT:http_referrer": "http://www.radio2m.ma/#EXTVLCOPT:http-user-agent"
     },
@@ -366,6 +368,7 @@
       "url": "https://stream.castr.com/65045e4aba85cfe0025e4a60/live_c6c4040053cd11ee95b47153d2861736/index.fmp4.m3u8",
       "tvg_id": "AlRabiaaTV.iq@SD",
       "tvg_logo": "https://i.imgur.com/3a98qcO.png",
+      "http_referrer": "https://player.castr.com/live_c6c4040053cd11ee95b47153d2861736",
       "group_title": "General,Al",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://player.castr.com/live_c6c4040053cd11ee95b47153d2861736"
     },
@@ -397,6 +400,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "AlResalah.sa@SD",
       "tvg_logo": "https://i.imgur.com/7o4HgrP.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Religious,Al",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -458,6 +462,7 @@
       "url": "http://stream.alaimma.tv/hls/alaimma/h3b1rd584cpq8p60okoj01rnfigdcnia.m3u8",
       "tvg_id": "AlAimmaTV.iq@SD",
       "tvg_logo": "https://alaimma.tv/alaimma-logo.png",
+      "http_referrer": "https://alaimma.tv",
       "group_title": "Religious,Al-Aimma",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://alaimma.tv"
     },
@@ -711,6 +716,7 @@
       "url": "https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8",
       "tvg_id": "AnwarTV2.iq@SD",
       "tvg_logo": "https://i.imgur.com/yHZXPcn.png",
+      "http_referrer": "https://odysee.com/",
       "group_title": "News,Anwar",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://odysee.com/"
     },
@@ -1288,6 +1294,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "LBC.sa@SD",
       "tvg_logo": "https://i.imgur.com/whyZXzW.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "General,LBC",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1559,6 +1566,7 @@
       "url": "https://pbc.furrera.ps/musawahd/index.m3u8",
       "tvg_id": "MusawaChannel.ps@SD",
       "tvg_logo": "https://i.imgur.com/GB2Q9kl.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,MusawaChannel",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -1704,6 +1712,7 @@
       "url": "https://pbc.furrera.ps/palestinelivehd/index.m3u8",
       "tvg_id": "PalestineMubasher.ps@SD",
       "tvg_logo": "https://i.imgur.com/68llVTZ.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Palestine",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -1711,6 +1720,7 @@
       "url": "https://pbc.furrera.ps/palestinehd/index.m3u8",
       "tvg_id": "PalestineSatelliteChannel.ps@SD",
       "tvg_logo": "https://i.imgur.com/4B5FvmX.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Palestine",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -1826,6 +1836,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaCinemaEgypt.eg@SD",
       "tvg_logo": "https://i.imgur.com/dGlKoLW.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Movies,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1833,6 +1844,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaCinemaKSA.sa@SD",
       "tvg_logo": "https://i.imgur.com/pGgp38I.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Movies,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1840,6 +1852,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaClassic.sa@SD",
       "tvg_logo": "https://i.imgur.com/pMMUvkt.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Classic,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1847,6 +1860,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaClip.sa@SD",
       "tvg_logo": "https://i.imgur.com/nhREk0o.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Undefined,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1854,6 +1868,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaComedy.sa@SD",
       "tvg_logo": "https://i.imgur.com/IlT8U6S.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Comedy,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1861,6 +1876,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaDrama.sa@SD",
       "tvg_logo": "https://i.imgur.com/btnhPjZ.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Series,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1874,6 +1890,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaKhalijia.sa@SD",
       "tvg_logo": "https://i.imgur.com/6HMluzv.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Music,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -1881,6 +1898,7 @@
       "url": "https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8",
       "tvg_id": "RotanaMusic.sa@SD",
       "tvg_logo": "https://i.imgur.com/2zFQbQi.png",
+      "http_referrer": "https://rotana.net/",
       "group_title": "Music,Rotana",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://rotana.net/"
     },
@@ -2170,6 +2188,7 @@
       "url": "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8",
       "tvg_id": "WasatTV.ly@SD",
       "tvg_logo": "https://i.imgur.com/f9pL2NE.png",
+      "http_referrer": "https://alwasat.ly/",
       "group_title": "General,Wasat",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://alwasat.ly/"
     },

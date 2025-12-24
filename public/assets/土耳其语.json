@@ -5,6 +5,7 @@
       "url": "https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8",
       "tvg_id": "24TV.tr@SD",
       "tvg_logo": "https://i.imgur.com/8FO41es.png",
+      "http_user-agent": "Mozilla/5.0",
       "group_title": "News,24",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
     },
@@ -1374,6 +1375,7 @@
       "url": "https://serdar.tiviplayer.com/player/m3u8/65aae71c9b93f0965aaed3a92660d98b/65aae71c9b93f0965aaed3a92660d98b.m3u8",
       "tvg_id": "VTV.tr@SD",
       "tvg_logo": "https://www.vtv.net.tr/uploads/logo/sitelogo_4.jpg",
+      "http_referrer": "https://www.vtv.net.tr/",
       "group_title": "Undefined,V",
       "(720p)\r\n#EXTVLCOPT:http_referrer": "https://www.vtv.net.tr/"
     },
