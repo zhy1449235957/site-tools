@@ -937,7 +937,7 @@
       "group_title": "General,France"
     },
     {
-      "url": "https://viamotionhsi.netplus.ch/live/eds/france24/browser-HLS8/france24.m3u8",
+      "url": "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8",
       "tvg_id": "France24.fr@French",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/512px-France_24_logo_%282013%29.svg.png",
       "group_title": "News,France"
@@ -1196,7 +1196,7 @@
     },
     {
       "url": "https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8",
-      "tvg_id": "KajouTV.us",
+      "tvg_id": "KajouTV.us@SD",
       "tvg_logo": "https://i.imgur.com/2XzghdT.png",
       "group_title": "Culture,Kajou"
     },
@@ -2237,7 +2237,7 @@
     },
     {
       "url": "https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8",
-      "tvg_id": "RTHTV2Gospel.us",
+      "tvg_id": "RTHTV2Gospel.us@SD",
       "tvg_logo": "https://i.imgur.com/4z0FiEA.png",
       "group_title": "Religious,RTH-TV2"
     },
@@ -2656,7 +2656,7 @@
       "group_title": "General,TMC"
     },
     {
-      "url": "https://dvrfl03.bozztv.com/hdirect/hdirect-tnhtv2/index.m3u8",
+      "url": "https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8",
       "tvg_id": "TNH.ht@SD",
       "tvg_logo": "https://i.imgur.com/8nvCXzt.png",
       "group_title": "General,TNH"
@@ -2728,10 +2728,10 @@
       "group_title": "General,TV3V"
     },
     {
-      "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(seasie)/variant.m3u8",
+      "url": "https://liveh12.vtvprime.vn/hls/TV5/03.m3u8",
       "tvg_id": "TV5MondeAsia.fr@SD",
       "tvg_logo": "https://i.imgur.com/FRsRXRR.png",
-      "group_title": "Undefined,TV5"
+      "group_title": "Undefined,TV5Monde"
     },
     {
       "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8",
@@ -2987,37 +2987,37 @@
     },
     {
       "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
-      "tvg_id": "CineNanar.fr",
+      "tvg_id": "CineNanar.fr@SD",
       "tvg_logo": "https://i.imgur.com/YnUZd3W.png",
       "group_title": "Movies,Zylo"
     },
     {
       "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
-      "tvg_id": "CineWestern.fr",
+      "tvg_id": "CineWestern.fr@SD",
       "tvg_logo": "https://i.imgur.com/tteOFkL.png",
       "group_title": "Movies,Zylo"
     },
     {
       "url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
-      "tvg_id": "EmotionL.fr",
+      "tvg_id": "EmotionL.fr@SD",
       "tvg_logo": "https://i.imgur.com/MP34aaj.png",
       "group_title": "Movies,Zylo"
     },
     {
       "url": "https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
-      "tvg_id": "FrequenceNovelas.fr",
+      "tvg_id": "FrequenceNovelas.fr@SD",
       "tvg_logo": "https://i.imgur.com/fEjNAps.png",
       "group_title": "Series,Zylo"
     },
     {
       "url": "https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8",
-      "tvg_id": "IntoCrime.fr",
+      "tvg_id": "IntoCrime.fr@SD",
       "tvg_logo": "https://i.imgur.com/43at4M2.png",
       "group_title": "Documentary,Zylo"
     },
     {
       "url": "https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8",
-      "tvg_id": "ScreamIN.fr",
+      "tvg_id": "ScreamIN.fr@SD",
       "tvg_logo": "https://i.imgur.com/tGmKbil.png",
       "group_title": "Movies,Zylo"
     }

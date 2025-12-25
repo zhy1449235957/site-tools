@@ -1,5 +1,5 @@
 {
-  "count": 1699,
+  "count": 1698,
   "list": [
     {
       "url": "https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8",
@@ -1033,12 +1033,6 @@
       "tvg_id": "C9N.py@SD",
       "tvg_logo": "https://i.imgur.com/Cp4zJ7O.png",
       "group_title": "News,C9N"
-    },
-    {
-      "url": "https://cloudvideo.servers10.com:8081/8030/index.m3u8",
-      "tvg_id": "C9NTV.mx@SD",
-      "tvg_logo": "https://i.imgur.com/ak817rB.png",
-      "group_title": "General,C9NTV"
     },
     {
       "url": "https://stream.arcast.com.ar/casse/casse/playlist.m3u8",
@@ -2711,7 +2705,7 @@
       "group_title": "General,Colome"
     },
     {
-      "url": "http://190.110.36.254:80/COLORVISION/index.m3u8",
+      "url": "http://190.110.36.254/COLORVISION/index.m3u8",
       "tvg_id": "ColorVision.do@SD",
       "tvg_logo": "https://i.imgur.com/rkgWToA.jpg",
       "group_title": "General,Color"
@@ -2807,7 +2801,7 @@
       "group_title": "Undefined,Controversia"
     },
     {
-      "url": "http://190.110.36.254:80/CORAL39/index.m3u8",
+      "url": "http://190.110.36.254/CORAL39/index.m3u8",
       "tvg_id": "Coral39.do@SD",
       "tvg_logo": "https://i.imgur.com/k6cv9A9.png",
       "group_title": "General,Coral"
@@ -4478,7 +4472,7 @@
     },
     {
       "url": "https://eu1.servers10.com:8081/8004/index.m3u8",
-      "tvg_id": "LaFabulosaTV.pe",
+      "tvg_id": "LaFabulosaTV.pe@SD",
       "tvg_logo": "https://i.imgur.com/GjME5H0.png",
       "group_title": "Music,La"
     },
@@ -5146,7 +5140,7 @@
     },
     {
       "url": "https://fl1.moveonjoy.com/EPIX_DRIVE_IN/index.m3u8",
-      "tvg_id": "MGMPlusDriveIn.us",
+      "tvg_id": "MGMPlusDriveIn.us@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/MGM%2B_Drive-In_2023.svg/512px-MGM%2B_Drive-In_2023.svg.png",
       "group_title": "Movies,MGM+"
     },
@@ -5700,7 +5694,7 @@
       "group_title": "News,NRT"
     },
     {
-      "url": "http://138.186.23.7:22281/nstv/nstv/playlist.m3u8",
+      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
       "tvg_id": "NSTV.co@SD",
       "tvg_logo": "https://i.imgur.com/ES6xFAv.png",
       "group_title": "General,NSTV"
@@ -9368,7 +9362,7 @@
       "group_title": "Series,TVE"
     },
     {
-      "url": "http://rtmp.ott.mx1.com/tvge1/tvge1/playlist.m3u8",
+      "url": "http://69.64.57.208/tvge/playlist.m3u8",
       "tvg_id": "TVGE.gq@SD",
       "tvg_logo": "https://i.imgur.com/iOdHgPd.png",
       "group_title": "General,TVGE"
@@ -10316,20 +10310,20 @@
       "group_title": "General,Zurquí"
     },
     {
-      "url": "https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8",
-      "tvg_id": "CineFriki.es",
+      "url": "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
+      "tvg_id": "CineFriki.es@SD",
       "tvg_logo": "https://i.imgur.com/b3Ospym.png",
       "group_title": "Movies,Zylo"
     },
     {
-      "url": "https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8",
-      "tvg_id": "CineWestern.es",
+      "url": "https://amg00711-zylo-amg00711c9-rakuten-es-5783.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewesternes-rakutenes/playlist.m3u8",
+      "tvg_id": "CineWestern.es@SD",
       "tvg_logo": "https://i.imgur.com/2UROzSc.png",
       "group_title": "Movies,Zylo"
     },
     {
-      "url": "https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8",
-      "tvg_id": "TodoNovelas.es",
+      "url": "https://amg00711-zylo-amg00711c3-rakuten-es-5794.playouts.now.amagi.tv/playlist/amg00711-zylofast-frecuencianovelas-rakutenes/playlist.m3u8",
+      "tvg_id": "TodoNovelas.es@SD",
       "tvg_logo": "https://i.imgur.com/NuYwGok.png",
       "group_title": "Series,Zylo"
     }

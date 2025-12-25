@@ -1,5 +1,5 @@
 {
-  "count": 368,
+  "count": 370,
   "list": [
     {
       "url": "https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8",
@@ -1231,6 +1231,18 @@
       "group_title": "Kids;Religious,Koogi"
     },
     {
+      "url": "http://66.102.120.18:8000/play/a03o/index.m3u8",
+      "tvg_id": "KSASports1.sa@SD",
+      "tvg_logo": "https://i.postimg.cc/bNzQP2ht/ksasports1.png",
+      "group_title": "Sports,KSA"
+    },
+    {
+      "url": "http://66.102.120.18:8000/play/a03p/index.m3u8",
+      "tvg_id": "KSASports2.sa@SD",
+      "tvg_logo": "https://i.postimg.cc/4NBpxNfF/ksasports2.png",
+      "group_title": "Sports,KSA"
+    },
+    {
       "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
       "tvg_id": "KTV1.kw@SD",
       "tvg_logo": "https://i.imgur.com/kG0d8Ay.png",
@@ -2083,7 +2095,7 @@
       "group_title": "News,Sky"
     },
     {
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-spacetoon/d8382fb9ab4b2307058f12c7ea90db54/index.m3u8",
+      "url": "https://live-uae.spacetoongo.com/ST_Live_UAE/hls/index.m3u8",
       "tvg_id": "SpacetoonArabic.ae@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",
       "group_title": "Animation;Kids,Spacetoon"

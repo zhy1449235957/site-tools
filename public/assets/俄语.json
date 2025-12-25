@@ -186,6 +186,12 @@
       "group_title": "Movies,Cinema"
     },
     {
+      "url": "https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8",
+      "tvg_id": "CurrentTimeTV.cz@SD",
+      "tvg_logo": "https://i.imgur.com/hKo8ApU.png",
+      "group_title": "News,Current"
+    },
+    {
       "url": "http://dancehits80.denvs.ru:8080/index.m3u8",
       "tvg_id": "DanceHits80.ru@SD",
       "tvg_logo": "https://i.imgur.com/uMw3kks.png",
@@ -228,10 +234,10 @@
       "group_title": "Cooking,FoodTime"
     },
     {
-      "url": "https://freedom.cdn-01.cosmonova.net.ua/mobile-app/main/freedom/master.m3u8",
+      "url": "https://dash2.antik.sk/live/test_uatv/playlist.m3u8",
       "tvg_id": "FREEDOM.ua@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/512px-FreeDOMUAlogo.svg.png",
-      "group_title": "News,Freedom"
+      "group_title": "News,FREEDOM"
     },
     {
       "url": "https://live.ishiacloud.com/haditv.co.uk/haditv3.m3u8",
@@ -1284,12 +1290,6 @@
       "tvg_id": "Nano.ru@HD",
       "tvg_logo": "https://i.imgur.com/dYj3XDa.png",
       "group_title": "Documentary,Нано"
-    },
-    {
-      "url": "https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8",
-      "tvg_id": "CurrentTimeTV.cz@SD",
-      "tvg_logo": "https://i.imgur.com/hKo8ApU.png",
-      "group_title": "News,Настоящее"
     },
     {
       "url": "https://vod.tuva.ru/nauka2/index.m3u8",
