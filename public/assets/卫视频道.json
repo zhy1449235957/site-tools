@@ -23,9 +23,9 @@
       "group_title": "卫视频道,"
     },
     {
-      "url": "http://223.105.252.8/PLTV/4/224/3221228150/index.m3u8",
+      "url": "http://58.57.40.22:9901/tsfile/live/1030_1.m3u8",
       "tvg_name": "东方卫视",
-      "tvg_id": "283",
+      "tvg_id": "160",
       "tvg_logo": "https://tb.zbds.top/logo/东方卫视.png",
       "group_title": "卫视频道,"
     },
@@ -44,9 +44,9 @@
       "group_title": "卫视频道,"
     },
     {
-      "url": "http://223.105.252.8/PLTV/4/224/3221227445/index.m3u8",
+      "url": "http://58.57.40.22:9901/tsfile/live/1039_1.m3u8",
       "tvg_name": "广东卫视",
-      "tvg_id": "293",
+      "tvg_id": "157",
       "tvg_logo": "https://tb.zbds.top/logo/广东卫视.png",
       "group_title": "卫视频道,"
     },
@@ -114,9 +114,9 @@
       "group_title": "卫视频道,"
     },
     {
-      "url": "http://58.57.40.22:9901/tsfile/live/1031_1.m3u8",
+      "url": "http://223.105.252.8/PLTV/4/224/3221228099/index.m3u8",
       "tvg_name": "江苏卫视",
-      "tvg_id": "158",
+      "tvg_id": "298",
       "tvg_logo": "https://tb.zbds.top/logo/江苏卫视.png",
       "group_title": "卫视频道,"
     },
@@ -149,9 +149,9 @@
       "group_title": "卫视频道,"
     },
     {
-      "url": "http://8.138.7.223/【公众号：榴芒电视】/农林卫视.m3u8",
+      "url": "http://120.76.248.139/live/bfgd/4200000122.m3u8",
       "tvg_name": "农林卫视",
-      "tvg_id": "1",
+      "tvg_id": "农林卫视",
       "tvg_logo": "https://tb.zbds.top/logo/农林卫视.png",
       "group_title": "卫视频道,"
     },
@@ -170,9 +170,9 @@
       "group_title": "卫视频道,"
     },
     {
-      "url": "http://223.105.252.8/PLTV/4/224/3221227448/index.m3u8",
+      "url": "http://183.11.239.36:808/hls/43/index.m3u8",
       "tvg_name": "山东卫视",
-      "tvg_id": "248",
+      "tvg_id": "100",
       "tvg_logo": "https://tb.zbds.top/logo/山东卫视.png",
       "group_title": "卫视频道,"
     },
@@ -254,9 +254,9 @@
       "group_title": "卫视频道,"
     },
     {
-      "url": "http://223.105.252.8/PLTV/4/224/3221228150/index.m3u8",
+      "url": "http://58.57.40.22:9901/tsfile/live/1030_1.m3u8",
       "tvg_name": "东方卫视",
-      "tvg_id": "283",
+      "tvg_id": "160",
       "tvg_logo": "https://tb.zbds.top/logo/东方卫视.png",
       "group_title": "卫视频道,"
     },
@@ -275,9 +275,9 @@
       "group_title": "卫视频道,"
     },
     {
-      "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
+      "url": "http://111.61.236.247:9081/hls/48/index.m3u8",
       "tvg_name": "内蒙古卫视",
-      "tvg_id": "内蒙古卫视",
+      "tvg_id": "13",
       "tvg_logo": "https://tb.zbds.top/logo/内蒙古卫视.png",
       "group_title": "卫视频道,"
     },

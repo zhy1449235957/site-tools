@@ -1,11 +1,18 @@
 {
-  "count": 19,
+  "count": 27,
   "list": [
     {
       "url": "http://newcntv.qcloudcdn.com/asp/hls/4000/0303000a/3/default/2bdfdad540b342f592f9817cb7f3b79a/4000.m3u8",
       "tvg_name": "航拍中国第二季",
       "tvg_id": "航拍中国第二季",
       "tvg_logo": "https://tb.zbds.top/logo/航拍中国第二季.png",
+      "group_title": "纪录频道,"
+    },
+    {
+      "url": "http://stream5.jlntv.cn/df/sd/live.m3u8?zjild",
+      "tvg_name": "东丰",
+      "tvg_id": "东丰",
+      "tvg_logo": "https://tb.zbds.top/logo/东丰.png",
       "group_title": "纪录频道,"
     },
     {
@@ -44,6 +51,13 @@
       "group_title": "纪录频道,"
     },
     {
+      "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild",
+      "tvg_name": "双辽",
+      "tvg_id": "双辽",
+      "tvg_logo": "https://tb.zbds.top/logo/双辽.png",
+      "group_title": "纪录频道,"
+    },
+    {
       "url": "http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/c6baf6f74bb944aeacee1065ea72c798/1200.m3u8",
       "tvg_name": "地理中国",
       "tvg_id": "地理中国",
@@ -72,6 +86,20 @@
       "group_title": "纪录频道,"
     },
     {
+      "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild",
+      "tvg_name": "柳河",
+      "tvg_id": "柳河",
+      "tvg_logo": "https://tb.zbds.top/logo/柳河.png",
+      "group_title": "纪录频道,"
+    },
+    {
+      "url": "http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild",
+      "tvg_name": "桦甸",
+      "tvg_id": "桦甸",
+      "tvg_logo": "https://tb.zbds.top/logo/桦甸.png",
+      "group_title": "纪录频道,"
+    },
+    {
       "url": "http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild",
       "tvg_name": "珲春新闻",
       "tvg_id": "珲春新闻",
@@ -90,6 +118,13 @@
       "tvg_name": "碌曲",
       "tvg_id": "碌曲",
       "tvg_logo": "https://tb.zbds.top/logo/碌曲.png",
+      "group_title": "纪录频道,"
+    },
+    {
+      "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild",
+      "tvg_name": "磐石",
+      "tvg_id": "磐石",
+      "tvg_logo": "https://tb.zbds.top/logo/磐石.png",
       "group_title": "纪录频道,"
     },
     {
@@ -114,10 +149,24 @@
       "group_title": "纪录频道,"
     },
     {
+      "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild",
+      "tvg_name": "通化县",
+      "tvg_id": "通化县",
+      "tvg_logo": "https://tb.zbds.top/logo/通化县.png",
+      "group_title": "纪录频道,"
+    },
+    {
       "url": "http://110.19.181.138:10080/hls/F509Rh7GR/F509Rh7GR_live.m3u8?zneimd",
       "tvg_name": "鄂托克旗电视台",
       "tvg_id": "鄂托克旗电视台",
       "tvg_logo": "https://tb.zbds.top/logo/鄂托克旗电视台.png",
+      "group_title": "纪录频道,"
+    },
+    {
+      "url": "http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild",
+      "tvg_name": "靖宇",
+      "tvg_id": "靖宇",
+      "tvg_logo": "https://tb.zbds.top/logo/靖宇.png",
       "group_title": "纪录频道,"
     },
     {
@@ -132,6 +181,13 @@
       "tvg_name": "飞碟之谜02",
       "tvg_id": "飞碟之谜02",
       "tvg_logo": "https://tb.zbds.top/logo/飞碟之谜02.png",
+      "group_title": "纪录频道,"
+    },
+    {
+      "url": "http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild",
+      "tvg_name": "龙井",
+      "tvg_id": "龙井",
+      "tvg_logo": "https://tb.zbds.top/logo/龙井.png",
       "group_title": "纪录频道,"
     }
   ]

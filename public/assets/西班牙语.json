@@ -1,5 +1,5 @@
 {
-  "count": 1698,
+  "count": 1699,
   "list": [
     {
       "url": "https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8",
@@ -3692,7 +3692,7 @@
       "group_title": "Sports,Fox"
     },
     {
-      "url": "https://livetv-fa.tubi.video/fox-sports-espanol2/index.m3u8",
+      "url": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8",
       "tvg_id": "FoxDeportes.us@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/512px-FOX_Deportes_logo.png",
       "group_title": "Sports,Fox"
@@ -3816,6 +3816,12 @@
       "tvg_id": "GETtv.do@SD",
       "tvg_logo": "https://www.lyngsat.com/logo/tv/gg/get-tv-do.png",
       "group_title": "Entertainment,GET"
+    },
+    {
+      "url": "https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8",
+      "tvg_id": "GexTV.cr@HD",
+      "tvg_logo": "https://gextv.com/LOGO-WHITE.png",
+      "group_title": "Entertainment;Music,Gex"
     },
     {
       "url": "https://tv.ghtelevision.com:3018/live/ghtelevisionlive.m3u8",

@@ -1,5 +1,5 @@
 {
-  "count": 90,
+  "count": 74,
   "list": [
     {
       "url": "https://stream1.freetv.fun/206e3b04525e02c7c1afa88cbcb2bd2905209075dce5f44f41f4ca9e46ce9b76.m3u8",
@@ -56,24 +56,6 @@
       "group_title": "Sports,[BD]astro"
     },
     {
-      "url": "https://stream1.freetv.fun/ad8f85b4dcf6dd295273f61b6f0dd60e4ed6f3e411b424e517f0bb7edfdae40d.ctv",
-      "tvg_name": "ASTRO",
-      "tvg_id": "2552",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/26/large/20220226172707246841_66.jpg",
-      "group_title": "Sports,[HD]astro"
-    },
-    {
-      "url": "https://stream1.freetv.fun/c338965888bdbc523db6f4a59ae1ea48b054f3e869fe99e0e8989c4b25f1331d.ctv",
-      "tvg_name": "ASTRO",
-      "tvg_id": "2552",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/02/26/large/20220226172707246841_66.jpg",
-      "group_title": "Sports,[HD]astro"
-    },
-    {
       "url": "https://stream1.freetv.fun/c91c04a67a7abd0b0ca2fe262918528137a232545bd62d98e559c44ca1e612f8.ctv",
       "tvg_name": "ASTRO",
       "tvg_id": "4100",
@@ -81,15 +63,6 @@
       "tvg_language": "Bahasa",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/11/11/large/20221111223229263458_39.jpg",
       "group_title": "Sports,[BD]astro"
-    },
-    {
-      "url": "https://stream1.freetv.fun/4d779470e341c3aac836b16443903b592f0e1ec8cc4d8a3c1e66df5fea8d9f7e.ctv",
-      "tvg_name": "ASTRO",
-      "tvg_id": "4100",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/11/11/large/20221111223229263458_39.jpg",
-      "group_title": "Sports,[HD]astro"
     },
     {
       "url": "https://stream1.freetv.fun/9ec93449ff1853e214c565c7aba2d9db4bb86fac231a364db93f8dc8f431a458.m3u8",
@@ -146,15 +119,6 @@
       "group_title": "Sports,[BD]astro"
     },
     {
-      "url": "https://stream1.freetv.fun/9d4635087c7eb1a79a73eb9859708d53c18a85441c3fd46f3a1ebc84b5e06666.ctv",
-      "tvg_name": "Astro",
-      "tvg_id": "397400",
-      "tvg_country": "Malaysia",
-      "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2024/10/18/large/20241018015115511851_84.png",
-      "group_title": "Sports,[HD]astro"
-    },
-    {
       "url": "https://stream1.freetv.fun/830cf5a1dcf5e2b4340154c85c857ffa6791ce1d48b54918bbd8d61072ea3178.ctv",
       "tvg_name": "Astro",
       "tvg_id": "",
@@ -173,15 +137,6 @@
       "group_title": "Sports,[BD]astro"
     },
     {
-      "url": "https://stream1.freetv.fun/6fa69b1bf4f98f5e618dae6e46df05ec4e82badee0d5f243c0750bcf7a00eed9.ctv",
-      "tvg_name": "Astro",
-      "tvg_id": "2442",
-      "tvg_country": "Malaysia",
-      "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2019/03/05/large/20190305164315616698_28.png",
-      "group_title": "Sports,[HD]astro"
-    },
-    {
       "url": "https://stream1.freetv.fun/900a9ae549d63b5e1981ae9aa074de877ff510423416d05570c9990f5d69e581.ctv",
       "tvg_name": "Astro",
       "tvg_id": "397399",
@@ -189,15 +144,6 @@
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/images/channel/2024/10/19/large/20241019181752911817_82.png",
       "group_title": "Sports,[BD]astro"
-    },
-    {
-      "url": "https://stream1.freetv.fun/501d9013ebdcf1044dc137925d71771484ad8af398da0b3e0fa3f25b1faee65f.ctv",
-      "tvg_name": "Astro",
-      "tvg_id": "397399",
-      "tvg_country": "Malaysia",
-      "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2024/10/19/large/20241019181752911817_82.png",
-      "group_title": "Sports,[HD]astro"
     },
     {
       "url": "https://stream1.freetv.fun/7740a05afd91cffeb08928ac5eb5fe51c28d45edb688e3760649c4b2b68378c6.ctv",
@@ -236,15 +182,6 @@
       "group_title": "Sports,[BD]astro"
     },
     {
-      "url": "https://stream1.freetv.fun/900180c7278c8e4f90531967fb3780738d8e84a678df243f0a559f0051b02bfe.ctv",
-      "tvg_name": "Astro",
-      "tvg_id": "397397",
-      "tvg_country": "Malaysia",
-      "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2024/10/28/large/20241028154354983236_16.png",
-      "group_title": "Sports,[HD]astro"
-    },
-    {
       "url": "https://stream1.freetv.fun/bb3e1ac0c759de7a3a82ed240f3dcd5c928404c46e31cee2978ce68ff7fc8131.ctv",
       "tvg_name": "Astro",
       "tvg_id": "1781",
@@ -281,15 +218,6 @@
       "group_title": "Sports,[BD]astro"
     },
     {
-      "url": "https://stream1.freetv.fun/2392477a1e099efa207d27c95a9e020a0e48ca5f021575ba275f9353df083c04.ctv",
-      "tvg_name": "Astro",
-      "tvg_id": "397402",
-      "tvg_country": "Malaysia",
-      "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2024/10/19/large/20241019181826872623_21.png",
-      "group_title": "Sports,[HD]astro"
-    },
-    {
       "url": "https://stream1.freetv.fun/b2f5e3437bddb0e2626e49de3603da664e092c44a41bdde22afa493c12593ce1.m3u8",
       "tvg_name": "Astro",
       "tvg_id": "3942",
@@ -297,15 +225,6 @@
       "tvg_language": "Bahasa",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/02/10/large/20220210222138178348_52.png",
       "group_title": "Other,[HD]tvs"
-    },
-    {
-      "url": "https://stream1.freetv.fun/47c733fc190417b697b04f1e5bc60749e135fc22a711dfa27602c97278ac23dd.ctv",
-      "tvg_name": "Astro",
-      "tvg_id": "2652",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/images/channel/2023/06/01/large/20230601235930196283_52.jpg",
-      "group_title": "Generic,[SD]astrol"
     },
     {
       "url": "https://stream1.freetv.fun/582197447e32b2b186bb7b123625e1a24f66567003a8d99154fdad7a5808dff1.m3u8",
@@ -378,15 +297,6 @@
       "tvg_language": "Bahasa",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/05/09/large/20220509151246539204_10.jpg",
       "group_title": "News,[BD]bergamo"
-    },
-    {
-      "url": "https://stream1.freetv.fun/c97627eb1e4a2f70b88ff26c8593e926fbedfc764e366a5cb9c9632fd79495cf.ctv",
-      "tvg_name": "Celestial",
-      "tvg_id": "1298",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Cantonese",
-      "tvg_logo": "https://epg.pw/media/images/channel/2021/10/25/large/20211025105432982428_93.png",
-      "group_title": "Movies,[HD]celestial"
     },
     {
       "url": "https://stream1.freetv.fun/dbf79a6c545274584485889b5c08b5fa27c0528423d1767207a5202cc123227f.m3u8",
@@ -494,7 +404,7 @@
       "tvg_country": "Malaysia",
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/06/09/large/20220609233720370622_81.png",
-      "group_title": "Sports,[BD]premier"
+      "group_title": "Sports,[HD]premier"
     },
     {
       "url": "https://stream1.freetv.fun/9b1a61ef181d4bb8fc02fd2f1e1c2e6f9aed742a4c99c5c713e272d44a6031ba.m3u8",
@@ -587,15 +497,6 @@
       "group_title": "Sports,[BD]rtm"
     },
     {
-      "url": "https://stream1.freetv.fun/4cb1aa76263b8cb71183d920f6f04dc5e3f2b3016a920147f881462d939ecf9a.ctv",
-      "tvg_name": "RTM",
-      "tvg_id": "",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/images/channel/2020/05/11/large/20200511221152403554_65.png",
-      "group_title": "Sports,[HD]rtm"
-    },
-    {
       "url": "https://stream1.freetv.fun/0994ac57b288c7ffc44869b417923540a141addacfd71e3f63ae9e0a73ec6b0b.m3u8",
       "tvg_name": "Sukan",
       "tvg_id": "370133",
@@ -603,15 +504,6 @@
       "tvg_language": "Bahasa",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/01/22/large/20230122155105563432_30.jpg",
       "group_title": "Sports,[BD]Sukan"
-    },
-    {
-      "url": "https://stream1.freetv.fun/31f7d5399853a1863028638b92533ebdb7af329316f676ac53f6aaa40aa67f55.ctv",
-      "tvg_name": "TV1",
-      "tvg_id": "3683",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/images/channel/2016/10/04/large/20161004184847688856_98.jpg",
-      "group_title": "Generic,[HD]tv1"
     },
     {
       "url": "https://stream1.freetv.fun/acbc77aa8615188bf5a47ad1431631397bff5dbe887c6afeb2a7e810618cd867.m3u8",
@@ -632,15 +524,6 @@
       "group_title": "Generic,[HD]tv1"
     },
     {
-      "url": "https://stream1.freetv.fun/f05448188207029b617fb9d51ff29ed88a2ee1bfc7fe5dfc31e268192a43d6ec.ctv",
-      "tvg_name": "TV1",
-      "tvg_id": "",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/uploads/tmp_logo/2016/11/05/20161105150609372598_30.jpg",
-      "group_title": "Generic,[HD]tv1"
-    },
-    {
       "url": "https://stream1.freetv.fun/c4b3c123b81e7c586a84d89e2bbab937d33e4d053ea6c528e4f8509a447480ca.m3u8",
       "tvg_name": "TV1",
       "tvg_id": "",
@@ -650,22 +533,13 @@
       "group_title": "Generic,[BD]TV"
     },
     {
-      "url": "https://stream1.freetv.fun/1a27cdd8af8b6ed173e9e70d7627d6ab6bd381388b37018ff7164807fb876108.ctv",
-      "tvg_name": "TV3",
-      "tvg_id": "1072",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Bahasa",
-      "tvg_logo": "https://epg.pw/media/images/channel/2016/10/04/large/20161004185014023043_45.jpg",
-      "group_title": "Generic,[HD]tv3"
-    },
-    {
       "url": "https://stream1.freetv.fun/1c5ba858b7cfd5edb2b63e843f18068d751b9e2ab857b77c9c8640f19b563efe.ctv",
       "tvg_name": "TV3",
       "tvg_id": "1072",
       "tvg_country": "Malaysia",
       "tvg_language": "Bahasa",
       "tvg_logo": "https://epg.pw/media/images/channel/2016/10/04/large/20161004185014023043_45.jpg",
-      "group_title": "Generic,[BD]tv3"
+      "group_title": "Generic,[HD]tv3"
     },
     {
       "url": "https://stream1.freetv.fun/e2aa33ca1b79ded0272a76edec67402ffaec0a2a1dc04f04baed6012d3502ce2.m3u8",
@@ -720,15 +594,6 @@
       "tvg_language": "English",
       "tvg_logo": "https://epg.pw/media/images/channel/2020/02/29/large/20200229173935030151_22.jpg",
       "group_title": "Sports,[BD]wwe"
-    },
-    {
-      "url": "https://stream1.freetv.fun/6ab24e775647e373ae64849b937064ecc9877515cffcfd476710c243ad5c381f.ctv",
-      "tvg_name": "WWE",
-      "tvg_id": "",
-      "tvg_country": "Malaysia",
-      "tvg_language": "English",
-      "tvg_logo": "https://epg.pw/media/images/channel/2020/02/29/large/20200229173935030151_22.jpg",
-      "group_title": "Sports,[SD]wwe"
     },
     {
       "url": "https://stream1.freetv.fun/f6ccad46310e9e69a603a21f31e25be4e7abe7733aaeb73b39526769fef59c0e.ctv",
@@ -792,15 +657,6 @@
       "tvg_language": "Cantonese",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/08/05/large/20230805003741056376_18.png",
       "group_title": "Movies,[SD]天映"
-    },
-    {
-      "url": "https://stream1.freetv.fun/967dae7d892f98ab36ed663fb054aeead8a20ebcefedbbd08448037e45c7e9af.m3u8",
-      "tvg_name": "天映頻道(MAS)",
-      "tvg_id": "",
-      "tvg_country": "Malaysia",
-      "tvg_language": "Cantonese",
-      "tvg_logo": "https://epg.pw/media/images/channel/2023/08/05/large/20230805003741056376_18.png",
-      "group_title": "Movies,[BD]天映[geo-blocked]"
     },
     {
       "url": "https://stream1.freetv.fun/cf90393f07b9ded658d5b9736c3ddbfc82dc569d2a4d90207c59617b8263ff91.ctv",

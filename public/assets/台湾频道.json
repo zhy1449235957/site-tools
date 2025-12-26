@@ -1,5 +1,5 @@
 {
-  "count": 1305,
+  "count": 1297,
   "list": [
     {
       "url": "https://stream1.freetv.fun/c5a2f22ff0bb436d059bd549c693d5d96b0194cacca05be90b0815202ab6b291.ctv",
@@ -26,7 +26,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/02/10/large/20220210222702096387_48.png",
-      "group_title": "其它,[BD]b站王者荣耀[geo-blocked]"
+      "group_title": "其它,[BD]b站王者荣耀"
     },
     {
       "url": "https://stream1.freetv.fun/17ff5963519aafe4f65d3f26535c396c9f95c80b2faabaf9b1719061fa7a5fe7.m3u8",
@@ -99,6 +99,15 @@
       "tvg_language": "英文",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/07/17/large/20230717234812634336_85.jpg",
       "group_title": "知識,[BD]bbc"
+    },
+    {
+      "url": "https://stream1.freetv.fun/21ec7f18c3d2a6320ffec5e58af144665df179c4a0531bc3d2170c5b4417da52.m3u8",
+      "tvg_name": "BBC",
+      "tvg_id": "",
+      "tvg_country": "台灣",
+      "tvg_language": "英文",
+      "tvg_logo": "https://epg.pw/media/images/channel/2023/07/17/large/20230717234812634336_85.jpg",
+      "group_title": "知識,[BD]sony"
     },
     {
       "url": "https://stream1.freetv.fun/c5d042d56862cb15b7c1d63632f4af1d1eef22b318719cc48d0190fa4225a6f0.m3u8",
@@ -200,24 +209,6 @@
       "group_title": "音樂,[BD]channel"
     },
     {
-      "url": "https://stream1.freetv.fun/68cd4c847ceea7b778e8923a5c4575f54bb09f0d1a82d3fd2b01972fea623aeb.m3u8",
-      "tvg_name": "CHANNEL",
-      "tvg_id": "",
-      "tvg_country": "台灣",
-      "tvg_language": "英文",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/08/06/large/20220806161730161952_53.jpg",
-      "group_title": "音樂,[SD]channel"
-    },
-    {
-      "url": "https://stream1.freetv.fun/7abd787bf3839e8d7c240e28d84997b9680c54f92ca7e486854079aec4b385d3.ctv",
-      "tvg_name": "CHANNEL",
-      "tvg_id": "",
-      "tvg_country": "台灣",
-      "tvg_language": "英文",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/08/06/large/20220806161730161952_53.jpg",
-      "group_title": "音樂,[BD]happy"
-    },
-    {
       "url": "https://stream1.freetv.fun/77e5c5bb9036aad9948ec79ea0a5ff39624305d6d7fe6dc8f65d365cd0b0434f.m3u8",
       "tvg_name": "CHANNEL",
       "tvg_id": "",
@@ -242,7 +233,16 @@
       "tvg_country": "台灣",
       "tvg_language": "英文",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/08/06/large/20220806161730161952_53.jpg",
-      "group_title": "音樂,[BD]bn"
+      "group_title": "音樂,[HD]bn"
+    },
+    {
+      "url": "https://stream1.freetv.fun/e557f6b665c1fc4b11d764d490a8c736997028c84c69d33ed40c800150de6736.m3u8",
+      "tvg_name": "CHANNEL",
+      "tvg_id": "",
+      "tvg_country": "台灣",
+      "tvg_language": "英文",
+      "tvg_logo": "https://epg.pw/media/images/channel/2022/08/06/large/20220806161730161952_53.jpg",
+      "group_title": "音樂,[BD]desi"
     },
     {
       "url": "https://stream1.freetv.fun/e4c9a275fe7d4374bd8de0506456947440655c6afdf72a677343a6dac102b575.m3u8",
@@ -422,7 +422,7 @@
       "tvg_country": "台灣",
       "tvg_language": "英文",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/08/05/large/20230805000246427864_44.png",
-      "group_title": "知識,[BD]discovery"
+      "group_title": "知識,[HD]discovery"
     },
     {
       "url": "https://stream1.freetv.fun/50f7bdb4f5bc6bf550882c3252641d9398b26ef7865c74ee1f1a6fdbe66cebdd.m3u8",
@@ -488,15 +488,6 @@
       "group_title": "兒童,[BD]dreamworks"
     },
     {
-      "url": "https://stream1.freetv.fun/8a90d15605f0ac48c631d6e5b4341b28c256f101dbbf0bd9116495332d924ed1.ctv",
-      "tvg_name": "DreamWorks(TW)",
-      "tvg_id": "",
-      "tvg_country": "台灣",
-      "tvg_language": "國語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2024/07/28/large/20240728161448236768_71.png",
-      "group_title": "兒童,[BD]dreamworks"
-    },
-    {
       "url": "https://stream1.freetv.fun/17330f31a065eef87c1df555156b8d97ada146ccefe7c4f6035983ef0b0c0d4b.m3u8",
       "tvg_name": "ELTA娛樂HD",
       "tvg_id": "370149",
@@ -512,7 +503,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/08/03/large/20220803160524435551_37.jpg",
-      "group_title": "綜藝,[BD]elta娛樂"
+      "group_title": "綜藝,[BD]elta娛樂[geo-blocked]"
     },
     {
       "url": "https://stream1.freetv.fun/64f622094d33d45c9c491d12e1cfeca0b93cbdc078b0c01d35d50b86d335810a.m3u8",
@@ -695,15 +686,6 @@
       "group_title": "運動,[BD]爱尔达体育"
     },
     {
-      "url": "https://stream1.freetv.fun/4d7f4ff9f1f03ec8306e0db7d995fa98e5710ee2705f356a2ad40baade9472af.ctv",
-      "tvg_name": "ELTA體育2",
-      "tvg_id": "460841",
-      "tvg_country": "台灣",
-      "tvg_language": "國語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719113626909867_79.png",
-      "group_title": "運動,[SD]elta爱尔达体育2"
-    },
-    {
       "url": "https://stream1.freetv.fun/9e9952a30a0e6289879427b0972bc2b97bd3e0fea4631ba0ff135458cf36ec62.ctv",
       "tvg_name": "ELTA體育2(備用)",
       "tvg_id": "457244",
@@ -711,15 +693,6 @@
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2025/01/25/large/20250125055335647139_92.png",
       "group_title": "運動,[BD]爱尔达体育"
-    },
-    {
-      "url": "https://stream1.freetv.fun/ce86ac3288846872010662294532b15e7e618861c992daa9f01541aa52845697.ctv",
-      "tvg_name": "ELTA體育3",
-      "tvg_id": "457245",
-      "tvg_country": "台灣",
-      "tvg_language": "國語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2023/07/19/large/20230719113544608832_44.png",
-      "group_title": "運動,[SD]elta爱尔达体育3"
     },
     {
       "url": "https://stream1.freetv.fun/b9a2e767d016105572cd8746a02687121eff29c306eeb922ff2feab8b7286e4c.ctv",
@@ -740,15 +713,6 @@
       "group_title": "運動,[BD]爱尔达体育"
     },
     {
-      "url": "https://stream1.freetv.fun/5f56fd510fa5a452dee263ca849faea760869a16bb26588a171ff364f1854384.m3u8",
-      "tvg_name": "ELTA體育4(備用)",
-      "tvg_id": "457246",
-      "tvg_country": "台灣",
-      "tvg_language": "國語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2025/01/25/large/20250125055529748409_19.png",
-      "group_title": "運動,[HD]delta"
-    },
-    {
       "url": "https://stream1.freetv.fun/99272a6bd4f3714e48ec306ab7c7cf7be98943f0857ea47748a04c69ebf0a9fd.ctv",
       "tvg_name": "ELTA體育4(備用)",
       "tvg_id": "457246",
@@ -758,7 +722,7 @@
       "group_title": "運動,[BD]爱尔达体育"
     },
     {
-      "url": "https://stream1.freetv.fun/1a8af234f3f251464bf680633e348eb6d051897aa1bede24cd85425aa9cbe46f.m3u8",
+      "url": "https://stream1.freetv.fun/5f56fd510fa5a452dee263ca849faea760869a16bb26588a171ff364f1854384.m3u8",
       "tvg_name": "ELTA體育4(備用)",
       "tvg_id": "457246",
       "tvg_country": "台灣",
@@ -1061,7 +1025,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/08/27/large/20220827225917116348_71.png",
-      "group_title": "其它,[BD]food"
+      "group_title": "其它,[HD]food"
     },
     {
       "url": "https://stream1.freetv.fun/ef45e65a8bd8791f6002b9a42b75e8ac6b14868236447dc82eb472baec4d103f.m3u8",
@@ -1101,15 +1065,6 @@
     },
     {
       "url": "https://stream1.freetv.fun/05cefb4793773c7ec0ffc0dd35c196636cfafea320e4342d28ddb47f872307f9.m3u8",
-      "tvg_name": "Global",
-      "tvg_id": "",
-      "tvg_country": "台灣",
-      "tvg_language": "國語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2023/07/03/large/20230703010810817531_37.jpeg",
-      "group_title": "知識,[BD]global"
-    },
-    {
-      "url": "https://stream1.freetv.fun/d553149c6ea8184b09dc90d16a73edb84b7b5963ba3949c5c97c19bddc627480.m3u8",
       "tvg_name": "Global",
       "tvg_id": "",
       "tvg_country": "台灣",
@@ -1871,7 +1826,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/07/03/large/20230703010539122476_41.jpeg",
-      "group_title": "知識,[HD]smithsonian"
+      "group_title": "知識,[SD]smithsonian"
     },
     {
       "url": "https://stream1.freetv.fun/95919f01ae25d3db2df22d372e5a7f8fb3dd5c0a5e7c89126c3cc8ed847236f3.m3u8",
@@ -1899,6 +1854,15 @@
       "tvg_language": "英文",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/04/25/large/20220425163927207256_43.png",
       "group_title": "電影,[HD]gold"
+    },
+    {
+      "url": "https://stream1.freetv.fun/9cd3c174e2d8645c5a14e8b17746cb5701d822f3250603152f1550a013ab6e12.m3u8",
+      "tvg_name": "Star",
+      "tvg_id": "",
+      "tvg_country": "台灣",
+      "tvg_language": "英文",
+      "tvg_logo": "https://epg.pw/media/images/channel/2022/04/28/large/20220428143809984195_35.png",
+      "group_title": "電影,[BD]star"
     },
     {
       "url": "https://stream1.freetv.fun/363c2cded19435f6246775f35056ac65a2041ac53ee74d310346babe4550ab93.m3u8",
@@ -2717,7 +2681,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/07/21/large/20230721172453389269_45.png",
-      "group_title": "綜合,[BD]三立綜合合"
+      "group_title": "綜合,[BD]三立綜合合[geo-blocked]"
     },
     {
       "url": "https://stream1.freetv.fun/1b1d55a2acaab431e96d5cbc1da8c0c22b3a3e3ee6eb12598def6618d1f73375.m3u8",
@@ -2909,15 +2873,6 @@
       "group_title": "新聞,[SD]中天新聞台"
     },
     {
-      "url": "https://stream1.freetv.fun/30e055a1d28eadef317328bb60c5871cd0328e287843c954b021faf7b52a5288.m3u8",
-      "tvg_name": "中天新聞FHD",
-      "tvg_id": "370177",
-      "tvg_country": "台灣",
-      "tvg_language": "國語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/03/05/large/20220305151207450324_69.png",
-      "group_title": "新聞,[SD]中天新聞台"
-    },
-    {
       "url": "https://stream1.freetv.fun/c7fa9e869ca13365556307c679e1dd2999be73ab765c846ed75ae39e9783c612.m3u8",
       "tvg_name": "中天新聞FHD",
       "tvg_id": "370177",
@@ -3015,6 +2970,15 @@
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2022/03/05/large/20220305151207450324_69.png",
       "group_title": "新聞,[HD]中天新聞"
+    },
+    {
+      "url": "https://stream1.freetv.fun/30e055a1d28eadef317328bb60c5871cd0328e287843c954b021faf7b52a5288.m3u8",
+      "tvg_name": "中天新聞FHD",
+      "tvg_id": "370177",
+      "tvg_country": "台灣",
+      "tvg_language": "國語",
+      "tvg_logo": "https://epg.pw/media/images/channel/2022/03/05/large/20220305151207450324_69.png",
+      "group_title": "新聞,[SD]中天新聞台"
     },
     {
       "url": "https://stream1.freetv.fun/86c4bbf39b7ba14b8f7929428df4d9a5e150a79aeb6556a6f758524334e04a66.m3u8",
@@ -3671,7 +3635,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2018/03/11/large/20180311221333244935_31.png",
-      "group_title": "其它,[BD]亞洲旅遊[geo-blocked]"
+      "group_title": "其它,[BD]亞洲旅遊"
     },
     {
       "url": "https://stream1.freetv.fun/27b40be4ba7fb4be90c14195bbb69adc4b64bffa01852725d75e065031fcfbef.m3u8",
@@ -4311,15 +4275,6 @@
       "tvg_language": "英文",
       "tvg_logo": "https://epg.pw/media/images/channel/2016/12/23/large/20161223152025478432_98.jpg",
       "group_title": "運動,[BD]博斯無限i"
-    },
-    {
-      "url": "https://stream1.freetv.fun/37e9f0633f226b7af15ba2568972dd12c14f4ac3b769f6c9a8349a3129207afe.m3u8",
-      "tvg_name": "博斯無限",
-      "tvg_id": "460843",
-      "tvg_country": "台灣",
-      "tvg_language": "英文",
-      "tvg_logo": "https://epg.pw/media/images/channel/2016/12/23/large/20161223152025478432_98.jpg",
-      "group_title": "運動,[HD]博斯無限ii"
     },
     {
       "url": "https://stream1.freetv.fun/7c94e8767e23d0295c69dd98cbd2967c3d33de8d26ca71fb4acdaef248de6be3.m3u8",
@@ -5273,7 +5228,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/uploads/tmp_logo/2016/11/22/20161122130613801542_95.jpg",
-      "group_title": "其它,[BD]大愛電視"
+      "group_title": "其它,[BD]大愛電視[geo-blocked]"
     },
     {
       "url": "https://stream1.freetv.fun/4928cd98c4c60cecf3e9eacaf64c6b56bc6926c2de9238283c91fe7df438a944.m3u8",
@@ -6110,7 +6065,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/07/24/large/20230724134538350977_27.png",
-      "group_title": "新聞,[BD]寰宇新聞台灣"
+      "group_title": "新聞,[BD]寰宇新聞台灣[geo-blocked]"
     },
     {
       "url": "https://stream1.freetv.fun/820629a52ff984d15cbf8f6a3d663d6525f342b6db817a3948a62ad38681ab0d.m3u8",
@@ -6858,24 +6813,6 @@
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/",
       "group_title": "新聞,[BD]東森新聞"
-    },
-    {
-      "url": "https://stream1.freetv.fun/3a70db5e300010238343b5c177f3de936f8e86a9907984f8874f1f508438d505.m3u8",
-      "tvg_name": "東森洋片",
-      "tvg_id": "460925",
-      "tvg_country": "台灣",
-      "tvg_language": "英文",
-      "tvg_logo": "https://epg.pw/media/images/channel/2023/07/22/large/20230722105927706804_92.png",
-      "group_title": "電影,[BD]东森洋片[geo-blocked]"
-    },
-    {
-      "url": "https://stream1.freetv.fun/6b1db46d8876d04d2ae5ad35db460942c1c43a3ae69c321fb8441778dea7c758.ctv",
-      "tvg_name": "東森洋片",
-      "tvg_id": "",
-      "tvg_country": "台灣",
-      "tvg_language": "英文",
-      "tvg_logo": "https://epg.pw/media/images/channel/2022/11/26/large/20221126212617272813_69.jpg",
-      "group_title": "電影,[BD]东森洋片"
     },
     {
       "url": "https://stream1.freetv.fun/a34f63cf23e4e386f7b9304a7bf75f568c4886d6ccaec81cee72fd1156ad2e00.ctv",
@@ -8127,15 +8064,6 @@
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/07/22/large/20230722105618864183_26.png",
       "group_title": "運動,[HD]纬来体育[geo-blocked]"
-    },
-    {
-      "url": "https://stream1.freetv.fun/0ebc06ce6d15d591ed3ce3727b42c260bb075a91a50759995bbeda5c26ed7620.ctv",
-      "tvg_name": "美亞電影台[TW]",
-      "tvg_id": "460873",
-      "tvg_country": "台灣",
-      "tvg_language": "國語",
-      "tvg_logo": "https://epg.pw/media/images/channel/2024/01/14/large/20240114154701302621_82.png",
-      "group_title": "電影,[HD]美亚电影"
     },
     {
       "url": "https://stream1.freetv.fun/42b1fc4ec1e503820acd3e2c367e0c00b12fcf08340ec5674fa22b0c8260581c.ctv",
@@ -11555,7 +11483,7 @@
       "tvg_country": "台灣",
       "tvg_language": "國語",
       "tvg_logo": "https://epg.pw/media/images/channel/2023/07/24/large/20230724170642383978_17.png",
-      "group_title": "電影,[BD]龍華經典"
+      "group_title": "電影,[BD]龍華經典[geo-blocked]"
     },
     {
       "url": "https://stream1.freetv.fun/9c56d4d7365e94a2dcafedc030469fd8fb4cb56e86959e98044ab014f4769b7f.m3u8",
