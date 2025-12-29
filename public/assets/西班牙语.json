@@ -1,5 +1,5 @@
 {
-  "count": 1699,
+  "count": 1700,
   "list": [
     {
       "url": "https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8",
@@ -528,12 +528,6 @@
       "url": "http://176.65.146.237:8401/play/a0ae/index.m3u8",
       "tvg_id": "Antena3.es@National",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Logo_Antena_3_2025_%28Naranja%29.svg/512px-Logo_Antena_3_2025_%28Naranja%29.svg.png",
-      "group_title": "General,Antena"
-    },
-    {
-      "url": "http://38.183.182.166:8000/play/a0sx/index.m3u8",
-      "tvg_id": "Antena3Internacional.es@SD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png",
       "group_title": "General,Antena"
     },
     {
@@ -1115,11 +1109,11 @@
     {
       "url": "https://mdstrm.com/live-stream-playlist/5a5e1c2568b1910913db5fe2.m3u8",
       "tvg_id": "Canal1.co@SD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Channel_1_%28Colombia%29_-_2017_logo.svg/512px-Channel_1_%28Colombia%29_-_2017_logo.svg.png",
+      "tvg_logo": "https://i.imgur.com/MiYlN0t.png",
       "group_title": "General,Canal"
     },
     {
-      "url": "https://59ef525c24caa.streamlock.net/canal1cr/canal1cr/playlist.m3u8",
+      "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
       "tvg_id": "Canal1.cr@SD",
       "tvg_logo": "https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png",
       "group_title": "General,Canal"
@@ -2281,7 +2275,7 @@
     {
       "url": "http://170.244.209.135:8000/play/a0cz/index.m3u8",
       "tvg_id": "CaracolTV.co@SD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Caracol_Televisi%C3%B3n_logo.svg/512px-Caracol_Televisi%C3%B3n_logo.svg.png",
+      "tvg_logo": "https://i.imgur.com/WbfdJbk.png",
       "group_title": "General,Caracol"
     },
     {
@@ -2309,7 +2303,7 @@
       "group_title": "News,Carivision"
     },
     {
-      "url": "https://acceso.radiosportstv.online:3368/live/cartagomediostvlive.m3u8",
+      "url": "https://acceso.mediosdecostarica.com:3511/live/cartagomediostvlive.m3u8",
       "tvg_id": "CartagoMediosTV.cr@SD",
       "tvg_logo": "https://i.imgur.com/Vcd40AL.png",
       "group_title": "General,Cartago"
@@ -2855,7 +2849,7 @@
       "group_title": "General,Costa"
     },
     {
-      "url": "https://panel2.streamingtv-mediacp.online:1936/rudcmzwtnh/rudcmzwtnh/playlist.m3u8",
+      "url": "https://video0.rogohosting.com:19360/8006/8006.m3u8",
       "tvg_id": "CostaRicaChannel.cr@SD",
       "tvg_logo": "https://i.imgur.com/N4pFVVF.png",
       "group_title": "Culture;Travel,Costa"
@@ -2895,6 +2889,12 @@
       "tvg_id": "CRTelevision.pe@SD",
       "tvg_logo": "https://i.imgur.com/oxycMeA.png",
       "group_title": "General,CR"
+    },
+    {
+      "url": "https://stream8.mexiserver.com:2000/hls/crealatv/crealatv.m3u8",
+      "tvg_id": "CreaLaTV.mx@SD",
+      "tvg_logo": "https://i.imgur.com/Bnjj29f.png",
+      "group_title": "General,CreaLaTV"
     },
     {
       "url": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8",
@@ -3636,6 +3636,12 @@
       "tvg_id": "Fibwi.es@SD",
       "tvg_logo": "https://i.imgur.com/4vcGzcC.png",
       "group_title": "General,Fibwi"
+    },
+    {
+      "url": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
+      "tvg_id": "FIFAPlus.uk@HispanicAmerica",
+      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/700px-FIFA%2B_(2025).svg.png",
+      "group_title": "Sports,FIFA+"
     },
     {
       "url": "https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8",
@@ -5298,7 +5304,7 @@
       "group_title": "General,MorroTV"
     },
     {
-      "url": "https://fl1.moveonjoy.com/MSG/index.m3u8",
+      "url": "https://fl1.moveonjoy.com/MSG/mpegts",
       "tvg_id": "MSG.us@SD",
       "tvg_logo": "https://i.imgur.com/SEQFh0P.png",
       "group_title": "Sports,MSG"
@@ -7891,7 +7897,7 @@
     {
       "url": "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:dvrlive.smil/playlist.m3u8?DVR=",
       "tvg_id": "TeleVid.co@SD",
-      "tvg_logo": "https://i.imgur.com/kVHJU5V.png",
+      "tvg_logo": "https://i.imgur.com/OZ4kiXP.png",
       "http_user-agent": "Mozilla/5.0",
       "group_title": "Religious,Tele",
       "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
@@ -7913,7 +7919,7 @@
     {
       "url": "https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8",
       "tvg_id": "Teleantioquia.co@SD",
-      "tvg_logo": "https://i.imgur.com/qCVZdar.png",
+      "tvg_logo": "https://i.imgur.com/6WMV2Az.png",
       "http_user-agent": "Mozilla/5.0",
       "group_title": "General,Teleantioquia",
       "24/7]\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
@@ -8750,12 +8756,13 @@
       "group_title": "Religious,Triunfo"
     },
     {
-      "url": "https://liveingesta118.cdnmedia.tv/trivision36live/smil:dvrlive.smil/playlist.m3u8?DVR=",
+      "url": "https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=",
       "tvg_id": "Trivision36.cr@SD",
       "tvg_logo": "https://i.imgur.com/aadWnIx.jpg",
+      "http_referrer": "https://player.instantvideocloud.net/",
       "http_user-agent": "Mozilla/5.0",
-      "group_title": "General,Trivisión",
-      "(1080p)\r\n#EXTVLCOPT:http_user-agent": "Mozilla/5.0"
+      "group_title": "General,Trivision",
+      "(720p)\r\n#EXTVLCOPT:http_referrer": "https://player.instantvideocloud.net/#EXTVLCOPT:http-user-agent"
     },
     {
       "url": "https://www.chasquirouter.com/salida/sd/trivu.m3u8",

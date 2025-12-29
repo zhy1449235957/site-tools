@@ -135,16 +135,16 @@
       "group_title": "央视频道,"
     },
     {
-      "url": "https://epg.pw/stream/25677ac2e8c1f7c3dd6359c43eb5f0f54efb3f5c11f9dda18d01b3e0308ed017.m3u8",
+      "url": "https://epg.pw/stream/ca9c1cd4b97fb824cedd7fedfd0c7a950afdd7f00751cfbb7c2d89831d7746a5.m3u8",
       "tvg_name": "CCTV央视台球",
       "tvg_id": "CCTV央视台球",
       "tvg_logo": "https://tb.zbds.top/logo/CCTV央视台球.png",
       "group_title": "央视频道,"
     },
     {
-      "url": "https://epg.pw/stream/6d7bf281e3d739806a73f5373acaa6e01988ec9739f5ac1355ce54b47a928472.m3u8",
+      "url": "http://hmfs.f3322.net:3388/hls/21/index.m3u8",
       "tvg_name": "CCTV第一剧场",
-      "tvg_id": "CCTV第一剧场",
+      "tvg_id": "1",
       "tvg_logo": "https://tb.zbds.top/logo/CCTV第一剧场.png",
       "group_title": "央视频道,"
     },
@@ -226,7 +226,7 @@
       "group_title": "央视频道,"
     },
     {
-      "url": "https://vd3.bdstatic.com/mda-rkaittm5s06vzzyq/sc/cae_h264/1762869883709304452/mda-rkaittm5s06vzzyq.mp4",
+      "url": "https://vd3.bdstatic.com/mda-rkaittqa5fq9kb8k/sc/cae_h264/1762870053596063294/mda-rkaittqa5fq9kb8k.mp4",
       "tvg_name": "支持作者",
       "tvg_id": "izbds",
       "tvg_logo": "",

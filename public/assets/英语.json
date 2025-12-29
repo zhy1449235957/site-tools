@@ -1,5 +1,5 @@
 {
-  "count": 2326,
+  "count": 2325,
   "list": [
     {
       "url": "https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8",
@@ -262,13 +262,13 @@
     {
       "url": "http://66.102.120.18:8000/play/a022/index.m3u8",
       "tvg_id": "Andflix.in@SD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/%26flix_2025.svg/512px-%26flix_2025.svg.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDFLIX/images/LOGO_HD/LOGO_HD_image.png",
       "group_title": "Movies,&flix"
     },
     {
       "url": "http://163.61.227.29:8000/play/a01h/index.m3u8",
       "tvg_id": "AndpriveHD.in@SD",
-      "tvg_logo": "https://i.imgur.com/qyyUlg3.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDPRIVE_HD/images/LOGO_HD/LOGO_HD_image.png",
       "group_title": "Movies,&prive"
     },
     {
@@ -598,7 +598,7 @@
     {
       "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8",
       "tvg_id": "ABPNews.in@SD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/ABP_News_logo.svg/512px-ABP_News_logo.svg.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ABP_NEWS/images/LOGO_HD/image.png",
       "http_referrer": "https://cdn.abplive.com",
       "group_title": "News,ABP",
       "(1080p)\r\n#EXTVLCOPT:http_referrer": "https://cdn.abplive.com"
@@ -679,12 +679,6 @@
       "url": "https://reflect-access-sacramento.cablecast.tv/live-7/live/live.m3u8",
       "tvg_id": "AccessSacramentoChannel17.us@SD",
       "tvg_logo": "https://i.imgur.com/j0UC4ke.png",
-      "group_title": "General,Access"
-    },
-    {
-      "url": "https://reflect-access-sacramento.cablecast.tv/live-8/live/live.m3u8",
-      "tvg_id": "AccessSacramentoChannel18.us@SD",
-      "tvg_logo": "https://i.imgur.com/0pbtcvp.png",
       "group_title": "General,Access"
     },
     {
@@ -796,6 +790,12 @@
       "group_title": "News,Africanews"
     },
     {
+      "url": "https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8",
+      "tvg_id": "Afrique54TV.cm@SD",
+      "tvg_logo": "https://i.imgur.com/WIaRpiS.png",
+      "group_title": "News,Afrique54"
+    },
+    {
       "url": "https://origin3.afxp.telemedia.co.za/PremiumFree/afriwoodbb/playlist.m3u8",
       "tvg_id": "AfriwoodBlockbuster.za@SD",
       "tvg_logo": "https://i.imgur.com/aESdqiB.png",
@@ -902,12 +902,6 @@
       "tvg_id": "AKCTVPuppies.us@SD",
       "tvg_logo": "https://i.imgur.com/2nzRS60.png",
       "group_title": "Outdoor,AKC"
-    },
-    {
-      "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/playlist.m3u8",
-      "tvg_id": "AL24News.dz@SD",
-      "tvg_logo": "https://i.imgur.com/vyVEXYL.png",
-      "group_title": "News,AL24"
     },
     {
       "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
@@ -1115,7 +1109,7 @@
     },
     {
       "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
-      "tvg_id": "Animax.in@SD",
+      "tvg_id": "AnimaxAsia.sg@India",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/512px-Animax.png",
       "group_title": "Animation,Animax"
     },
@@ -1418,6 +1412,12 @@
     {
       "url": "https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8",
       "tvg_id": "BBCEarth.uk@US",
+      "tvg_logo": "https://i.imgur.com/nGSsUd4.png",
+      "group_title": "Documentary,BBC"
+    },
+    {
+      "url": "https://cdn4.skygo.mn/live/disk1/BBC_earth/HLSv3-FTA/BBC_earth.m3u8",
+      "tvg_id": "BBCEarth.uk@Asia",
       "tvg_logo": "https://i.imgur.com/nGSsUd4.png",
       "group_title": "Documentary,BBC"
     },
@@ -2032,7 +2032,7 @@
     {
       "url": "https://stream1.livebox.co.in/VCAREhls/live.m3u8",
       "tvg_id": "BharatExpress.in@SD",
-      "tvg_logo": "https://bharatexpress.com/wp-content/themes/newstrackcms/images/bharat-express-new-logo.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS/images/LOGO_HD/image.png",
       "group_title": "News,Bharat"
     },
     {
@@ -2671,6 +2671,12 @@
     {
       "url": "https://x.canlitvapp.com/u-cbeebies/index.m3u8",
       "tvg_id": "CBeebies.uk@SD",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png",
+      "group_title": "Kids,CBeebies"
+    },
+    {
+      "url": "https://cdn4.skygo.mn/live/disk1/Cbeebies/HLSv3-FTA/Cbeebies.m3u8",
+      "tvg_id": "CBeebiesAsia.uk@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/512px-CBeebies.svg.png",
       "group_title": "Kids,CBeebies"
     },
@@ -3417,7 +3423,7 @@
     {
       "url": "http://66.102.120.18:8000/play/a014/index.m3u8",
       "tvg_id": "ColorsInfinity.in@HD",
-      "tvg_logo": "https://i.imgur.com/a5uES9j.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_INFINITY_HD/images/LOGO_HD/image.png",
       "group_title": "Entertainment,Colors"
     },
     {
@@ -3827,13 +3833,13 @@
     {
       "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8",
       "tvg_id": "DDAssam.in@SD",
-      "tvg_logo": "https://i.imgur.com/UAkOyRI.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_NORTH_EAST/images/LOGO_HD/image.png",
       "group_title": "General,DD"
     },
     {
       "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8",
       "tvg_id": "DDIndia.in@SD",
-      "tvg_logo": "https://i.imgur.com/45uptR8.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_INDIA/images/LOGO_HD/image.png",
       "group_title": "General,DD"
     },
     {
@@ -3851,7 +3857,7 @@
     {
       "url": "https://cdn-4.pishow.tv/live/8/master.m3u8",
       "tvg_id": "DDUrdu.in@SD",
-      "tvg_logo": "https://i.imgur.com/OiQPS34.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_URDU/images/LOGO_HD/image.png",
       "group_title": "General,DD"
     },
     {
@@ -3939,12 +3945,6 @@
       "group_title": "News,DHA"
     },
     {
-      "url": "https://ghaasiflu.online/tarab/index.m3u8",
-      "tvg_id": "DijlahTarab.iq@SD",
-      "tvg_logo": "https://i.imgur.com/UJqDWVB.png",
-      "group_title": "Music,Dijlah"
-    },
-    {
       "url": "https://ghaasiflu.online/Dijlah/index.m3u8",
       "tvg_id": "DijlahTV.iq@SD",
       "tvg_logo": "https://i.postimg.cc/x1BWb5sh/dijlahtv.png",
@@ -3965,7 +3965,7 @@
     {
       "url": "http://66.102.120.18:8000/play/a070/index.m3u8",
       "tvg_id": "DisneyChannel.in@SD",
-      "tvg_logo": "https://i.postimg.cc/854KwmH1/disneychannel.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL/images/LOGO_HD/image.png",
       "group_title": "Kids,Disney"
     },
     {
@@ -3977,19 +3977,19 @@
     {
       "url": "http://66.102.120.18:8000/play/a013/index.m3u8",
       "tvg_id": "DisneyChannel.in@HD",
-      "tvg_logo": "https://i.postimg.cc/854KwmH1/disneychannel.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_CHANNEL_HD/images/LOGO_HD/image.png",
       "group_title": "Kids,Disney"
     },
     {
       "url": "http://66.102.120.18:8000/play/a078/index.m3u8",
       "tvg_id": "DisneyInternationalHD.in@SD",
-      "tvg_logo": "https://i.imgur.com/JkGvrc6.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png",
       "group_title": "Kids,Disney"
     },
     {
       "url": "http://66.102.120.18:8000/play/a004/index.m3u8",
       "tvg_id": "DisneyJunior.in@SD",
-      "tvg_logo": "https://i.postimg.cc/KvRqrLg2/disneyjunior.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_JUNIOR/images/LOGO_HD/image.png",
       "group_title": "Kids,Disney"
     },
     {
@@ -4343,7 +4343,7 @@
     {
       "url": "https://epiconvh.akamaized.net/live/epic/master.m3u8",
       "tvg_id": "EpicTV.in@SD",
-      "tvg_logo": "https://i.imgur.com/h1Ofnon.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_EPIC/images/LOGO_HD/image.png",
       "group_title": "Entertainment,Epic"
     },
     {
@@ -4379,14 +4379,20 @@
     {
       "url": "https://pubads.g.doubleclick.net/ssai/event/pJrzNyDoT_K_GwYQsijTsQ/master.m3u8",
       "tvg_id": "ETNow.in@SD",
-      "tvg_logo": "https://i.imgur.com/ueI0VwW.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW/images/LOGO_HD/image.png",
       "group_title": "Business,ET"
     },
     {
       "url": "https://d32gxr3r1ksq2p.cloudfront.net/master.m3u8",
       "tvg_id": "ETNowSwadesh.in@SD",
-      "tvg_logo": "https://i.imgur.com/AJpMZIv.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ET_NOW_SWADESH/images/LOGO_HD/image.png",
       "group_title": "Business,ET"
+    },
+    {
+      "url": "https://dhoomtv.xyz/live/P4B9TB9xR8/humongous2tonight/355286.ts",
+      "tvg_id": "ETVBalBharat.in@SD",
+      "tvg_logo": "https://i.imgur.com/zsTxPV9.png",
+      "group_title": "Kids,ETV"
     },
     {
       "url": "https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8",
@@ -4829,7 +4835,7 @@
       "group_title": "Weather,Fox"
     },
     {
-      "url": "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
+      "url": "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8",
       "tvg_id": "France24.fr@English",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/512px-France_24_logo_%282013%29.svg.png",
       "group_title": "News,France"
@@ -5241,7 +5247,7 @@
     {
       "url": "https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8",
       "tvg_id": "GoodNewsTV.in@SD",
-      "tvg_logo": "https://i.imgur.com/ZrvoGqS.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOODNEWS_TV/images/LOGO_HD/image.png",
       "group_title": "Religious,GoodNews"
     },
     {
@@ -5541,7 +5547,7 @@
     {
       "url": "https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8",
       "tvg_id": "HistoryTV18.in@HD",
-      "tvg_logo": "https://i.imgur.com/zNJKdRf.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HISTORY_TV18_HD/images/LOGO_HD/image.png",
       "group_title": "Documentary,History"
     },
     {
@@ -5835,7 +5841,7 @@
     {
       "url": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8",
       "tvg_id": "IndiaToday.in@SD",
-      "tvg_logo": "https://i.postimg.cc/bJ3J8d8z/indiatoday.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TODAY/images/LOGO_HD/image.png",
       "group_title": "News,India"
     },
     {
@@ -5843,12 +5849,6 @@
       "tvg_id": "IndywoodTV.in@SD",
       "tvg_logo": "https://i.ibb.co/jT3NCPp/logo-tv.png",
       "group_title": "Movies;News,Indywood"
-    },
-    {
-      "url": "https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8",
-      "tvg_id": "INFAST.us@SD",
-      "tvg_logo": "https://i.imgur.com/VwAMqA7.png",
-      "group_title": "Undefined,INFAST"
     },
     {
       "url": "https://freespeech.akamaized.net/hls/live/2016712/live1/playlist.m3u8",
@@ -6211,6 +6211,12 @@
       "tvg_id": "KCBSDT1.us@SD",
       "tvg_logo": "https://i.imgur.com/RIFC1Y6.jpg",
       "group_title": "General,KCBS-DT1"
+    },
+    {
+      "url": "https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8",
+      "tvg_id": "KCM.sg@India",
+      "tvg_logo": "https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png",
+      "group_title": "Entertainment;Movies,KCM"
     },
     {
       "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02873-kravemedia-mtrspt1-distrotv/playlist.m3u8",
@@ -7479,10 +7485,12 @@
       "group_title": "Religious,Miracle"
     },
     {
-      "url": "https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8",
+      "url": "https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8",
       "tvg_id": "MirrorNow.in@SD",
-      "tvg_logo": "https://i.imgur.com/N96LwKG.png",
-      "group_title": "News,Mirror"
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MIRROR_NOW/images/LOGO_HD/image.png",
+      "http_referrer": "https://www.timesnownews.com/",
+      "group_title": "News,Mirror",
+      "(720p)\r\n#EXTVLCOPT:http_referrer": "https://www.timesnownews.com/"
     },
     {
       "url": "https://5afd52b55ff79.streamlock.net/MISTV/myStream/playlist.m3u8",
@@ -7547,7 +7555,7 @@
     {
       "url": "http://163.61.227.29:8000/play/a01x/index.m3u8",
       "tvg_id": "MNX.in@SD",
-      "tvg_logo": "https://i.imgur.com/Fo7n4xX.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MNX/images/LOGO_HD/image.png",
       "group_title": "Movies,MNX"
     },
     {
@@ -7673,7 +7681,7 @@
     {
       "url": "http://163.61.227.29:8000/play/a01y/index.m3u8",
       "tvg_id": "MoviesNow.in@HD",
-      "tvg_logo": "https://i.imgur.com/lShH4Z8.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png",
       "group_title": "Movies,Movies"
     },
     {
@@ -7701,7 +7709,7 @@
       "group_title": "Movies,MovieSphere"
     },
     {
-      "url": "https://fl1.moveonjoy.com/MSG/index.m3u8",
+      "url": "https://fl1.moveonjoy.com/MSG/mpegts",
       "tvg_id": "MSG.us@SD",
       "tvg_logo": "https://i.imgur.com/SEQFh0P.png",
       "group_title": "Sports,MSG"
@@ -7997,7 +8005,7 @@
     {
       "url": "http://66.102.120.18:8000/play/a01f/index.m3u8",
       "tvg_id": "NationalGeographic.in@HD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/512px-Natgeologo.svg.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NATIONAL_GEOGRAPHIC_CHANNEL/images/LOGO_HD/image.png",
       "group_title": "Documentary,National"
     },
     {
@@ -8015,7 +8023,7 @@
     {
       "url": "http://66.102.120.18:8000/play/a01d/index.m3u8",
       "tvg_id": "NationalGeographicWild.in@HD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/512px-National_Geographic_Wild_logo.svg.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NAT_GEO_WILD/images/LOGO_HD/image.png",
       "group_title": "Documentary,National"
     },
     {
@@ -8237,19 +8245,19 @@
     {
       "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8",
       "tvg_id": "NDTV24x7.in@SD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/NDTV_247.svg/512px-NDTV_247.svg.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_24X7/images/LOGO_HD/image.png",
       "group_title": "News,NDTV"
     },
     {
       "url": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8",
       "tvg_id": "NDTVGoodTimes.in@SD",
-      "tvg_logo": "https://i.imgur.com/7cruYvo.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png",
       "group_title": "Lifestyle,NDTV"
     },
     {
       "url": "https://ndtvprofitelemarchana.akamaized.net/hls/live/2003680/ndtvprofit/master.m3u8",
       "tvg_id": "NDTVProfit.in@SD",
-      "tvg_logo": "https://i.imgur.com/WK4tZ6p.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME/images/LOGO_HD/image.png",
       "group_title": "Business,NDTV"
     },
     {
@@ -8297,7 +8305,7 @@
     {
       "url": "https://vg-tv9yupp.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-237347/main.m3u8",
       "tvg_id": "News9Live.in@SD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/a/ae/News9live-logo_1_300x.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS9/images/LOGO_HD/image.png",
       "group_title": "News,News9Live"
     },
     {
@@ -8347,6 +8355,12 @@
       "tvg_id": "News12Westchester.us@SD",
       "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/512px-News_12_logo_2019.png",
       "group_title": "News,News12"
+    },
+    {
+      "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8",
+      "tvg_id": "News18AssamNorthEast.in@SD",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST/images/LOGO_HD/image.png",
+      "group_title": "News,News18"
     },
     {
       "url": "https://wf.newscentral.ng:8443/hls/stream.m3u8",
@@ -8514,7 +8528,7 @@
       "group_title": "Sports,NHL"
     },
     {
-      "url": "https://fl1.moveonjoy.com/NHL_NETWORK/index.m3u8",
+      "url": "https://fl1.moveonjoy.com/NHL_NETWORK/mpegts",
       "tvg_id": "NHLNetwork.us@SD",
       "tvg_logo": "https://i.imgur.com/UNZ8bef.png",
       "group_title": "Sports,NHL"
@@ -8654,7 +8668,7 @@
     {
       "url": "https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8",
       "tvg_id": "NortheastLive.in@HD",
-      "tvg_logo": "https://i.imgur.com/0Zpwy1Y.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png",
       "http_referrer": "https://server.thelegitpro.in/northeastlive/northeastlive/embed.html",
       "http_user-agent": "Mozilla/5.0",
       "group_title": "News,Northeast",
@@ -10175,7 +10189,7 @@
     {
       "url": "http://66.102.120.18:8000/play/a01j/index.m3u8",
       "tvg_id": "RomedyNow.in@SD",
-      "tvg_logo": "https://i.imgur.com/PPaGJpN.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ROMEDY_NOW/images/LOGO_HD/image.png",
       "group_title": "Movies,Romedy"
     },
     {
@@ -10385,7 +10399,7 @@
     {
       "url": "https://hls.media.nic.in/hls/live/lstv/lstv.m3u8",
       "tvg_id": "SansadTV1.in@SD",
-      "tvg_logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sansad-TV-New-B-transparenti.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD/images/LOGO_HD/LOGO_HD_image.png",
       "http_referrer": "https://webcast.gov.in/",
       "group_title": "Legislative,Sansad",
       "24/7]\r\n#EXTVLCOPT:http_referrer": "https://webcast.gov.in/"
@@ -10393,7 +10407,7 @@
     {
       "url": "https://hls.media.nic.in/hls/live/rstv/rstv.m3u8",
       "tvg_id": "SansadTV2.in@HD",
-      "tvg_logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANSAD2_HINDI_2000_X_1125_Transpharent.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSAD_TV_HD/images/LOGO_HD/image.png",
       "group_title": "Legislative,Sansad"
     },
     {
@@ -10637,7 +10651,7 @@
       "group_title": "News,Silverbird"
     },
     {
-      "url": "https://stream717.duckdns.org/hls/stream1.m3u8",
+      "url": "http://66.102.120.18:8000/play/a03y/index.m3u8",
       "tvg_id": "SindhTV.pk@SD",
       "tvg_logo": "https://i.imgur.com/izpeOsx.png",
       "group_title": "Undefined,Sindh"
@@ -10757,12 +10771,6 @@
       "group_title": "Religious,SOA"
     },
     {
-      "url": "http://66.102.120.18:8000/play/a00p/index.m3u8",
-      "tvg_id": "Sonic.in@SD",
-      "tvg_logo": "https://i.imgur.com/vSJzF6o.png",
-      "group_title": "Kids,Sonic"
-    },
-    {
       "url": "http://66.102.120.18:8000/play/a01r/index.m3u8",
       "tvg_id": "SonyBBCEarth.in@SD",
       "tvg_logo": "https://i.imgur.com/XVUGLxa.png",
@@ -10783,19 +10791,19 @@
     {
       "url": "http://66.102.120.18:8000/play/a00e/index.m3u8",
       "tvg_id": "SonySportsTen1.in@SD",
-      "tvg_logo": "https://i.imgur.com/hWo7Ba4.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png",
       "group_title": "Sports,Sony"
     },
     {
       "url": "http://66.102.120.18:8000/play/a01y/index.m3u8",
       "tvg_id": "SonySportsTen2.in@SD",
-      "tvg_logo": "https://i.imgur.com/W96KVqu.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png",
       "group_title": "Sports,Sony"
     },
     {
       "url": "http://66.102.120.18:8000/play/a010/index.m3u8",
       "tvg_id": "SonySportsTen5.in@SD",
-      "tvg_logo": "https://i.imgur.com/40BbQUd.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5_HD/images/LOGO_HD/image.png",
       "group_title": "Sports,Sony"
     },
     {
@@ -10921,13 +10929,13 @@
     {
       "url": "http://66.102.120.18:8000/play/a021/index.m3u8",
       "tvg_id": "StarMovies.in@HD",
-      "tvg_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/512px-STAR_Movies_logo.svg.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MOVIES/images/LOGO_HD/image.png",
       "group_title": "Movies,Star"
     },
     {
       "url": "http://66.102.120.18:8000/play/a020/index.m3u8",
       "tvg_id": "StarMoviesSelect.in@HD",
-      "tvg_logo": "https://i.imgur.com/bnzDNCF.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MOVIES_SELECT_HD/images/LOGO_HD/image.png",
       "group_title": "Movies,Star"
     },
     {
@@ -10939,13 +10947,7 @@
     {
       "url": "http://163.61.227.29:8000/play/a069/index.m3u8",
       "tvg_id": "StarSports2.in@HD",
-      "tvg_logo": "https://i.imgur.com/5En7pOI.png",
-      "group_title": "Sports,Star"
-    },
-    {
-      "url": "http://66.102.120.18:8000/play/a00v/index.m3u8",
-      "tvg_id": "StarSports2Hindi.in@SD",
-      "tvg_logo": "https://i.imgur.com/kHerF19.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_2/images/LOGO_HD/image.png",
       "group_title": "Sports,Star"
     },
     {
@@ -11851,7 +11853,7 @@
     {
       "url": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8",
       "tvg_id": "TimesNow.in@SD",
-      "tvg_logo": "https://i.imgur.com/C6QK1LB.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TIMES_NOW/images/LOGO_HD/image.png",
       "http_referrer": "https://www.timesnownews.com/",
       "group_title": "News,Times",
       "[Geo_blocked]\r\n#EXTVLCOPT:http-referrer": "https://www.timesnownews.com/"
@@ -12027,7 +12029,7 @@
     {
       "url": "https://travelxp-travelxp-1-au.samsung.wurl.tv/playlist.m3u8",
       "tvg_id": "Travelxp.in@SD",
-      "tvg_logo": "https://i.postimg.cc/1tMhRdd1/travelxp.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
       "group_title": "Travel,Travelxp"
     },
     {
@@ -12875,12 +12877,6 @@
       "tvg_id": "VictorValleyTV.us@SD",
       "tvg_logo": "https://i.imgur.com/zgiuNNj.png",
       "group_title": "Movies,Victor"
-    },
-    {
-      "url": "https://hls.mskycdn.online/tv/vntoday/index.m3u8",
-      "tvg_id": "VietnamToday.vn@HD",
-      "tvg_logo": "https://static.mediacdn.vn/vietnamtoday/images/logo-VNToday-light.svg",
-      "group_title": "Undefined,Vietnam"
     },
     {
       "url": "https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8",
@@ -13943,7 +13939,7 @@
     {
       "url": "http://66.102.120.18:8000/play/a076/index.m3u8",
       "tvg_id": "ZeeCafe.in@SD",
-      "tvg_logo": "https://i.imgur.com/9eX5dN3.png",
+      "tvg_logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CAFE_HD/images/LOGO_HD/LOGO_HD_image.png",
       "group_title": "Series,Zee"
     },
     {

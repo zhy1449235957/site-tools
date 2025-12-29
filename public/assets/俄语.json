@@ -1,5 +1,5 @@
 {
-  "count": 359,
+  "count": 358,
   "list": [
     {
       "url": "https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8",
@@ -712,13 +712,7 @@
       "group_title": "General,Башкортостан"
     },
     {
-      "url": "https://edge60.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
-      "tvg_id": "Belarus1.by@SD",
-      "tvg_logo": "https://i.imgur.com/sUD9t5j.png",
-      "group_title": "General,Беларусь"
-    },
-    {
-      "url": "https://edge60.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
+      "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
       "tvg_id": "Belarus2.by@SD",
       "tvg_logo": "https://i.imgur.com/BpEHpPS.png",
       "group_title": "Entertainment,Беларусь"
